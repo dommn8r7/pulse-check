@@ -42,7 +42,9 @@
     "bitcoin-price-check-2026-11-28",
     "us-stocks-black-friday-2026-11-27",
     "cisa-kev-additions-2026-11-27",
-    "faa-ground-stops-check-2026-11-28"
+    "faa-ground-stops-check-2026-11-28",
+    "uk-dwp-cyber-incident-2026-11-27",
+    "cloudflare-dashboard-api-2026-11-26"
   ],
   "last_alert_rank": -1,
   "spend": {
@@ -56,7 +58,7 @@
     "2026-11-25": 0.8169,
     "2026-11-26": 0.8269,
     "2026-11-27": 0.5754,
-    "2026-11-28": 0.5837
+    "2026-11-28": 0.871
   },
   "consecutive_failures": 0,
   "failure_alerted": false
