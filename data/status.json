@@ -1,106 +1,130 @@
 {
-  "generated_at": "2026-11-28T18:50:42.832Z",
+  "generated_at": "2026-11-29T00:27:17.861Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "The UK benefits department now says its outage was a deliberate cyber attack. Investigators are still looking for who did it. Allstate's outage is in its sixth day with no stated cause. No official source links these events. Bitcoin is down about 3 percent but is not crashing.",
+  "summary": "The UK benefits department says a cyber attack took its online services offline. Payments continue, and no one has said who did it. Allstate's outage may be easing, but reports differ. US stocks had a strong week, and Bitcoin is down about 3 percent. Nothing officially links these events.",
   "events": [
     {
       "id": "uk-dwp-cyber-incident-2026-11-27",
       "category": "other",
-      "title": "UK benefits department says its outage was a deliberate cyber attack",
-      "started_at": "2026-11-27T00:00:00Z",
+      "title": "UK benefits department confirms a cyber attack; online portals still offline",
+      "started_at": "2026-11-26T22:00:00Z",
       "status": "ongoing",
-      "impact": "Universal Credit, PIP, pension and Tell Us Once online services are still offline. Payments continue. No restore date. Outside the US.",
-      "stated_cause": "NEW: the department now calls it an attempt to gain unauthorized access. Who did it is unknown. Downing Street says no sign other departments were targeted.",
+      "impact": "Universal Credit, PIP and state pension online portals were still offline Saturday. Payments continue. Officials say no sign personal data was taken. No restore date.",
+      "stated_cause": "The department says someone tried to get into its systems without permission. Who did it is unknown. It is working with the UK National Cyber Security Centre.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Yahoo News (dpa)",
-          "url": "https://www.yahoo.com/news/world/articles/uks-department-pensions-says-hit-173326626.html"
+          "name": "ITV News (PA)",
+          "url": "https://www.itv.com/news/2026-11-28/dwp-confirms-it-was-targeted-by-cyber-attack"
         },
         {
-          "name": "Shattered.io",
-          "url": "https://shattered.io/dwp-cyber-incident-four-services-offline-payments-unaffected-nov-28/"
+          "name": "The National (Reuters)",
+          "url": "https://thenationalnews.com/news/uk/2026/11/28/uk-pensions-department-targeted-in-cyber-attack"
         }
       ]
     },
     {
       "id": "allstate-outage-2026-11-26",
       "category": "other",
-      "title": "Allstate website, app and roadside help outage continues into day 6",
+      "title": "Allstate website and app outage in day 6; may be easing",
       "started_at": "2026-11-23T13:00:00Z",
       "status": "ongoing",
-      "impact": "Customers and agents still report trouble paying, renewing, filing claims online or getting roadside help online. Allstate says no one loses coverage or pays late fees. No restore time.",
-      "stated_cause": "Unknown. Allstate has not said what caused it. No official source reports a cyber attack on Allstate.",
+      "impact": "Customers and agents had trouble paying, renewing, filing claims or getting roadside help online. Allstate says coverage is not affected and there are no late fees.",
+      "stated_cause": "Unknown. Allstate has not named a cause. No official source reports a cyber attack. Insurance Journal says the login page returned Saturday; other reports say parts were still down.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Global News",
-          "url": "https://globalnews.ca/news/12168693/allstate-outage-us/"
+          "name": "Nacionale (cites Insurance Journal)",
+          "url": "https://www.nacionale.com/en/articles/was-allstate-hacked-outage-cause-cyberattack-customer-data-what-we-know"
         },
         {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/allstates-multiday-outage-continues-adding-to-list-of-company-tech-disruptions-163712123.html"
-        },
-        {
-          "name": "The Brief",
-          "url": "https://www.thebrief.news/en/standard/article/48065/allstates-multi-day-outage-still-hits-app-website-and-roadside-assistance"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/"
         }
       ]
     },
     {
       "id": "air-force-cloud-hack-reports-2026-11-28",
       "category": "cisa",
-      "title": "Reuters sources say Air Force Cloud One was breached; Air Force will not confirm",
+      "title": "Reports say Air Force Cloud One was hacked; Pentagon will not confirm",
       "started_at": "2026-11-27T00:00:00Z",
       "status": "ongoing",
-      "impact": "Sources say it was found in the last month during upgrades and may expose military and personnel data. Real impact is unknown.",
-      "stated_cause": "Unknown. The Air Force neither confirmed nor denied. The contractor deferred to the Air Force. CBS also mentions a separate NSA network outage tied to patching; the dates are unclear.",
-      "confirmed": false,
+      "impact": "Media say it was found during maintenance and may expose military data. Real impact is unknown. The Pentagon says military cyber systems are secure but will not discuss details.",
+      "stated_cause": "Unknown. News outlets cite unnamed sources. The Air Force has neither confirmed nor denied a breach.",
+      "confirmed": true,
       "sources": [
         {
           "name": "CBS News",
           "url": "https://cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers"
         },
         {
-          "name": "Dawn (AFP)",
-          "url": "https://dawn.com/news/2047651/us-military-says-cyber-systems-secure-after-reports-of-air-force-hack"
+          "name": "Gulf News (cites Federal News Network)",
+          "url": "https://gulfnews.com/world/americas/pentagon-refuses-to-confirm-reported-hack-of-air-force-cloud-system-1.500763835"
         }
       ]
     },
     {
-      "id": "1password-github-breach-2026-11-25",
-      "category": "cloud",
-      "title": "1Password says an attacker used an employee GitHub account to reach backend systems",
-      "started_at": "2026-11-19T00:00:00Z",
+      "id": "iran-gulf-escalation-2026-11-13",
+      "category": "geopolitical",
+      "title": "Iran says two more tankers hit mines near Hormuz",
+      "started_at": "2026-11-13T00:00:00Z",
       "status": "ongoing",
-      "impact": "Some customer names, emails and account details and private source code were copied. 1Password says vaults and passwords were not reached. No newer update found.",
-      "stated_cause": "An attacker got into an employee GitHub account. How, and who, is unknown.",
+      "impact": "Iran's Guards said two tankers caught fire Saturday. The claim was not independently confirmed. No oil market halts found.",
+      "stated_cause": "Iran says the ships hit mines on routes it banned. The UK maritime agency earlier reported a tanker hit by a projectile near Khasab. Some claims are unverified.",
       "confirmed": true,
       "sources": [
         {
-          "name": "1Password",
-          "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+          "name": "Khaama Press",
+          "url": "https://www.khaama.com/iran-two-oil-tankers-naval-mines-strait-hormuz/"
         },
         {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
+          "name": "CBS News live updates",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
         }
       ]
     },
     {
-      "id": "sap-breach-2026-11-26",
-      "category": "cloud",
-      "title": "SAP confirms a security incident in its GitHub development systems",
-      "started_at": "2026-11-24T00:00:00Z",
+      "id": "bitcoin-price-check-2026-11-28",
+      "category": "markets",
+      "title": "Bitcoin about 59K USD, down about 3 percent in a day; no crash found",
+      "started_at": "2026-11-10T00:00:00Z",
       "status": "ongoing",
-      "impact": "SAP says it acted to protect customers and secure services. It has not said whether code was copied. No newer update found.",
-      "stated_cause": "Der Spiegel's sources say stolen employee tokens were used. SAP has not confirmed this. Who did it is unknown.",
+      "impact": "Coinbase 58,982 (down 3.4 percent). CoinMarketCap 59,188 (down 3.8 percent). CoinGecko 59,401 (down 0.6 percent). About 25 percent lower over a month. No exchange outage found.",
+      "stated_cause": "No technical or attack cause reported. Press describes selling pressure and ETF outflows in an ongoing downtrend.",
       "confirmed": true,
       "sources": [
         {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
+        },
+        {
+          "name": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/"
+        },
+        {
+          "name": "CoinGecko",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-check-2026-11-27",
+      "category": "markets",
+      "title": "US stocks closed higher Friday, best week in over a year; no halts found",
+      "started_at": "2026-11-27T18:00:00Z",
+      "status": "resolved",
+      "impact": "Dow closed at 50,775 (up 1.2 percent). S&P 500 7,297 (up 1.6 percent). Nasdaq 24,130 (up 2.3 percent). Not a crash, so a viral claim that markets are crashing does not match the data.",
+      "stated_cause": "AP and CNBC point to a rebound in tech and AI stocks after a volatile week.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "JBizNews (index closes)",
+          "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+        },
+        {
+          "name": "Quartz (CNBC)",
+          "url": "https://qz.com/stocks-rise-black-friday-shortened-volatile-week-112726"
         }
       ]
     },
@@ -110,13 +134,29 @@
       "title": "Cloudflare status page still shows degraded Sites and Services",
       "started_at": "2026-11-26T16:03:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's status page lists Sites and Services as degraded, last changed 09:23 UTC today. Earlier reports said dashboard and API requests failed while sites stayed up.",
+      "impact": "Status page lists Sites and Services as degraded performance, last changed 23:08 UTC Nov 28. Earlier reports said dashboard and API requests failed while sites stayed up.",
       "stated_cause": "Cloudflare has not said what caused it. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
         {
           "name": "Cloudflare Status",
           "url": "https://www.cloudflarestatus.com"
+        }
+      ]
+    },
+    {
+      "id": "afp-cyber-attack-2026-11-26",
+      "category": "other",
+      "title": "Report says news agency AFP hit by cyber attack Thursday",
+      "started_at": "2026-11-26T00:00:00Z",
+      "status": "ongoing",
+      "impact": "A major client-facing system was reportedly taken offline. Seen only as a one-line mention in another story. Scale and restore time unknown.",
+      "stated_cause": "Unknown. Not yet confirmed by AFP in anything I could see.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/americas/pentagon-refuses-to-confirm-reported-hack-of-air-force-cloud-system-1.500763835"
         }
       ]
     },
@@ -141,66 +181,22 @@
       ]
     },
     {
-      "id": "iran-gulf-escalation-2026-11-13",
-      "category": "geopolitical",
-      "title": "Hormuz tanker attacks and Houthi strikes on Saudi sites; Brent about 95 dollars",
-      "started_at": "2026-11-13T00:00:00Z",
+      "id": "1password-github-breach-2026-11-25",
+      "category": "cloud",
+      "title": "1Password says an attacker used an employee GitHub account",
+      "started_at": "2026-11-19T00:00:00Z",
       "status": "ongoing",
-      "impact": "Brent fell 1.2 percent Friday to about 95.44 dollars but gained about 3 to 4 percent for the week. It stayed under 100 dollars. No oil market halts found.",
-      "stated_cause": "UKMTO confirmed a tanker was hit by a projectile near Khasab. Iran says tankers hit mines. The Houthis claim strikes on Saudi energy sites. Some claims are not independently confirmed.",
+      "impact": "Some customer names, emails, account details and private source code were copied. 1Password says vaults and passwords were not reached. No newer update found.",
+      "stated_cause": "An attacker got into an employee GitHub account. How, and who, is unknown.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Newswav (Reuters)",
-          "url": "https://newswav.com/article/oil-prices-rebound-weekly-as-hormuz-attacks-revive-supply-concerns-dollar-g-A2611_Auk6cV"
+          "name": "1Password",
+          "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
         },
         {
-          "name": "Invezz",
-          "url": "https://invezz.com/news/2026/11/26/oil-price-today-hormuz-tanker-attacks-brent/"
-        }
-      ]
-    },
-    {
-      "id": "bitcoin-price-check-2026-11-28",
-      "category": "markets",
-      "title": "Bitcoin about 59K USD, down about 3 to 4 percent in a day; no crash found",
-      "started_at": "2026-11-10T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Coinbase 58,982. CoinMarketCap 59,188. CoinGecko 59,267. CoinDesk 59,085 and down 3.7 percent. Slipped below 60K. About 25 percent lower over a month. No exchange outage found.",
-      "stated_cause": "No technical or attack cause reported. This looks like an ordinary bear-market move.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/price/bitcoin"
-        },
-        {
-          "name": "CoinMarketCap",
-          "url": "https://coinmarketcap.com/currencies/bitcoin/"
-        },
-        {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/price/bitcoin"
-        },
-        {
-          "name": "CoinGecko",
-          "url": "https://www.coingecko.com/en/coins/bitcoin"
-        }
-      ]
-    },
-    {
-      "id": "faa-ground-stops-check-2026-11-28",
-      "category": "aviation",
-      "title": "FAA shows no ground stops or system outages",
-      "started_at": "2026-11-28T18:49:00Z",
-      "status": "resolved",
-      "impact": "Only a small voluntary taxi delay at Phoenix (16 to 30 minutes) and routine closures to some private and military aircraft.",
-      "stated_cause": "None needed. No official source reports an air traffic system problem.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "FAA NAS status",
-          "url": "https://nasstatus.faa.gov"
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
         }
       ]
     },
@@ -221,40 +217,40 @@
       ]
     },
     {
-      "id": "cook-county-court-portal-2026-11-28",
-      "category": "other",
-      "title": "Cook County (Chicago) court clerk online portal down after cybersecurity incident",
-      "started_at": "2026-11-28T00:00:00Z",
-      "status": "ongoing",
-      "impact": "The online portal is down. Other impact and restore time unknown. Seen only as headlines on a news roundup page.",
-      "stated_cause": "Described as a cybersecurity incident. Cause and who did it are unknown.",
-      "confirmed": false,
+      "id": "faa-ground-stops-check-2026-11-29",
+      "category": "aviation",
+      "title": "FAA shows no ground stops or system outages",
+      "started_at": "2026-11-29T00:25:00Z",
+      "status": "resolved",
+      "impact": "Only routine airport closures to some private and military aircraft are listed. No delays or ground stops at 00:25 UTC.",
+      "stated_cause": "None needed. No official source reports an air traffic system problem.",
+      "confirmed": true,
       "sources": [
         {
-          "name": "The Perimeter (headline roundup)",
-          "url": "https://theperimetersite.com/hacked-today"
+          "name": "FAA NAS status",
+          "url": "https://nasstatus.faa.gov"
         }
       ]
     }
   ],
   "connection_assessment": {
-    "verdict": "unknown",
+    "verdict": "unrelated",
     "confidence": "low",
-    "reasoning": "The UK benefits department calls its incident a deliberate break-in attempt, and Downing Street sees no sign other departments were hit. Allstate has not given a cause. 1Password and SAP both report GitHub break-ins, but no official source links them to each other or to the rest.",
-    "would_change_my_mind": "An official statement blaming the same company or attacker, or several large systems in different sectors failing at the same moment, would make me think they are connected."
+    "reasoning": "The UK benefits department says it was a cyber attack, but nobody has said who did it. Allstate, Cloudflare and the Air Force reports have no stated cause, and no one has tied them to the UK case. No official source links any of these events.",
+    "would_change_my_mind": "An official statement blaming the same company or attacker, or several big systems in different fields failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No confirmed link between incidents and no sign of widespread failure."
+    "reason": "No confirmed link between incidents and no sign of widespread failure. Markets and aviation look normal."
   },
-  "prep_note": "Stay calm. UK benefit claimants should use phone lines for urgent matters and keep records. Allstate customers can pay and file claims by phone; save receipts and claim numbers. Be careful with emails or texts that claim to come from these companies. Keep offline copies of key documents.",
+  "prep_note": "If you use UK benefits, call the helpline for urgent needs and keep records of any missed deadlines. Allstate customers can use the phone line. Use strong, unique passwords and turn on two-step sign-in. Watch for scam emails that mention these outages.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 80228,
-    "output": 6684,
+    "input": 78849,
+    "output": 6044,
     "searches": 6,
-    "cost_usd": 0.2873
+    "cost_usd": 0.2781
   },
   "source_health": [
     {
@@ -262,7 +258,11 @@
       "ok": true
     },
     {
-      "name": "CISA advisories (RSS)",
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
@@ -270,20 +270,16 @@
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "CISA advisories (RSS)",
       "ok": true
     },
     {
       "name": "Azure status (RSS)",
       "ok": true
-    },
-    {
-      "name": "AWS Health (RSS)",
-      "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-11-28T18:49:59.234Z",
+    "at": "2026-11-29T00:26:38.015Z",
     "reason": "new confirmed critical-sector event"
   }
 }
