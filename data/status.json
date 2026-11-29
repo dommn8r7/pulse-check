@@ -1,62 +1,42 @@
 {
-  "generated_at": "2026-11-29T08:37:47.512Z",
+  "generated_at": "2026-11-29T17:40:28.015Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "UK benefits websites are still offline for a third day after a cyber incident. A report also says the US Air Force cloud was hacked, on top of other US agency breaches. No official source links them or names a hacker. Stocks and crypto show no crash.",
+  "summary": "UK benefits websites are still down after a cyber incident. Reports on the US Air Force cloud hack now differ on how serious it is. College Board's financial aid form is also offline after a breach. No official source links these, and Bitcoin shows no crash.",
   "events": [
     {
       "id": "uk-dwp-cyber-incident-2026-11-27",
       "category": "other",
-      "title": "UK benefits department sites still offline after cyber incident (day 3)",
-      "started_at": "2026-11-26T22:00:00Z",
+      "title": "UK benefits department online services still down after cyber incident",
+      "started_at": "2026-11-26T21:00:00Z",
       "status": "ongoing",
-      "impact": "Pension, Universal Credit and PIP online accounts were still down Saturday. Payments continue, though some claimants say theirs were late. Staff systems were restored Friday. No restore date.",
-      "stated_cause": "The department says it found a cyber incident and took services offline as a precaution. Nobody has said who did it. It is working with the UK cyber agency NCSC.",
+      "impact": "Universal Credit, disability benefit and state pension online services were still not confirmed restored Sunday morning. The department says scheduled payments continue. Some reports warn manual payments could pile up.",
+      "stated_cause": "The department says it took services offline as a precaution after a cyber incident. Downing Street could not rule out a malicious attack. Nobody has said who did it.",
       "confirmed": true,
       "sources": [
         {
-          "name": "ITV News",
-          "url": "https://www.itv.com/news/2026-11-28/pensions-and-benefits-services-remain-down-after-cyber-incident"
-        },
-        {
           "name": "Computer Weekly",
           "url": "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline"
+        },
+        {
+          "name": "ITV News",
+          "url": "https://www.itv.com/news/2026-11-28/pensions-and-benefits-services-remain-down-after-cyber-incident"
         }
       ]
     },
     {
       "id": "air-force-cloud-hack-reports-2026-11-28",
       "category": "cisa",
-      "title": "Reuters: hackers breached Air Force Cloud One; officials call it minor",
+      "title": "Air Force Cloud One hack: Reuters and AP sources differ on seriousness",
       "started_at": "2026-11-27T00:00:00Z",
       "status": "ongoing",
-      "impact": "Reuters sources say app updates were blocked and some moves to the platform paused. An AP source says no classified or mission-critical systems were touched. Sources differ on how serious it is.",
-      "stated_cause": "Unknown. Who did it and whether data was taken are not known. The Pentagon will not discuss its networks. A source told AP the White House security councils are investigating.",
+      "impact": "Reuters sources say updates were frozen, a move of office apps was paused, and Cyber Command was called in. An AP source says the hack was a minor nuisance and hit no classified or mission-critical systems.",
+      "stated_cause": "Unknown. Reuters says it was found in the past month. AP's source says hackers got in early in 2026. Nobody has named the hackers. The Air Force will not comment on its networks.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Defense News (Reuters)",
-          "url": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/"
-        },
-        {
-          "name": "Fox 5 NY (AP)",
-          "url": "https://www.fox5ny.com/news/hackers-infiltrated-air-force-systems-was-more-nuisance-than-threat-source-says"
-        }
-      ]
-    },
-    {
-      "id": "us-agency-breaches-2026-11-24",
-      "category": "cisa",
-      "title": "Several US agencies report recent hacks: CIA, ODNI, Treasury unit, FBI",
-      "started_at": "2026-11-24T00:00:00Z",
-      "status": "ongoing",
-      "impact": "The CIA said some unclassified systems were exposed, and the ODNI said it was affected too. Treasury's FinCEN says it is looking into an intrusion. Two FBI incidents were also reported. Data loss is unclear.",
-      "stated_cause": "Unknown. No hacker has been named in what I saw. Reports do not say whether these cases share a method or a group.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/policy/defense/6245197-air-force-cloud-one-hack/"
+          "name": "SecurityWeek (AP)",
+          "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
         },
         {
           "name": "Korea Herald (Reuters)",
@@ -67,36 +47,60 @@
     {
       "id": "college-board-css-profile-2026-11-28",
       "category": "other",
-      "title": "College Board turns off CSS Profile aid form after unauthorized access",
-      "started_at": "2026-11-28T00:00:00Z",
+      "title": "College Board turns off CSS Profile and new sign-ups after breach",
+      "started_at": "2026-11-26T12:00:00Z",
       "status": "ongoing",
-      "impact": "The financial aid form and new account sign-ups are unavailable. No return date. The Dec 5 SAT is still on. Whether personal data was taken is not yet clear.",
-      "stated_cause": "College Board says it shut the system off after unauthorized activity. Its early view is that advanced AI tools were used. I saw only one report of this, so it is not yet confirmed.",
-      "confirmed": false,
+      "impact": "The financial aid form and new accounts are off. Some aid deadlines fall on Dec 1. College Board says a small group of users had names and emails exposed. It says test scores were not touched.",
+      "stated_cause": "College Board says attackers used AI tools to find a flaw in a sign-up page. It also says a separate vendor holding aid files was breached, and it thinks the two are linked. No group has claimed it.",
+      "confirmed": true,
       "sources": [
         {
-          "name": "Nacionale (cites College Board and CBS)",
-          "url": "https://www.nacionale.com/en/articles/is-css-profile-down-college-board-cyberattack-financial-aid-deadline-what-to-do"
+          "name": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/"
+        },
+        {
+          "name": "Startup Fortune (cites BleepingComputer)",
+          "url": "https://startupfortune.com/college-board-takes-css-profile-offline-after-hack-it-ties-to-ai-tools/"
+        }
+      ]
+    },
+    {
+      "id": "us-agency-breaches-2026-11-24",
+      "category": "cisa",
+      "title": "Several US agencies report recent hacks: CIA, FBI, Treasury and others",
+      "started_at": "2026-11-24T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Reuters counts at least six other recent US government incidents, including two at the FBI, a Treasury hack and a breach at two spy agencies. How much data was lost is unclear.",
+      "stated_cause": "Unknown. No hacker has been named in what I saw. Reports do not say whether these cases share a method or a group.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Korea Herald (Reuters)",
+          "url": "https://www.koreaherald.com/article/10952806"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/defense/6245197-air-force-cloud-one-hack/"
         }
       ]
     },
     {
       "id": "allstate-outage-2026-11-26",
       "category": "other",
-      "title": "Allstate website and app outage in day 7; reports conflict on recovery",
+      "title": "Allstate website and app outage, day 7; access partly back",
       "started_at": "2026-11-23T13:00:00Z",
       "status": "ongoing",
-      "impact": "Customers and agents had trouble paying, renewing and filing claims online. Allstate says coverage is not affected and there are no late fees. Phone and local offices still work.",
-      "stated_cause": "Allstate has not named a cause. No official source reports a cyber attack. Insurance Journal says the login page returned early Saturday. A user-report site shows many people still locked out.",
+      "impact": "Customers and agents could not pay, quote or file claims online. One report says the outage notice came down Saturday and more people could log in. Allstate has not said it is fully fixed. No late fees.",
+      "stated_cause": "Allstate has not named a cause. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Nacionale (cites Insurance Journal)",
-          "url": "https://www.nacionale.com/en/articles/was-allstate-hacked-outage-cause-cyberattack-customer-data-what-we-know"
+          "name": "The Florida Press",
+          "url": "https://www.thefloridapress.com/news/allstate-outage-drags-through-thanksgiving-week-as-florida-agents-lose-access-to"
         },
         {
-          "name": "Instatus user reports",
-          "url": "https://instatus.com/now/allstate.com"
+          "name": "StatusIsDown",
+          "url": "https://statusisdown.com/en/articles/allstate-outage-continues-claims-phone-november-2026"
         }
       ]
     },
@@ -106,7 +110,7 @@
       "title": "Cloudflare status page still shows degraded Sites and Services",
       "started_at": "2026-11-26T16:03:00Z",
       "status": "ongoing",
-      "impact": "The status page lists Sites and Services as degraded performance, last changed 03:24 UTC Nov 29. Earlier reports said dashboard and API requests failed while sites stayed up.",
+      "impact": "The status page lists Sites and Services as degraded performance, last changed 03:24 UTC Nov 29. I found no news reports of wide customer impact.",
       "stated_cause": "Cloudflare has not said what caused it. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
@@ -119,40 +123,40 @@
     {
       "id": "iran-gulf-escalation-2026-11-13",
       "category": "geopolitical",
-      "title": "Iran says more tankers hit mines near Hormuz; Reuters could not verify",
+      "title": "Iran says tankers hit mines near Hormuz; oil up about 3 percent on the week",
       "started_at": "2026-11-13T00:00:00Z",
       "status": "ongoing",
-      "impact": "Iran's Guards say two more tankers caught fire Saturday. Tanker traffic is reported sharply down. I did not check oil prices this run. A WSJ report says the US is probing Iran over cyber attacks on tankers.",
-      "stated_cause": "Iran says the ships hit mines on routes it banned. The US says it disabled a ship leaving an Iranian port on Nov 26. Many claims are unverified.",
+      "impact": "Brent crude settled near 95 USD Friday, up about 3 percent for the week, below 100 USD. Iran's claims of mine hits are not independently confirmed. UKMTO classed one Nov 25 tanker strike as an attack.",
+      "stated_cause": "Iran says ships hit mines on banned routes. A Houthi attack on a Saudi refinery was also reported. Many claims are unverified.",
       "confirmed": true,
       "sources": [
         {
-          "name": "IBTimes (Reuters report)",
-          "url": "https://www.ibtimes.com.au/iran-claims-tankers-hit-mines-strait-hormuz-1879510"
+          "name": "Newswav (Reuters report)",
+          "url": "https://newswav.com/article/oil-prices-rebound-weekly-as-hormuz-attacks-revive-supply-concerns-dollar-g-A2611_Auk6cV"
         },
         {
-          "name": "CBS News live updates",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+          "name": "Middle East Monitor",
+          "url": "https://www.middleeastmonitor.com/20261127-oil-prices-rise-after-tankers-hit-mines-in-strait-of-hormuz/"
         }
       ]
     },
     {
       "id": "bitcoin-price-check-2026-11-28",
       "category": "markets",
-      "title": "Bitcoin about 59K USD; no crash found, steady downtrend",
+      "title": "Bitcoin near 59K USD; no crash found, steady downtrend",
       "started_at": "2026-11-10T00:00:00Z",
       "status": "ongoing",
-      "impact": "CoinMarketCap 59,188 (down about 3.8 percent in 24h, may be a cached page). CoinGecko 59,464 (down 0.4 percent; 24h range 58.9K to 59.8K). US stock markets are closed for the weekend.",
-      "stated_cause": "No technical or attack cause reported. Press points to selling and ETF outflows after Bitcoin fell from its 2025 high near 126K.",
+      "impact": "Price sites show about 58.7K to 59.9K, with 24h moves of roughly minus 1 to plus 1 percent. One report says Bitcoin is down about 22 percent in November. I did not check US stock indexes; markets are closed for the weekend.",
+      "stated_cause": "No technical or attack cause reported. Press points to ETF outflows and selling. Bitcoin is about 53 percent below its 2025 high.",
       "confirmed": true,
       "sources": [
         {
-          "name": "CoinMarketCap",
-          "url": "https://coinmarketcap.com/currencies/bitcoin/"
+          "name": "Coinglass",
+          "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
-          "name": "CoinGecko",
-          "url": "https://www.coingecko.com/en/coins/bitcoin"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/BTC-USD/"
         }
       ]
     },
@@ -162,7 +166,7 @@
       "title": "CISA adds 3 actively exploited flaws to its catalog",
       "started_at": "2026-11-27T00:00:00Z",
       "status": "ongoing",
-      "impact": "Covers two OSGeo GeoServer flaws and one Drupal Core flaw. A routine notice, not an emergency directive. No newer CISA notice in the feed.",
+      "impact": "Covers two GeoServer flaws and one Drupal Core flaw. A routine notice, not an emergency directive. No newer CISA notice in the feed.",
       "stated_cause": "CISA cites active exploitation. It names no attacker and links the flaws to no incident above.",
       "confirmed": true,
       "sources": [
@@ -175,11 +179,11 @@
     {
       "id": "faa-ground-stops-check-2026-11-29",
       "category": "aviation",
-      "title": "FAA shows no ground stops or system outages",
-      "started_at": "2026-11-29T08:36:00Z",
-      "status": "resolved",
-      "impact": "At 08:36 UTC the FAA feed lists only routine airport closures to some private and military aircraft. No delays or ground stops.",
-      "stated_cause": "None needed. No official source reports an air traffic system problem.",
+      "title": "FAA shows weather and volume delays only; no system outage",
+      "started_at": "2026-11-29T17:39:00Z",
+      "status": "ongoing",
+      "impact": "At 17:39 UTC the FAA lists a wind delay program at San Francisco and short Florida delays with some ground stops tied to traffic volume and thunderstorms. No air traffic system failure listed.",
+      "stated_cause": "Wind, thunderstorms and traffic volume. No official source reports an air traffic system problem.",
       "confirmed": true,
       "sources": [
         {
@@ -192,21 +196,21 @@
   "connection_assessment": {
     "verdict": "unknown",
     "confidence": "low",
-    "reasoning": "The UK benefits outage is called a cyber incident, but nobody has named a cause or a hacker. The US agency breaches and the Air Force report have no named hacker either. Allstate and Cloudflare have no stated cause. No official source links any of these.",
-    "would_change_my_mind": "An official statement naming the same attacker or company behind several of these, or big systems in different sectors failing at the same moment."
+    "reasoning": "The UK benefits outage is called a cyber incident, but nobody has named a cause or hacker. The Air Force, College Board and other US agency hacks have no named hacker either. Allstate and Cloudflare have no stated cause. No official source links any of them.",
+    "would_change_my_mind": "An official statement blaming the same company or attacker, or several big systems in different sectors failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Several government and company incidents, but no confirmed link and no wide failure of critical services."
+    "reason": "No confirmed link between incidents and no sign of a market or air traffic disruption."
   },
-  "prep_note": "No need to change plans. UK benefit claimants should use phone lines, keep records, and watch for scam messages claiming to be from the department. Allstate customers can call. Keep apps and devices updated and use unique passwords.",
+  "prep_note": "Nothing urgent for most people. If you use UK benefit services, check your payment dates and use the phone lines if you need help. College Board users should watch for official emails, reset passwords and be wary of phishing. Allstate customers can phone in claims. Keep normal backups and use strong passwords.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 79861,
-    "output": 7312,
+    "input": 80667,
+    "output": 5786,
     "searches": 6,
-    "cost_usd": 0.2928
+    "cost_usd": 0.2792
   },
   "source_health": [
     {
@@ -218,7 +222,7 @@
       "ok": true
     },
     {
-      "name": "FAA NAS status",
+      "name": "Cloudflare status",
       "ok": true
     },
     {
@@ -226,16 +230,16 @@
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "FAA NAS status",
       "ok": true
     }
   ],
-  "alert_held": {
-    "at": "2026-11-29T08:36:55.965Z",
+  "alert_sent": {
+    "at": "2026-11-29T17:39:48.917Z",
     "reason": "new confirmed critical-sector event"
   }
 }

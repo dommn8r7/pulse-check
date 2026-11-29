@@ -47,7 +47,9 @@
     "cloudflare-dashboard-api-2026-11-26",
     "air-force-cloud-hack-reports-2026-11-28",
     "us-stocks-check-2026-11-27",
-    "faa-ground-stops-check-2026-11-29"
+    "faa-ground-stops-check-2026-11-29",
+    "college-board-css-profile-2026-11-28",
+    "us-agency-breaches-2026-11-24"
   ],
   "last_alert_rank": -1,
   "spend": {
@@ -62,7 +64,7 @@
     "2026-11-26": 0.8269,
     "2026-11-27": 0.5754,
     "2026-11-28": 0.871,
-    "2026-11-29": 0.5709
+    "2026-11-29": 0.8501
   },
   "consecutive_failures": 0,
   "failure_alerted": false
