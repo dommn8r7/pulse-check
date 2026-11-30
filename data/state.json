@@ -49,7 +49,11 @@
     "us-stocks-check-2026-11-27",
     "faa-ground-stops-check-2026-11-29",
     "college-board-css-profile-2026-11-28",
-    "us-agency-breaches-2026-11-24"
+    "us-agency-breaches-2026-11-24",
+    "sap-github-cyberattack-2026-11",
+    "faa-ground-stops-check-2026-11-30",
+    "bitcoin-price-check-2026-11-30",
+    "cisa-kev-additions-2026-11-30"
   ],
   "last_alert_rank": -1,
   "spend": {
@@ -65,7 +69,7 @@
     "2026-11-27": 0.5754,
     "2026-11-28": 0.871,
     "2026-11-29": 1.1258,
-    "2026-11-30": 0.2688
+    "2026-11-30": 0.547
   },
   "consecutive_failures": 0,
   "failure_alerted": false
