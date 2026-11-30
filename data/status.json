@@ -1,22 +1,26 @@
 {
-  "generated_at": "2026-11-29T23:58:44.652Z",
+  "generated_at": "2026-11-30T07:55:42.635Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "The UK benefits department now says its outage was a deliberate cyber attack. Online services are still down, but payments continue. College Board's aid form is also still offline. No official source links these cases, and Bitcoin shows no crash.",
+  "summary": "UK benefits online services are still offline after a confirmed cyber attack, but payments continue. College Board's aid form is still down, with some deadlines on Dec 1. No official source links the cases, and Bitcoin shows no crash.",
   "events": [
     {
       "id": "uk-dwp-cyber-incident-2026-11-27",
       "category": "other",
-      "title": "UK benefits department says outage was a deliberate cyber attack; online services still down",
+      "title": "UK benefits department cyber attack: online services still offline",
       "started_at": "2026-11-26T21:00:00Z",
       "status": "ongoing",
-      "impact": "Online state pension, Universal Credit and disability benefit services are still off for the public. Internal systems are back. Extra phone staff start Monday. No date for restoration. Officials say no sign personal data was taken.",
-      "stated_cause": "The department says someone tried to gain unauthorised access. It is working with the National Cyber Security Centre. Nobody has said who did it.",
+      "impact": "State pension, Universal Credit and disability benefit portals are still off for the public as of Monday. Internal systems are back. Extra phone staff start today. Payments continue and there is no restore date.",
+      "stated_cause": "The department says someone tried to gain unauthorised access. It is working with the National Cyber Security Centre. A government source says who did it is still being investigated.",
       "confirmed": true,
       "sources": [
         {
-          "name": "ITV News",
-          "url": "https://www.itv.com/news/2026-11-28/dwp-confirms-it-was-targeted-by-cyber-attack"
+          "name": "GOV.UK (DWP update)",
+          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+        },
+        {
+          "name": "LBC",
+          "url": "https://www.lbc.co.uk/article/dwp-services-offline-cyber-attack-5Hjdngq_2/"
         },
         {
           "name": "Yahoo News (BBC report)",
@@ -27,20 +31,24 @@
     {
       "id": "college-board-css-profile-2026-11-28",
       "category": "other",
-      "title": "College Board financial aid form and new sign-ups still offline after breach",
+      "title": "College Board aid form and new sign-ups still offline after breach",
       "started_at": "2026-11-26T12:00:00Z",
       "status": "ongoing",
-      "impact": "The CSS Profile is still off as of Sunday, with some aid deadlines on Dec 1. No restore date. Names and emails of some users were exposed. Aid form data theft is not confirmed. Test scores were not touched.",
-      "stated_cause": "College Board says its early view is that attackers used sophisticated AI tools. It says similar tools were used against other big groups. No group has claimed it.",
+      "impact": "The CSS Profile and new accounts are still suspended. Some aid deadlines are Dec 1. No restore date. Names and emails were exposed and some password resets were started. Theft of aid form data is not confirmed.",
+      "stated_cause": "College Board says its early view is that attackers used sophisticated AI tools. One report says a vendor holding aid data had a separate, linked breach. No group has claimed it.",
       "confirmed": true,
       "sources": [
         {
-          "name": "College Board security update",
-          "url": "https://newsroom.collegeboard.org/securityupdate"
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/college-board-suspends-services-security-030422138.html"
         },
         {
-          "name": "Daily News EN",
-          "url": "https://dailynewsen.com/news/college-board-hackers-ai-student-accounts"
+          "name": "The College Investor",
+          "url": "https://thecollegeinvestor.com/93156/css-profile-down-college-board-hack/"
+        },
+        {
+          "name": "College Board security update",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
         }
       ]
     },
@@ -50,7 +58,7 @@
       "title": "Air Force Cloud One hack: reports differ on how serious it is",
       "started_at": "2026-11-27T00:00:00Z",
       "status": "ongoing",
-      "impact": "Reuters sources said updates were frozen and Cyber Command was called in. An AP source said critical systems were not hit. CBS reports a separate recent CIA hack did not disrupt classified systems. No new facts found this run.",
+      "impact": "Reuters sources said updates were frozen. An AP source said critical systems were not hit. No new facts found this run.",
       "stated_cause": "Unknown. Nobody has named the hackers. The Air Force will not comment on its networks.",
       "confirmed": true,
       "sources": [
@@ -65,13 +73,33 @@
       ]
     },
     {
+      "id": "sap-github-cyberattack-2026-11",
+      "category": "cisa",
+      "title": "SAP says hackers got into its code storage; customer data breach not shown",
+      "started_at": "2026-11-25T00:00:00Z",
+      "status": "ongoing",
+      "impact": "SAP found odd activity on GitHub. Hackers reportedly used stolen staff tokens to copy and change source code. One report says there is no evidence of a customer data breach. Start date is approximate.",
+      "stated_cause": "Reported use of stolen employee access tokens. Nobody has named the attackers.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/"
+        },
+        {
+          "name": "The Perimeter (news roundup)",
+          "url": "https://theperimetersite.com/hacked-today"
+        }
+      ]
+    },
+    {
       "id": "swiss-critical-infrastructure-ai-attacks-2026-11-27",
       "category": "cisa",
       "title": "Switzerland reportedly confirms AI-aided hacks of critical infrastructure operators",
       "started_at": "2026-11-27T00:00:00Z",
       "status": "ongoing",
-      "impact": "I saw only a headline. Details on which operators, what was hit and whether services were disrupted are unknown to me.",
-      "stated_cause": "Headline says AI-assisted attacks. Nobody named in what I saw. I could not read the full report.",
+      "impact": "I saw only a headline from Nov 27. Which operators were hit, and whether services were disrupted, is unknown to me.",
+      "stated_cause": "Headline says AI-assisted attacks. No one is named in what I saw.",
       "confirmed": false,
       "sources": [
         {
@@ -86,8 +114,8 @@
       "title": "Cloudflare status page still shows degraded Sites and Services",
       "started_at": "2026-11-26T16:03:00Z",
       "status": "ongoing",
-      "impact": "The status page, updated 23:53 UTC, still lists Sites and Services as degraded performance, last changed 03:24 UTC Nov 29. I found no news reports of wide customer impact.",
-      "stated_cause": "Cloudflare has not said what caused it. No official source reports a cyber attack.",
+      "impact": "The status feed updated 07:16 UTC still lists Sites and Services as degraded, last changed Nov 29 at 03:24 UTC. I found no news reports of wide customer impact.",
+      "stated_cause": "Cloudflare has not said. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
         {
@@ -97,13 +125,13 @@
       ]
     },
     {
-      "id": "faa-ground-stops-check-2026-11-29",
+      "id": "faa-ground-stops-check-2026-11-30",
       "category": "aviation",
-      "title": "FAA shows traffic-volume and wind delays only; no system outage",
-      "started_at": "2026-11-29T17:39:00Z",
+      "title": "FAA feed shows no delays or system outage; only airport closure notices",
+      "started_at": "2026-11-30T07:54:00Z",
       "status": "ongoing",
-      "impact": "At 23:57 UTC the FAA lists volume delays at Newark and White Plains, Florida ground stops tied to traffic volume, and wind delays at San Francisco. No air traffic system failure listed.",
-      "stated_cause": "Traffic volume and wind. No official source reports an air traffic system problem.",
+      "impact": "At 07:54 UTC the FAA feed lists a short LaGuardia closure notice (except helicopters) until 11:00 UTC and routine long-running notices. No ground stops or air traffic system failure listed.",
+      "stated_cause": "Routine airport notices. No official source reports an air traffic system problem.",
       "confirmed": true,
       "sources": [
         {
@@ -113,13 +141,13 @@
       ]
     },
     {
-      "id": "bitcoin-price-check-2026-11-28",
+      "id": "bitcoin-price-check-2026-11-30",
       "category": "markets",
       "title": "Bitcoin near 60K USD; no crash, up about 2 percent in 24 hours",
       "started_at": "2026-11-10T00:00:00Z",
       "status": "ongoing",
-      "impact": "Coinglass shows about 60.6K, with a 24h range of 58.2K to 61.0K. Bitcoin is down about 22 percent in a month. US stock indexes not checked; markets were closed for the weekend.",
-      "stated_cause": "No technical or attack cause reported. Coinglass notes US Bitcoin ETFs had 389M USD of outflows on Nov 27.",
+      "impact": "Coinglass shows about 60.6K, 24h range 58.2K to 61.0K. CoinGecko shows about 59.6K. Down about 22 percent in a month, a slow slide. US stocks not checked; US markets have not opened yet today.",
+      "stated_cause": "No technical or attack cause reported. Coverage points to investor losses and a debate over a market bottom.",
       "confirmed": true,
       "sources": [
         {
@@ -129,26 +157,34 @@
         {
           "name": "OKX",
           "url": "https://www.okx.com/en-us/price/bitcoin-btc"
+        },
+        {
+          "name": "CoinGecko",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
         }
       ]
     },
     {
       "id": "iran-gulf-escalation-2026-11-13",
       "category": "geopolitical",
-      "title": "Hormuz tanker attacks continue; Brent near 95 USD, up about 3 percent on the week",
+      "title": "Hormuz clashes continue; Brent near 95 USD, down about 20 percent in November",
       "started_at": "2026-11-13T00:00:00Z",
       "status": "ongoing",
-      "impact": "Brent settled near 95.44 USD Friday, below 100 USD. UKMTO confirmed one tanker hit by a projectile on Nov 26. Iran's mine claims are not independently confirmed. The US says it disabled a ship that tried to breach its blockade.",
-      "stated_cause": "Iran says ships hit mines in banned waters. The Houthis claim a strike on a Saudi refinery. Many claims are unverified.",
+      "impact": "CENTCOM says a US aircraft destroyed an Iranian sea drone laying mines on Nov 29. Brent traded about 95 to 96 USD Monday. Gulf exports held near 15 million barrels a day. Oil is not spiking.",
+      "stated_cause": "Iran says ships hit mines in banned waters and the strait stays closed until its terms are met. Many claims are unverified. The WSJ reported the US is probing Iran's role in cyberattacks on up to 50 tankers.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Newswav (Reuters report)",
-          "url": "https://newswav.com/article/oil-prices-rebound-weekly-as-hormuz-attacks-revive-supply-concerns-dollar-g-A2611_Auk6cV"
+          "name": "Trading and Investment News",
+          "url": "https://www.tradingandinvestmentnews.co.uk/strait-of-hormuz-us-destroys-mine-drone/"
         },
         {
-          "name": "Middle East Monitor",
-          "url": "https://www.middleeastmonitor.com/20261127-oil-prices-rise-after-tankers-hit-mines-in-strait-of-hormuz/"
+          "name": "PiQMarkets (Reuters data)",
+          "url": "https://piqmarkets.com/story/brent-heads-for-first-monthly-drop-since-june-as-gulf-exports-continue"
+        },
+        {
+          "name": "MarineLink (Reuters)",
+          "url": "https://www.marinelink.com/news/oil-prices-rise-hormuz-vessel-attacks-544564"
         }
       ]
     },
@@ -167,48 +203,28 @@
           "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
         }
       ]
-    },
-    {
-      "id": "allstate-outage-2026-11-26",
-      "category": "other",
-      "title": "Allstate website and app outage; not rechecked this run",
-      "started_at": "2026-11-23T13:00:00Z",
-      "status": "ongoing",
-      "impact": "Last run: customers could not pay or file claims online, and access was partly back. I found no newer report this run, so the current state is unknown.",
-      "stated_cause": "Allstate has not named a cause. No official source reports a cyber attack.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "The Florida Press",
-          "url": "https://www.thefloridapress.com/news/allstate-outage-drags-through-thanksgiving-week-as-florida-agents-lose-access-to"
-        }
-      ]
     }
   ],
   "connection_assessment": {
-    "verdict": "possibly_related",
+    "verdict": "unknown",
     "confidence": "low",
-    "reasoning": "The UK benefits attack has no named cause or culprit. College Board blames AI tools and says similar tools hit other big groups, but names none. No official source links these cases to each other, to the Air Force hack, or to the Cloudflare and Allstate problems.",
-    "would_change_my_mind": "An official statement blaming the same attacker or company, or several big systems failing at the same moment, would make me think they are connected."
+    "reasoning": "The UK benefits attack has no named cause or culprit; officials only say it was deliberate. College Board blames AI-assisted hackers and says similar tools hit other groups, but names no one. No official source links these cases, and the Air Force and SAP cases have no named cause. Bitcoin, oil and flights show no sign of a shared problem.",
+    "would_change_my_mind": "An official statement blaming the same attacker or company for several of these cases, or big systems in different sectors failing at the same time."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "The UK benefits attack is serious but is one organisation. Nothing shows a wider spread or link."
+    "reason": "No confirmed sign of linked or spreading failures. The main cases are already known, and no new official link has appeared."
   },
-  "prep_note": "If you use UK benefits or pension services, call the phone lines instead of waiting online; the department says no one will be penalised. If you need the College Board aid form, check with each college about deadline extensions. Reset passwords only on official sites. Keep some cash and normal backups handy.",
+  "prep_note": "If you use UK benefits, call your usual benefit line if a payment is late. If you need the CSS Profile, contact each college about its deadline. Change College Board passwords only on its own site. Ignore emails or texts with links about these breaches.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 82365,
-    "output": 5099,
+    "input": 77600,
+    "output": 5358,
     "searches": 6,
-    "cost_usd": 0.2757
+    "cost_usd": 0.2688
   },
   "source_health": [
-    {
-      "name": "Cloudflare status",
-      "ok": true
-    },
     {
       "name": "Google Cloud incidents",
       "ok": true
@@ -226,8 +242,16 @@
       "ok": true
     },
     {
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
       "name": "FAA NAS status",
       "ok": true
     }
-  ]
+  ],
+  "alert_held": {
+    "at": "2026-11-30T07:55:05.250Z",
+    "reason": "new confirmed critical-sector event"
+  }
 }
