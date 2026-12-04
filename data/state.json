@@ -61,7 +61,8 @@
     "cisa-kev-acronis-2026-12-03",
     "ai-assisted-breaches-doordash-aba-2026-12-03",
     "woolworths-breach-2026-12-04",
-    "cloudflare-degraded-2026-11-26"
+    "cloudflare-degraded-2026-11-26",
+    "cisa-kev-ping-azure-2026-12-04"
   ],
   "last_alert_rank": -1,
   "spend": {
@@ -78,7 +79,7 @@
     "2026-12-01": 0.2892,
     "2026-12-02": 0.2925,
     "2026-12-03": 0.2749,
-    "2026-12-04": 0.5564
+    "2026-12-04": 0.8442
   },
   "consecutive_failures": 0,
   "failure_alerted": false
