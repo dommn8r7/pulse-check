@@ -1,42 +1,74 @@
 {
-  "generated_at": "2026-12-03T11:19:04.562Z",
+  "generated_at": "2026-12-04T07:46:36.451Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "European Commission staff lost core IT systems, including remote access, on Thursday morning. The cause is unknown and the Commission has not commented. UK benefits and College Board outages continue. No official source links these events. Bitcoin is down, but no exchange problem was found.",
+  "summary": "Bitcoin fell about 9 to 13 percent in a day, to roughly 51,000 to 54,000 dollars. Coverage points to fears about weak encryption plus rate worries. I found no exchange outages or stock halts. The EU Commission says its IT outage came from maintenance. No official source links any of these events.",
   "events": [
     {
-      "id": "eu-commission-it-outage-2026-12-03",
-      "category": "other",
-      "title": "European Commission internal IT systems down",
-      "started_at": "2026-12-03T08:30:00Z",
+      "id": "bitcoin-price-check-2026-12-03",
+      "category": "markets",
+      "title": "Bitcoin down sharply; no exchange problem or stock halt found",
+      "started_at": "2026-12-03T00:00:00Z",
       "status": "ongoing",
-      "impact": "Thousands of staff lost the work VPN, email and shared drives. The IT helpdesk warned of general slowness. Teams still worked. No restore time has been given.",
-      "stated_cause": "Unknown. Officials cite a network problem. The Commission did not answer press questions. It disclosed a separate AI-assisted attack campaign (seen 22 Oct) in November. No source links the two.",
+      "impact": "Price checks agree: about 51.1K to 53.9K dollars, down 9 to 14 percent in 24 hours. US stocks moved little Thursday (Dow down 0.2 percent, Nasdaq up 0.3 percent). I found no halts or exchange outages.",
+      "stated_cause": "Coverage cites fears about weak encryption and rate worries. The encryption claim comes from a secondhand report and is not verified. No technical or attack cause was reported.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Cybersecuritynews (citing Euronews)",
-          "url": "https://cybersecuritynews.com/european-commission-it-outage/"
+          "name": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/"
         },
         {
-          "name": "UA.news (citing Politico)",
-          "url": "https://ua.news/en/dovkolo-svitu/it-sistemi-evrokomisiyi-v-briusseli-viishli-z-ladu-politico"
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
+        },
+        {
+          "name": "Yahoo Finance market wrap",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        },
+        {
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-falls-275-points-s-p-500-and-nasdaq-slip-as-nvidia-and"
+        }
+      ]
+    },
+    {
+      "id": "eu-commission-it-outage-2026-12-03",
+      "category": "other",
+      "title": "European Commission IT systems down for hours",
+      "started_at": "2026-12-03T08:30:00Z",
+      "status": "ongoing",
+      "impact": "Thousands of staff lost Outlook, SharePoint and VPN for several hours. A helpdesk email said teams were working to restore normal service. I could not confirm that all systems are back.",
+      "stated_cause": "A Commission spokesperson says overnight network maintenance caused it and it is not linked to the October cyber campaign. Some staff doubted this. Nobody has been blamed for October.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Security Affairs (citing Euronews)",
+          "url": "https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html"
+        },
+        {
+          "name": "Factioz (citing Euronews)",
+          "url": "https://factioz.com/news/european-commission-internal-it-systems-outage-leaves-thousands-unable-to-work-monday-spokesperson-says-maintenance-not-cyberattack"
         }
       ]
     },
     {
       "id": "uk-dwp-cyber-incident-2026-11-27",
       "category": "other",
-      "title": "UK benefits department cyber attack: Universal Credit back, other services still offline",
+      "title": "UK benefits department cyber attack: some services still offline",
       "started_at": "2026-11-26T21:00:00Z",
       "status": "ongoing",
-      "impact": "Universal Credit online is back after six days. State pension, PIP and new online claims are still offline with no restore date. DWP says payments are not affected.",
-      "stated_cause": "DWP says it was a cyber attack and it is working with the National Cyber Security Centre. Nobody has been named.",
+      "impact": "Last confirmed: Universal Credit online is back. State pension, PIP and new online claims were still offline with no restore date. DWP says payments go on as normal. I found no newer update this run.",
+      "stated_cause": "DWP confirms a cyber attack and is working with the National Cyber Security Centre. The Cabinet Office said it is not thought to be ransomware. Nobody has been named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Around Prague (citing BBC)",
-          "url": "https://aroundprague.cz/en/news/uk/universal-credit-back-online-after-dwp-cyber-attack-what-claimants-need-to-know"
+          "name": "Benefits and Work",
+          "url": "https://benefitsandwork.co.uk/news/dwp-admits-it-has-been-hacked-as-services-stay-offline"
+        },
+        {
+          "name": "Precursor Security timeline",
+          "url": "https://precursorsecurity.com/blog/dwp-cyber-attack-universal-credit-live-updates"
         },
         {
           "name": "GOV.UK (DWP update)",
@@ -45,116 +77,68 @@
       ]
     },
     {
+      "id": "iran-gulf-escalation-2026-11-13",
+      "category": "geopolitical",
+      "title": "US-Iran fighting near Hormuz at highest level since summer; oil up three days",
+      "started_at": "2026-11-13T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Oil rose three days in a row. Brent is about 94 to 96 dollars and WTI about 87 (one outlet says Brent near 98). Tanker mine strikes were reported. Prices are volatile.",
+      "stated_cause": "US-Iran clashes and sea mines near the strait. Reports say US forces took more damage than officially stated. Iran and the US trade claims about the tanker fires.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Archyde (citing Investing)",
+          "url": "https://www.archyde.com/oil-rises-third-day-as-hormuz-clashes-intensify-supply-concerns-grow/"
+        },
+        {
+          "name": "TT News",
+          "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+        },
+        {
+          "name": "The Hans India",
+          "url": "https://www.thehansindia.com/business/brent-nears-96-as-us-iran-tensions-flare-over-hormuz-1148258"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev-acronis-2026-12-03",
+      "category": "cisa",
+      "title": "CISA adds actively exploited Acronis Backup flaw to its catalog",
+      "started_at": "2026-12-03T12:00:00Z",
+      "status": "ongoing",
+      "impact": "CISA says attackers are using a flaw in Acronis Backup software. It is a routine catalog addition. No emergency directive appears in the feed.",
+      "stated_cause": "Incorrect authorization flaw in Acronis Backup (CVE-2026-87887). No link to any outage has been reported.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CISA alert",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+        }
+      ]
+    },
+    {
       "id": "college-board-css-profile-2026-11-28",
       "category": "other",
-      "title": "College Board aid form and new sign-ups still offline after breach",
+      "title": "College Board aid form and new sign-ups offline after breach",
       "started_at": "2026-11-26T12:00:00Z",
       "status": "ongoing",
-      "impact": "CSS Profile and new accounts are still down, with no restore date. Basic account info was seen for some users. Theft of financial data is not confirmed. The Dec 5 SAT is on.",
-      "stated_cause": "College Board says attackers got into account-creation and CSS Profile systems. Investigators are looking at whether AI helped. No group has claimed it.",
+      "impact": "CSS Profile and new accounts were down as of the last update, with no restore date. I found no newer update this run. The Dec 5 SAT was said to be on.",
+      "stated_cause": "College Board says attackers got into account-creation and CSS Profile systems. No group has claimed it.",
       "confirmed": true,
       "sources": [
         {
           "name": "College Board security updates",
           "url": "https://newsroom.collegeboard.org/securityupdate"
-        },
-        {
-          "name": "Latin Times",
-          "url": "https://www.latintimes.com/css-profile-outage-colleges-flexibility-financial-aid-602067"
-        },
-        {
-          "name": "University Parent",
-          "url": "https://universityparent.com/college-board-data-breach/"
         }
       ]
     },
     {
-      "id": "delta-outage-reports-2026-12-03",
-      "category": "aviation",
-      "title": "Delta delays and computer outage claims (unconfirmed)",
-      "started_at": "2026-12-03T05:00:00Z",
-      "status": "ongoing",
-      "impact": "Passengers posted about delays at Los Angeles, Portland and Anchorage. Some departures continued. I saw no official ground stop. The FAA feed shows only airport closure notices.",
-      "stated_cause": "Unknown. Delta has not confirmed the cause or size. Cyber attack talk on social media is unverified.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Swikblog",
-          "url": "https://swikblog.com/delta-air-lines-outage-flight-delays/"
-        },
-        {
-          "name": "FAA NAS status",
-          "url": "https://nasstatus.faa.gov"
-        }
-      ]
-    },
-    {
-      "id": "shadow-cloud-pc-attack-2026-11-29",
+      "id": "cloudflare-degraded-2026-11-26",
       "category": "cloud",
-      "title": "Shadow cloud PC service shut down after attack on its GPUs",
-      "started_at": "2026-11-29T14:00:00Z",
-      "status": "ongoing",
-      "impact": "Subscribers could not start their cloud PCs. The service was shut down. Regions return in stages, with some due back Thursday morning. I saw one outlet only.",
-      "stated_cause": "The company CTO says AI agents attacked its graphics chips, likely to mine crypto. He says user data was not the goal. Not independently confirmed.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "IT-Connect",
-          "url": "https://www.it-connect.tech/shadow-outage-ai-agents-behind-an-attack-aimed-at-its-gpus/"
-        }
-      ]
-    },
-    {
-      "id": "bitcoin-price-check-2026-12-03",
-      "category": "markets",
-      "title": "Bitcoin down on the day; no exchange problem found",
-      "started_at": "2026-12-02T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Price quotes disagree, likely from different times: about 54.4K (CoinGecko, down 8.9 percent in 24h) to 59.2K (Coinbase). No halts or exchange outages found. I did not get fresh US stock data this run.",
-      "stated_cause": "Coverage points to Fed rate hike worries and fund outflows. No technical or attack cause reported.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CoinGecko",
-          "url": "https://www.coingecko.com/en/coins/bitcoin"
-        },
-        {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/price/bitcoin"
-        },
-        {
-          "name": "CoinMarketCap",
-          "url": "https://coinmarketcap.com/currencies/bitcoin/"
-        }
-      ]
-    },
-    {
-      "id": "iran-gulf-escalation-2026-11-13",
-      "category": "geopolitical",
-      "title": "Hormuz ship attacks continue; oil near 95 to 96 dollars",
-      "started_at": "2026-11-13T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Brent is about 94.7 to 96.3 dollars and WTI about 86.6 to 87.7, after a 4.8 percent jump Tuesday. Kpler says at least 18 tankers were attacked in November. Middle East exports fell.",
-      "stated_cause": "US-Iran clashes and sea mines near the strait. Data sources differ on how big the drop in oil flow is: Kpler shows a sharp fall, Vortexa a smaller one.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "EnergyNow (Reuters quotes)",
-          "url": "https://energynow.com/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96/"
-        },
-        {
-          "name": "FinScans",
-          "url": "https://finscans.com/news/2026/12/03/oil-prices-slip-to-8660-and-9472-amidst-strait-of-hormuz"
-        }
-      ]
-    },
-    {
-      "id": "cloudflare-dashboard-api-2026-11-26",
-      "category": "cloud",
-      "title": "Cloudflare status page still shows degraded Sites and Services",
+      "title": "Cloudflare status page still lists Sites and Services as degraded",
       "started_at": "2026-11-26T16:03:00Z",
       "status": "ongoing",
-      "impact": "The status feed lists Sites and Services as degraded, last changed 11:12 UTC today. I found no news of wide customer harm. Azure feed shows nothing; AWS shows only old Middle East items.",
+      "impact": "The status feed shows degraded performance, last changed 02:23 UTC today. I found no news of wide customer harm. Azure feed shows nothing. AWS shows only old Middle East items.",
       "stated_cause": "Cloudflare has not said. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
@@ -165,66 +149,42 @@
       ]
     },
     {
-      "id": "air-force-cloud-hack-reports-2026-11-28",
-      "category": "cisa",
-      "title": "Air Force Cloud One breach: reports differ on how serious it is",
-      "started_at": "2026-11-27T00:00:00Z",
+      "id": "github-actions-degraded-2026-12-04",
+      "category": "cloud",
+      "title": "GitHub Actions running slowly",
+      "started_at": "2026-12-04T01:00:00Z",
       "status": "ongoing",
-      "impact": "AP reporting says hackers got in but critical parts were not hit. Earlier Reuters sources said updates were frozen. No new facts found this run.",
-      "stated_cause": "Reportedly an unpatched software flaw. Nobody has named the hackers.",
-      "confirmed": true,
+      "impact": "GitHub says it is looking into slow performance in Actions, its automation service. It had short incidents on Dec 2 and 3 as well. Impact looks limited to developers.",
+      "stated_cause": "Unknown. GitHub has not given a cause. I saw this in one outlet only.",
+      "confirmed": false,
       "sources": [
         {
-          "name": "SecurityWeek (AP)",
-          "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
-        }
-      ]
-    },
-    {
-      "id": "cisa-feed-check-2026-12-03",
-      "category": "cisa",
-      "title": "CISA feed shows routine items only; no emergency directive",
-      "started_at": "2026-12-02T12:00:00Z",
-      "status": "ongoing",
-      "impact": "Newest items are a planning guide for military sites and a routine Mirth Connect medical software advisory. No emergency directive appears.",
-      "stated_cause": "Software flaws and planning guidance, not an incident. No link to any outage.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CISA advisory",
-          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+          "name": "JKN News (citing GitHub status)",
+          "url": "https://news.jkn.co.kr/editions/english/post/1144188"
         }
       ]
     }
   ],
   "connection_assessment": {
     "verdict": "unrelated",
-    "confidence": "low",
-    "reasoning": "The EU Commission outage has no stated cause. DWP and College Board say they were hacked, but no one is named. Delta and Shadow claims are single-source. No official source links any of these. Some mention AI-assisted attacks, but that is a loose theme only.",
-    "would_change_my_mind": "An official statement blaming the same attacker or company, or several large systems failing at the same moment."
+    "confidence": "medium",
+    "reasoning": "The EU Commission blames overnight network maintenance. DWP and College Board say they were cyber attacks, but nobody has been named. Bitcoin's drop is blamed on encryption fears and rate worries, not a system failure. No official source links any of these.",
+    "would_change_my_mind": "An official statement blaming the same company or attacker, or several big systems like banks, airlines and exchanges failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No confirmed link between incidents and no critical system confirmed down beyond the EU Commission IT outage, whose cause is unknown."
+    "reason": "No confirmed link between events and no major system failure found. The crypto drop is a price move with no outage."
   },
-  "prep_note": "No action is needed for most people. If you use UK benefits or the CSS Profile, contact the agency or college directly about deadlines. Use official phone numbers only, and ignore messages asking for payment. Keep payment cards and some cash handy in case of travel delays.",
+  "prep_note": "Nothing needed for most people. If you use UK benefits or College Board services, check their official pages for updates and watch for scam messages. If you hold crypto, expect big price swings and use official exchange status pages. Keep key phone numbers and some cash handy as normal good practice.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 80047,
-    "output": 5481,
+    "input": 80904,
+    "output": 5059,
     "searches": 6,
-    "cost_usd": 0.2749
+    "cost_usd": 0.2724
   },
   "source_health": [
-    {
-      "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
-    },
     {
       "name": "CISA advisories (RSS)",
       "ok": true
@@ -234,16 +194,24 @@
       "ok": true
     },
     {
-      "name": "Azure status (RSS)",
+      "name": "Google Cloud incidents",
+      "ok": true
+    },
+    {
+      "name": "Cloudflare status",
       "ok": true
     },
     {
       "name": "AWS Health (RSS)",
       "ok": true
+    },
+    {
+      "name": "Azure status (RSS)",
+      "ok": true
     }
   ],
-  "alert_sent": {
-    "at": "2026-12-03T11:18:26.647Z",
+  "alert_held": {
+    "at": "2026-12-04T07:46:00.536Z",
     "reason": "new confirmed critical-sector event"
   }
 }
