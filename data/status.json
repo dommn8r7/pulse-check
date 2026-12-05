@@ -1,50 +1,70 @@
 {
-  "generated_at": "2026-12-04T23:47:59.503Z",
+  "generated_at": "2026-12-05T07:27:24.537Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "Bitcoin fell about 10 percent on Friday evening to near 48,000 dollars. The Nasdaq closed down 2.4 percent. Reports blame a story about OpenAI sales and a weak jobs report. A US fighter jet also went down near Hormuz. No official source links any outage or cyber incident to these moves.",
+  "summary": "Bitcoin fell further overnight to about 44,000 to 45,000 dollars, down roughly 15 percent in a day. Forced selling and loan margin calls followed. Coverage blames a tech stock slide and quantum computing worries. No exchange outage or cyber cause is reported.",
   "events": [
     {
-      "id": "us-tech-selloff-2026-12-04",
+      "id": "bitcoin-price-check-2026-12-03",
       "category": "markets",
-      "title": "Nasdaq closes down 2.4 percent as chip stocks slide",
-      "started_at": "2026-12-04T14:30:00Z",
-      "status": "resolved",
-      "impact": "Closing prices: Nasdaq 24,187 (down 2.37%), S&P 500 7,297 (down 1.47%), Dow 50,761 (down 0.77%). Nvidia fell about 7.8%. The VIX fear gauge rose 17% to 21.7. I saw no reports of trading halts.",
-      "stated_cause": "Reports cite a Wall Street Journal story that OpenAI revenue is about 20 percent below its goal, plus a weak jobs report. No technical or cyber cause was reported.",
+      "title": "Bitcoin falls to about 44,000 to 45,000 dollars, lowest in nearly 3 years",
+      "started_at": "2026-12-03T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Price pages show about 43.7K to 45.2K, down 14 to 16 percent in 24 hours. Low seen was about 42K. Some pages are stale and still show 48 to 51K. Ether is also down about 10 percent. I found no exchange outage.",
+      "stated_cause": "No official cause. Crypto press cites the tech stock slide, fear about quantum computing, and forced selling. Those are explanations from coverage, not confirmed.",
       "confirmed": true,
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+          "name": "OKX price page",
+          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
         },
         {
-          "name": "Swingfolio close report",
-          "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
+          "name": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/"
         },
         {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+          "name": "CoinGecko",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
         }
       ]
     },
     {
-      "id": "bitcoin-price-check-2026-12-03",
+      "id": "crypto-margin-calls-2026-12-04",
       "category": "markets",
-      "title": "Bitcoin drops below 50,000 dollars, down about 10 percent on Friday",
-      "started_at": "2026-12-03T00:00:00Z",
+      "title": "Crypto sell-off triggers about 3.6 to 3.9 billion dollars in forced selling and loan margin calls",
+      "started_at": "2026-12-04T20:00:00Z",
       "status": "ongoing",
-      "impact": "Coinbase shows about 47.9K dollars, down about 10.5 percent in a day and 19 percent in a week. A closing-tape site shows about 48.3K and Ether down 5 percent. Some price pages are stale and still show 50 to 54K. No exchange outage found.",
-      "stated_cause": "Nobody has given an official cause. Coverage links it to the tech selloff and rate worries. A claim about weak encryption is secondhand and unverified.",
+      "impact": "Maple Finance says margin calls are going out to big borrowers. Reuters reports Trump Media sent 25 million dollars to cover a call on its bitcoin loan. Trump Media has not confirmed this.",
+      "stated_cause": "Falling bitcoin prices cut the value of loan collateral. Liquidation totals differ by outlet. No technical or cyber cause was reported.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/price/bitcoin"
+          "name": "The Block (citing Reuters)",
+          "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
         },
         {
-          "name": "MarketAlleys closing tape",
-          "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-04"
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
+        },
+        {
+          "name": "Coinpedia",
+          "url": "https://coinpedia.org/news/bitcoin-crashes-to-42k-as-3-91b-gets-liquidated-4-reasons-behind-the-drop/"
+        }
+      ]
+    },
+    {
+      "id": "us-tech-selloff-2026-12-04",
+      "category": "markets",
+      "title": "Nasdaq closed down about 2.4 percent as chip stocks slid",
+      "started_at": "2026-12-04T14:30:00Z",
+      "status": "resolved",
+      "impact": "US stock ETFs ended Friday down: S&P 500 proxy down 1.5 percent, Nasdaq 100 proxy down 2.6 percent. Markets are closed for the weekend. I saw no reports of trading halts.",
+      "stated_cause": "Reports cite a story that OpenAI sales are below goal, plus a weak jobs report. No technical or cyber cause was reported.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "MarketAlleys daily brief",
+          "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-05"
         },
         {
           "name": "Yahoo Finance",
@@ -55,40 +75,44 @@
     {
       "id": "iran-gulf-escalation-2026-11-13",
       "category": "geopolitical",
-      "title": "US F-16 goes down near Strait of Hormuz; pilot rescued",
+      "title": "Hormuz tanker attacks and mine claims continue",
       "started_at": "2026-12-04T12:00:00Z",
       "status": "ongoing",
-      "impact": "The pilot was rescued. Iran says more tankers hit sea mines. The US says Iran made false claims about ship strikes. Iran says the strait stays closed until its conditions are met.",
-      "stated_cause": "The Washington Post reports the Pentagon sees a likely Iranian missile shootdown. That is not officially confirmed. Fighting and mines have gone on for months.",
+      "impact": "Iran says more tankers hit sea mines and the strait stays closed until its seven conditions are met. The US says it destroyed another Iranian mine-laying drone. A US blockade has turned back 163 ships.",
+      "stated_cause": "Ongoing US-Iran war. Iran's claims about mines come from its Guard and are not independently verified. The US blames Iran for the mine-laying.",
       "confirmed": true,
       "sources": [
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-        },
-        {
-          "name": "Iran International live blog",
-          "url": "https://www.iranintl.com/en/liveblog/202612032147"
-        },
-        {
           "name": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828"
         }
       ]
     },
     {
       "id": "apple-imessage-reports-2026-12-04",
       "category": "cloud",
-      "title": "Users report iMessage and other Apple service problems",
+      "title": "Users report problems with iMessage, Instagram, Paramount+ and Grok",
       "started_at": "2026-12-04T19:20:00Z",
       "status": "ongoing",
-      "impact": "More than 2,000 Downdetector reports for iMessage by 11:21am PT. Reports for Maps, iCloud and Apple Music rose. Some reports also named T-Mobile, AT&T and Verizon. Apple's status page showed all systems available.",
-      "stated_cause": "Unknown. Apple has not commented in anything I saw. This rests on user reports in one outlet.",
+      "impact": "Downdetector showed over 2,000 iMessage reports, over 2,200 for Instagram and over 2,700 for Paramount+. Grok reports began later. Apple's status page showed all systems available. I saw no sign these ended or got worse.",
+      "stated_cause": "Unknown. None of the companies commented in what I saw. These are user reports only and the times differ.",
       "confirmed": false,
       "sources": [
         {
-          "name": "GV Wire",
+          "name": "GV Wire (iMessage)",
           "url": "https://gvwire.com/2026/12/04/imessage-down-for-thousands-downdetector-reports/"
+        },
+        {
+          "name": "GV Wire (Instagram)",
+          "url": "https://gvwire.com/2026/12/04/instagram-down-for-thousands-downdetector-reports/"
+        },
+        {
+          "name": "JKN (Grok)",
+          "url": "https://news.jkn.co.kr/editions/english/post/1145791"
         }
       ]
     },
@@ -98,8 +122,8 @@
       "title": "Woolworths says data on up to 14 million Australians was accessed",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. Store and payment systems were not reported down. Some rewards app issues were noted.",
-      "stated_cause": "Attackers accessed a customer database. Woolworths has not said when it found this or whether a ransom was demanded. Nobody has been named.",
+      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. Store and payment systems were not reported down.",
+      "stated_cause": "Attackers reached a customer database. Woolworths has not said when it found this or whether a ransom was asked. Nobody has been named.",
       "confirmed": true,
       "sources": [
         {
@@ -111,11 +135,11 @@
     {
       "id": "ai-assisted-breaches-doordash-aba-2026-12-03",
       "category": "other",
-      "title": "DoorDash breach and bar association site offline; both blamed on AI-driven hacking",
+      "title": "DoorDash breach and American Bar Association site still offline",
       "started_at": "2026-11-25T00:00:00Z",
       "status": "ongoing",
-      "impact": "DoorDash says customer contact details were stolen. The American Bar Association site has been offline over a week and is still down. A source also told BleepingComputer of an extortion demand, which is unverified.",
-      "stated_cause": "DoorDash says attackers used automated AI tools. It says they probed its systems from Oct 22 to Nov 25. The ABA calls it AI-powered malicious activity. No group has been named.",
+      "impact": "DoorDash says customer contact details were stolen. The ABA website has been down more than a week while it cleans up. An extortion demand reported by one source is unverified.",
+      "stated_cause": "DoorDash says attackers used automated AI tools. The ABA calls it AI-powered malicious activity. No group has been named.",
       "confirmed": true,
       "sources": [
         {
@@ -129,13 +153,33 @@
       ]
     },
     {
+      "id": "foxconn-accenture-breaches-2026-12-02",
+      "category": "other",
+      "title": "Foxconn confirms cyberattack; hackers claim 55GB of data",
+      "started_at": "2026-12-02T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Foxconn says some group systems were hit and it has secured the servers. A group called White Armor claims it took 55GB and reportedly demanded money. Foxconn says operations are normal.",
+      "stated_cause": "Foxconn confirms a cyberattack and says it patched the flaws. The data theft claim comes from the hackers and is not verified. Accenture also confirmed a breach, with no known link.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Cyber Security Ventures roundup",
+          "url": "https://cybersecurityventures.com/intrusion-daily-cyber-threat-alert/"
+        },
+        {
+          "name": "Mallory (citing BleepingComputer and The Record)",
+          "url": "https://mallory.ai/stories/01a23829-73a8-7f93-9b21-09a9c23bb54c"
+        }
+      ]
+    },
+    {
       "id": "cisa-kev-ping-azure-2026-12-04",
       "category": "cisa",
       "title": "CISA adds three actively exploited flaws: Ping Identity and Azure API Management",
       "started_at": "2026-12-04T12:00:00Z",
       "status": "ongoing",
-      "impact": "Two Ping Identity PingIDM flaws and one Microsoft Azure API Management flaw are listed as exploited. Federal agencies must fix them under existing rules. This is a routine catalog update, not an emergency directive.",
-      "stated_cause": "Permission and authorization flaws (CVE-2026-80325, CVE-2026-80326, CVE-2026-139934). No link to any outage has been reported. Azure's status feed showed no incidents.",
+      "impact": "Two Ping Identity PingIDM flaws and one Azure API Management flaw are listed as exploited. This is a routine catalog update, not an emergency order.",
+      "stated_cause": "Permission and authorization flaws (CVE-2026-80325, CVE-2026-80326, CVE-2026-139934). No outage is tied to them. Azure's status feed showed no incidents.",
       "confirmed": true,
       "sources": [
         {
@@ -147,11 +191,11 @@
     {
       "id": "veeam-exploited-2026-12-04",
       "category": "cisa",
-      "title": "Two critical Veeam flaws now being exploited",
+      "title": "Two critical Veeam flaws reported as being exploited",
       "started_at": "2026-12-04T13:50:00Z",
       "status": "ongoing",
-      "impact": "The Canadian Centre for Cyber Security says two critical Veeam bugs patched in August are being used in attacks. I found no reported outage tied to this.",
-      "stated_cause": "Attackers are using flaws that were already patched. Organizations that have not updated are at risk. No group has been named.",
+      "impact": "The Canadian Centre for Cyber Security reportedly says two Veeam bugs fixed in August are being used in attacks. I found no outage tied to this.",
+      "stated_cause": "Attackers are using flaws that already have fixes. Systems that were not updated are at risk. No group named. I saw this in only one secondhand report.",
       "confirmed": false,
       "sources": [
         {
@@ -161,28 +205,12 @@
       ]
     },
     {
-      "id": "iran-linked-jail-vendor-hack-2026-12-04",
-      "category": "geopolitical",
-      "title": "Iran-linked group claims hack of tech firms serving US jails",
-      "started_at": "2026-12-04T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Reuters reportedly says the group stole data and sent bomb threats to jails in several states. I could not see the original report or its date.",
-      "stated_cause": "The group claims it did this. No US official confirmation seen. Seen only in a live blog relaying Reuters.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Iran International live blog (citing Reuters)",
-          "url": "https://www.iranintl.com/en/liveblog/202612032147"
-        }
-      ]
-    },
-    {
       "id": "cloudflare-degraded-2026-11-26",
       "category": "cloud",
       "title": "Cloudflare status page still lists Sites and Services as degraded",
       "started_at": "2026-11-26T16:03:00Z",
       "status": "ongoing",
-      "impact": "Status feed shows degraded performance, last changed 23:39 UTC today. I found no news of wide customer harm. Azure feed shows no incidents. AWS shows only old Middle East items.",
+      "impact": "Status feed shows degraded performance, last changed 23:39 UTC on Dec 4. I found no news of wide customer harm. Azure shows no incidents.",
       "stated_cause": "Cloudflare has not said. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
@@ -191,42 +219,26 @@
           "url": "https://www.cloudflarestatus.com"
         }
       ]
-    },
-    {
-      "id": "x-outage-reports-2026-12-04",
-      "category": "other",
-      "title": "Users report X app and feed problems",
-      "started_at": "2026-12-04T12:00:00Z",
-      "status": "ongoing",
-      "impact": "User reports from the US describe app, feed and website problems. Outage trackers show mixed signals. X has no public status page.",
-      "stated_cause": "Unknown. X has not commented in anything I saw. Based on user reports only.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Sunday Guardian Live",
-          "url": "https://sundayguardianlive.com/world/x-twitter-outage-today-is-x-down-in-the-us-32-of-user-reports-point-to-app-problems-as-feed-and-website-complaints-rise-latest-downdetector-status-331551/amp/"
-        }
-      ]
     }
   ],
   "connection_assessment": {
     "verdict": "unrelated",
     "confidence": "medium",
-    "reasoning": "The stock drop is blamed on an OpenAI sales report and weak jobs data. Bitcoin's fall has no official cause. Reports tie it to the same tech selloff. The Apple and X problems are user reports with no stated cause. The cyber incidents are separate breaches, and no official source links them to any outage or market move.",
-    "would_change_my_mind": "An official statement blaming one company or attacker for the Apple, X and carrier problems, or several big systems failing at the same moment."
+    "reasoning": "The crypto and stock drops are blamed on tech stock worries, quantum fears and forced selling, not on any outage. The app outage reports and breaches have no stated cause or only separate ones. No official source links any of them.",
+    "would_change_my_mind": "An official statement blaming one company or attacker, or several big systems like banks, exchanges and cloud services failing at the same time."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Market drops have stated causes and no confirmed outage or attack links them. Apple and X reports are unconfirmed."
+    "reason": "Big crypto price drop with forced selling, but no system failure, exchange outage or official cyber link found."
   },
-  "prep_note": "No action is needed beyond normal habits. If you hold crypto or tech stocks, expect big swings when markets reopen Monday. Keep some cash on hand and have a backup way to message people if iMessage is slow. If you use DoorDash or Woolworths, watch for scam emails and change reused passwords.",
+  "prep_note": "Crypto prices are moving fast and weekend trading is thin, so swings may continue. Avoid panic trades and keep some regular cash available. If you run Veeam, Ping Identity or Azure API Management, check for updates. Use official status pages for any service problems.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 80613,
-    "output": 6659,
+    "input": 137968,
+    "output": 6307,
     "searches": 6,
-    "cost_usd": 0.2878
+    "cost_usd": 0.399
   },
   "source_health": [
     {
@@ -234,11 +246,15 @@
       "ok": true
     },
     {
+      "name": "CISA advisories (RSS)",
+      "ok": true
+    },
+    {
       "name": "Azure status (RSS)",
       "ok": true
     },
     {
-      "name": "CISA advisories (RSS)",
+      "name": "Cloudflare status",
       "ok": true
     },
     {
@@ -248,14 +264,6 @@
     {
       "name": "AWS Health (RSS)",
       "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
     }
-  ],
-  "alert_sent": {
-    "at": "2026-12-04T23:47:13.481Z",
-    "reason": "new confirmed critical-sector event"
-  }
+  ]
 }
