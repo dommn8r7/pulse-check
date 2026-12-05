@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T17:02:43.440Z",
+  "generated_at": "2026-12-05T23:03:08.796Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "Bitcoin is still down about 14 to 18 percent in a day, trading near 42,000 to 45,000 dollars. Price pages show no exchange outage, and coverage points to forced selling. Fighting around the Strait of Hormuz goes on. Other outages look separate and small.",
+  "summary": "Bitcoin is still down about 10 to 18 percent in a day, near 42,000 to 45,000 dollars. US tech stocks also fell sharply Friday on AI revenue worries. I found no exchange outage, and the stated causes are market-driven. Hormuz fighting continues. Other outages look small and separate.",
   "events": [
     {
       "id": "bitcoin-price-check-2026-12-03",
@@ -10,8 +10,8 @@
       "title": "Bitcoin still down sharply, near 42,000 to 45,000 dollars",
       "started_at": "2026-12-03T00:00:00Z",
       "status": "ongoing",
-      "impact": "Price pages show 42.5K to 45K, down 14 to 18 percent in 24 hours. The 24-hour low was about 41.9K. Forced selling and loan margin calls from earlier reports continue. Some pages are stale and show 48K. I saw no exchange outage.",
-      "stated_cause": "No official cause. Crypto press blames the tech stock slide, quantum computing worries and forced selling. These are press explanations, not confirmed.",
+      "impact": "Price pages show about 42.5K to 45K. Daily drops range from 9 to 19 percent depending on the page. CoinGecko shows a 24-hour range of 41.9K to 52.5K. Pages show prices flowing normally, with no exchange outage.",
+      "stated_cause": "No official cause. Crypto press blames quantum computing worries and forced selling. These are press explanations, not confirmed.",
       "confirmed": true,
       "sources": [
         {
@@ -23,43 +23,87 @@
           "url": "https://coinmarketcap.com/currencies/bitcoin/"
         },
         {
-          "name": "OKX price page",
-          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
-        },
-        {
           "name": "Binance price page",
           "url": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "name": "OKX price page",
+          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
+        }
+      ]
+    },
+    {
+      "id": "us-tech-selloff-2026-12-04",
+      "category": "markets",
+      "title": "US tech stocks fall hard Friday; Nasdaq down 2.4 percent",
+      "started_at": "2026-12-04T14:30:00Z",
+      "status": "resolved",
+      "impact": "At the close the Nasdaq fell 2.4%, the S&P 500 fell 1.5% and the Dow fell 0.8%. Nvidia dropped 7.8% and CoreWeave 12%. Trading ran normally. I saw no halts reported.",
+      "stated_cause": "Press blames a weak OpenAI revenue report, a delayed Nvidia filing and rate-hike worries. These are press explanations, not official findings.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+        },
+        {
+          "name": "Investing.com (Reuters)",
+          "url": "https://in.investing.com/news/stock-market-news/united-states-shares-lower-at-close-of-trade-dow-jones-industrial-average-down-078-5741153"
         }
       ]
     },
     {
       "id": "iran-gulf-escalation-2026-11-13",
       "category": "geopolitical",
-      "title": "Hormuz fighting continues; Iran says strait stays closed",
+      "title": "Hormuz fighting continues; tankers hit, US F-16 down",
       "started_at": "2026-12-04T12:00:00Z",
       "status": "ongoing",
-      "impact": "Iran says more tankers hit sea mines and its seven conditions are not negotiable. A US jet crashed near the strait and the pilot was rescued. Iran says it captured a US sea drone. Al Jazeera also reports Houthi attacks on Riyadh.",
-      "stated_cause": "Ongoing US-Iran war. Iran's mine and capture claims come from its Guard and are not independently verified. The two sides give conflicting accounts of the jet crash.",
+      "impact": "UKMTO says at least 4 tankers were targeted near Fujairah. A US F-16 crashed near the strait and the pilot was rescued. Qatar says Hormuz disruption will delay part of its gas expansion.",
+      "stated_cause": "Ongoing US-Iran war. The two sides disagree on the jet crash. Iran says friendly fire. CENTCOM says the cause is under investigation.",
       "confirmed": true,
       "sources": [
         {
-          "name": "CBS News live updates",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
         },
         {
-          "name": "Al Jazeera live blog",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+          "name": "ABC News live updates",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+        },
+        {
+          "name": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40452210/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says"
+        }
+      ]
+    },
+    {
+      "id": "gskill-site-hack-2026-12-05",
+      "category": "other",
+      "title": "G.SKILL website hacked to spread backdoor malware",
+      "started_at": "2026-12-04T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Software download links on the PC parts maker's site were changed to point to a fake site that gives out a backdoor program. Users who downloaded the software could be infected.",
+      "stated_cause": "Attackers changed the download links. No group is named. G.SKILL had not replied to BleepingComputer when last reported.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+        },
+        {
+          "name": "Bloggoto",
+          "url": "https://www.bloggoto.com/2026/12/05/gskill-website-hacked-backdoor-malware-december-2026/"
         }
       ]
     },
     {
       "id": "standard-chartered-sg-outage-2026-12-05",
       "category": "banking",
-      "title": "Standard Chartered Singapore online and mobile banking down for hours",
+      "title": "Standard Chartered Singapore online banking outage",
       "started_at": "2026-12-04T23:00:00Z",
       "status": "ongoing",
-      "impact": "Customers could not log in for at least six hours. As of 8pm Singapore time the app still showed a maintenance notice. ATMs and branches were still available.",
-      "stated_cause": "The bank says it is doing maintenance on its digital banking. No official source reports a cyber attack.",
+      "impact": "Last report: customers could not log in for over six hours, with ATMs and branches working. I found no newer update, so the current status is unknown.",
+      "stated_cause": "The bank says it is doing maintenance. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
         {
@@ -69,34 +113,18 @@
       ]
     },
     {
-      "id": "pakistan-peace-cable-fault-2026-12-01",
-      "category": "telecom",
-      "title": "Second undersea cable fault in Pakistan in two weeks",
-      "started_at": "2026-12-01T00:00:00Z",
-      "status": "ongoing",
-      "impact": "The PEACE cable has an electrical fault. Extra capacity was arranged on other cables, so service continues. Repair is expected in about 10 days.",
-      "stated_cause": "Pakistan's telecom regulator reports an electrical short circuit. Nobody has said what caused it. An earlier fault on a different cable was fixed Nov 28.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Dawn",
-          "url": "https://www.dawn.com/news/2048457/another-undersea-cable-hit-by-a-fault-pta"
-        }
-      ]
-    },
-    {
-      "id": "glinet-router-breach-2026-12-05",
+      "id": "woolworths-breach-2026-12-04",
       "category": "other",
-      "title": "GL.iNet admits it used remote connections on customer routers after a breach",
-      "started_at": "2026-12-05T00:00:00Z",
+      "title": "Woolworths says data on up to 14 million Australians was accessed",
+      "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Some customer routers were found infected with malware. The company says its own cleanup may have looked like an attack.",
-      "stated_cause": "The company says attackers abused a permission setting in its GoodCloud messaging service in November. No group has been named.",
+      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. The company says the affected system is offline until the issue is fixed.",
+      "stated_cause": "Attackers reached a customer database. No group is named. Woolworths told Australian cyber and privacy authorities.",
       "confirmed": true,
       "sources": [
         {
           "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+          "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians"
         }
       ]
     },
@@ -106,93 +134,33 @@
       "title": "CISA lists three exploited flaws: Ping Identity and Azure API Management",
       "started_at": "2026-12-04T12:00:00Z",
       "status": "ongoing",
-      "impact": "This is a routine catalog update, not an emergency order. Microsoft says it fixed the Azure flaw on Nov 19 for Microsoft-hosted systems. Stolen keys may still need to be replaced. No outage is tied to this.",
-      "stated_cause": "Permission and authorization flaws. Microsoft has not published a root cause. Azure's status feed showed no incidents.",
+      "impact": "Routine catalog update, not an emergency order. Azure's status feed showed no incidents. No outage is tied to this.",
+      "stated_cause": "Permission and authorization flaws that attackers are using. No root cause has been published.",
       "confirmed": true,
       "sources": [
         {
           "name": "CISA alert",
           "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "The Cyber Sec Guru",
-          "url": "https://thecybersecguru.com/news/cve-2026-139934-azure-api-management-rotate-secrets/"
         }
       ]
     },
     {
-      "id": "woolworths-breach-2026-12-04",
-      "category": "other",
-      "title": "Woolworths says data on up to 14 million Australians was accessed",
-      "started_at": "2026-12-04T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. Store and payment systems were not reported down.",
-      "stated_cause": "Attackers reached a customer database. No group is named and no ransom is reported.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians"
-        },
-        {
-          "name": "ZeroHour brief",
-          "url": "https://zerohour.day/brief/2026-12-05"
-        }
-      ]
-    },
-    {
-      "id": "ai-assisted-breaches-doordash-aba-2026-12-03",
-      "category": "other",
-      "title": "DoorDash breach disclosed; American Bar Association site was offline",
-      "started_at": "2026-11-25T00:00:00Z",
-      "status": "ongoing",
-      "impact": "DoorDash says contact details were taken. Passwords and card data were not. DoorDash found it in November and says access was shut off.",
-      "stated_cause": "DoorDash says attackers used automated AI tools. No group has been named.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "BleepingComputer (DoorDash)",
-          "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
-        }
-      ]
-    },
-    {
-      "id": "apple-imessage-reports-2026-12-04",
+      "id": "fortnite-login-outage-2026-12-05",
       "category": "cloud",
-      "title": "Scattered user reports: iMessage, Instagram, Paramount+, Grok, Fortnite",
-      "started_at": "2026-12-04T18:44:00Z",
-      "status": "ongoing",
-      "impact": "Downdetector alerts began at different times from Dec 4 to Dec 5. Apple's status page showed no issue. Epic Games confirmed Fortnite login and matchmaking problems from 16:27 UTC today.",
-      "stated_cause": "Unknown for all but Fortnite. No company explained the others. These are mostly user reports and the start times differ.",
-      "confirmed": false,
+      "title": "Fortnite login and matchmaking outage, now fixed",
+      "started_at": "2026-12-05T16:27:00Z",
+      "status": "resolved",
+      "impact": "Epic confirmed a major login and matchmaking problem before a big live event. Reports say it was fixed within about 11 minutes. One site says 38 minutes.",
+      "stated_cause": "Epic has not given a cause. A report says it came right after a surge of players, but Epic has not confirmed that.",
+      "confirmed": true,
       "sources": [
         {
-          "name": "JKN (iMessage)",
-          "url": "https://news.jkn.co.kr/editions/english/post/1145635"
+          "name": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/is-fortnite-back-up-login-outage-fixed-out-of-time-event-december-5"
         },
         {
-          "name": "JKN (Paramount+)",
-          "url": "https://news.jkn.co.kr/editions/english/post/1145919"
-        },
-        {
-          "name": "JKN (Fortnite status)",
-          "url": "https://news.jkn.co.kr/editions/english/post/1146883"
-        }
-      ]
-    },
-    {
-      "id": "veeam-exploited-2026-12-04",
-      "category": "cisa",
-      "title": "Veeam and other backup and build tools reported as exploited",
-      "started_at": "2026-12-04T13:50:00Z",
-      "status": "ongoing",
-      "impact": "A news roundup lists Veeam, Acronis, TeamCity and OpenEMR flaws as being used in attacks. I found no outage tied to these.",
-      "stated_cause": "Attackers are using known flaws. Veeam's were fixed in August. I only saw this in an aggregator, not the original articles.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "ZeroHour daily brief",
-          "url": "https://zerohour.day/brief/2026-12-05"
+          "name": "Beinsure",
+          "url": "https://beinsure.com/news/fortnite-server-outage-raises-concerns-over-gaming-infrastructure-capacity/"
         }
       ]
     },
@@ -202,13 +170,33 @@
       "title": "Cloudflare status page still lists Sites and Services as degraded",
       "started_at": "2026-11-26T16:03:00Z",
       "status": "ongoing",
-      "impact": "The status feed shows degraded performance, updated at 16:55 UTC today. I found no news of wide customer harm. Azure and AWS feeds show no new incidents.",
+      "impact": "Cloudflare's feed shows degraded performance, updated at 22:13 UTC today. A tracker site also lists Akamai and Twilio as degraded, but says it sees no internet-wide outage. I found no news of wide customer harm.",
       "stated_cause": "Cloudflare has not said. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
         {
           "name": "Cloudflare Status",
           "url": "https://www.cloudflarestatus.com"
+        },
+        {
+          "name": "IsInternetUp",
+          "url": "https://www.isinternetup.com/outages"
+        }
+      ]
+    },
+    {
+      "id": "pakistan-peace-cable-fault-2026-12-01",
+      "category": "telecom",
+      "title": "Second undersea cable fault in Pakistan in two weeks",
+      "started_at": "2026-12-01T00:00:00Z",
+      "status": "ongoing",
+      "impact": "The PEACE cable has an electrical fault. Extra capacity was arranged on other cables, so service continues. I did not find a newer update this run.",
+      "stated_cause": "Pakistan's telecom regulator reports an electrical short circuit. Nobody has said what caused it.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/2048457/another-undersea-cable-hit-by-a-fault-pta"
         }
       ]
     }
@@ -216,25 +204,25 @@
   "connection_assessment": {
     "verdict": "unrelated",
     "confidence": "medium",
-    "reasoning": "Bitcoin's drop is blamed by coverage on a tech stock slide, quantum worries and forced selling. The Singapore bank says it is doing maintenance, and Pakistan's cable has an electrical fault with no cause given. No official source links any of these or reports a cyber attack. FAA data shows only weather delays.",
-    "would_change_my_mind": "An official statement blaming the same company or attacker, or several big systems like banks, airlines and exchanges failing at the same moment."
+    "reasoning": "The crypto and tech-stock drops have stated causes in the press: forced selling, quantum worries, and AI revenue fears. Fortnite and Standard Chartered gave routine causes, and the data breaches have no outage tied to them. No official source links any of these events, and no official source reports a cyber attack on markets or banks.",
+    "would_change_my_mind": "An official statement blaming the same company or attacker, or several big systems like exchanges, banks and cloud services failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No confirmed link between events and no major system down. The crypto drop has market explanations and no outage."
+    "reason": "No confirmed link between events and no major system down."
   },
-  "prep_note": "Crypto holders may want to avoid panic selling and check loan margin levels. Keep a little cash on hand in case a bank app is down. If you use Veeam, Azure API Management or GL.iNet routers, check for updates.",
+  "prep_note": "Nothing special is needed. If you hold crypto or tech stocks, expect big swings and avoid rushed moves. Keep a little cash on hand in case a bank app is down. Change passwords if you used G.SKILL software or are a Woolworths customer.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 80477,
-    "output": 6184,
+    "input": 81478,
+    "output": 5780,
     "searches": 6,
-    "cost_usd": 0.2828
+    "cost_usd": 0.2808
   },
   "source_health": [
     {
-      "name": "FAA NAS status",
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
@@ -246,20 +234,20 @@
       "ok": true
     },
     {
+      "name": "FAA NAS status",
+      "ok": true
+    },
+    {
       "name": "Azure status (RSS)",
       "ok": true
     },
     {
       "name": "Cloudflare status",
       "ok": true
-    },
-    {
-      "name": "AWS Health (RSS)",
-      "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-05T17:02:01.087Z",
+    "at": "2026-12-05T23:02:29.288Z",
     "reason": "new confirmed critical-sector event"
   }
 }
