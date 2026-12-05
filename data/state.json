@@ -62,7 +62,10 @@
     "ai-assisted-breaches-doordash-aba-2026-12-03",
     "woolworths-breach-2026-12-04",
     "cloudflare-degraded-2026-11-26",
-    "cisa-kev-ping-azure-2026-12-04"
+    "cisa-kev-ping-azure-2026-12-04",
+    "standard-chartered-sg-outage-2026-12-05",
+    "pakistan-peace-cable-fault-2026-12-01",
+    "glinet-router-breach-2026-12-05"
   ],
   "last_alert_rank": -1,
   "spend": {
@@ -79,7 +82,7 @@
     "2026-12-02": 0.2925,
     "2026-12-03": 0.2749,
     "2026-12-04": 0.8442,
-    "2026-12-05": 0.399
+    "2026-12-05": 0.6818
   },
   "consecutive_failures": 0,
   "failure_alerted": false
