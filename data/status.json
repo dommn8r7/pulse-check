@@ -1,78 +1,106 @@
 {
-  "generated_at": "2026-12-05T23:03:08.796Z",
+  "generated_at": "2026-12-06T03:51:23.032Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "Bitcoin is still down about 10 to 18 percent in a day, near 42,000 to 45,000 dollars. US tech stocks also fell sharply Friday on AI revenue worries. I found no exchange outage, and the stated causes are market-driven. Hormuz fighting continues. Other outages look small and separate.",
+  "summary": "Standard Chartered's online banking in Singapore has been down more than 18 hours. Bloomberg reports maintenance notices in five other markets too. The bank says it is doing maintenance and has not named a cause. Bitcoin is steady near 43,000 dollars after a big drop. I found no link to other events.",
   "events": [
     {
-      "id": "bitcoin-price-check-2026-12-03",
-      "category": "markets",
-      "title": "Bitcoin still down sharply, near 42,000 to 45,000 dollars",
-      "started_at": "2026-12-03T00:00:00Z",
+      "id": "standard-chartered-sg-outage-2026-12-05",
+      "category": "banking",
+      "title": "Standard Chartered online banking down 18+ hours in Singapore",
+      "started_at": "2026-12-04T23:00:00Z",
       "status": "ongoing",
-      "impact": "Price pages show about 42.5K to 45K. Daily drops range from 9 to 19 percent depending on the page. CoinGecko shows a 24-hour range of 41.9K to 52.5K. Pages show prices flowing normally, with no exchange outage.",
-      "stated_cause": "No official cause. Crypto press blames quantum computing worries and forced selling. These are press explanations, not confirmed.",
+      "impact": "Online and mobile banking was still down on Dec 6. Phone, ATMs and branches work. Bloomberg reports maintenance notices in Hong Kong, India, Pakistan, Kenya and Botswana. How long those lasted is unclear.",
+      "stated_cause": "The bank says it is doing maintenance. It has not given a cause or a restore time. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
         {
-          "name": "CoinGecko",
-          "url": "https://www.coingecko.com/en/coins/bitcoin"
+          "name": "Longbridge (citing Straits Times)",
+          "url": "https://longbridge.com/en/news/307844231"
         },
         {
-          "name": "CoinMarketCap",
-          "url": "https://coinmarketcap.com/currencies/bitcoin/"
+          "name": "Runtime Wire (citing Bloomberg)",
+          "url": "https://runtimewire.com/article/standard-chartered-digital-banking-outage-stretches-past-18-hours-in-singapore"
+        },
+        {
+          "name": "World Today Journal",
+          "url": "https://world-today-journal.com/standard-chartered-singapore-digital-banking-remains-offline-after-18-hours"
+        }
+      ]
+    },
+    {
+      "id": "bitcoin-price-check-2026-12-03",
+      "category": "markets",
+      "title": "Bitcoin down sharply this week, now steady near 43,000 dollars",
+      "started_at": "2026-12-03T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Prices are about 42.5K to 44.6K. Coinglass shows a flat day with a range of 40.8K to 45.4K. Other pages still show 13 to 19 percent daily drops, likely older. Down about 27 percent in 7 days. Exchanges are trading normally.",
+      "stated_cause": "No official cause. Crypto press points to quantum computing worries and forced selling. These are press explanations, not confirmed.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Coinglass",
+          "url": "https://www.coinglass.com/currencies/BTC"
+        },
+        {
+          "name": "CoinGecko",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
         },
         {
           "name": "Binance price page",
           "url": "https://www.binance.com/en/price/bitcoin"
         },
         {
-          "name": "OKX price page",
-          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
+          "name": "Coinbase price page",
+          "url": "https://www.coinbase.com/price/bitcoin"
         }
       ]
     },
     {
       "id": "us-tech-selloff-2026-12-04",
       "category": "markets",
-      "title": "US tech stocks fall hard Friday; Nasdaq down 2.4 percent",
+      "title": "US tech stocks fell hard Friday; Nasdaq down 2.37 percent",
       "started_at": "2026-12-04T14:30:00Z",
       "status": "resolved",
-      "impact": "At the close the Nasdaq fell 2.4%, the S&P 500 fell 1.5% and the Dow fell 0.8%. Nvidia dropped 7.8% and CoreWeave 12%. Trading ran normally. I saw no halts reported.",
-      "stated_cause": "Press blames a weak OpenAI revenue report, a delayed Nvidia filing and rate-hike worries. These are press explanations, not official findings.",
+      "impact": "Nasdaq closed at 24,187 (down 2.37%), the S&P 500 fell 1.47% and the Dow fell 0.77%. Nvidia fell about 7.8%. Markets reopen Monday. The Fed meets Wednesday.",
+      "stated_cause": "Press blames a delayed Nvidia filing, a weak OpenAI revenue report and a weak jobs report. These are press explanations, not official findings.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Kiplinger",
-          "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+          "name": "Eastern Herald",
+          "url": "https://easternherald.com/market/stock-market-today-december-5-2026/"
         },
         {
-          "name": "Investing.com (Reuters)",
-          "url": "https://in.investing.com/news/stock-market-news/united-states-shares-lower-at-close-of-trade-dow-jones-industrial-average-down-078-5741153"
+          "name": "Bloomingbit",
+          "url": "https://en.bloomingbit.io/feed/news/125936"
+        },
+        {
+          "name": "BitBase",
+          "url": "https://www.bitbase.com/news/12-5-7-8-6-4-6000"
         }
       ]
     },
     {
       "id": "iran-gulf-escalation-2026-11-13",
       "category": "geopolitical",
-      "title": "Hormuz fighting continues; tankers hit, US F-16 down",
+      "title": "Hormuz fighting continues; tanker claims and US F-16 downed",
       "started_at": "2026-12-04T12:00:00Z",
       "status": "ongoing",
-      "impact": "UKMTO says at least 4 tankers were targeted near Fujairah. A US F-16 crashed near the strait and the pilot was rescued. Qatar says Hormuz disruption will delay part of its gas expansion.",
-      "stated_cause": "Ongoing US-Iran war. The two sides disagree on the jet crash. Iran says friendly fire. CENTCOM says the cause is under investigation.",
+      "impact": "A US F-16 went down near the strait and the pilot was rescued. Iran claims more tankers hit mines, but no maritime authority has backed the latest claim. Brent oil is near 92 dollars. Ship traffic is a tiny fraction of normal.",
+      "stated_cause": "Ongoing US-Iran war. Iran says the jet fell to friendly fire. US officials are investigating and have not ruled out a missile.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
         },
         {
-          "name": "ABC News live updates",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+          "name": "CBS News live updates",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
         },
         {
-          "name": "Business Recorder (Reuters)",
-          "url": "https://www.brecorder.com/news/40452210/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says"
+          "name": "Straits Daily Brief",
+          "url": "https://straits.live/briefs/2026-12-06"
         }
       ]
     },
@@ -82,7 +110,7 @@
       "title": "G.SKILL website hacked to spread backdoor malware",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Software download links on the PC parts maker's site were changed to point to a fake site that gives out a backdoor program. Users who downloaded the software could be infected.",
+      "impact": "Software download links on the PC parts maker's site were changed to point to a fake site giving out a backdoor program. Users who downloaded the software could be infected.",
       "stated_cause": "Attackers changed the download links. No group is named. G.SKILL had not replied to BleepingComputer when last reported.",
       "confirmed": true,
       "sources": [
@@ -97,28 +125,12 @@
       ]
     },
     {
-      "id": "standard-chartered-sg-outage-2026-12-05",
-      "category": "banking",
-      "title": "Standard Chartered Singapore online banking outage",
-      "started_at": "2026-12-04T23:00:00Z",
-      "status": "ongoing",
-      "impact": "Last report: customers could not log in for over six hours, with ATMs and branches working. I found no newer update, so the current status is unknown.",
-      "stated_cause": "The bank says it is doing maintenance. No official source reports a cyber attack.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Archyde (citing Straits Times)",
-          "url": "https://archyde.com/standard-chartered-singapore-online-and-mobile-banking-services-disrupted-for-over-six-hours"
-        }
-      ]
-    },
-    {
       "id": "woolworths-breach-2026-12-04",
       "category": "other",
       "title": "Woolworths says data on up to 14 million Australians was accessed",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. The company says the affected system is offline until the issue is fixed.",
+      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. The company says the affected system is offline until fixed. I found no newer update this run.",
       "stated_cause": "Attackers reached a customer database. No group is named. Woolworths told Australian cyber and privacy authorities.",
       "confirmed": true,
       "sources": [
@@ -147,20 +159,20 @@
     {
       "id": "fortnite-login-outage-2026-12-05",
       "category": "cloud",
-      "title": "Fortnite login and matchmaking outage, now fixed",
+      "title": "Fortnite login and matchmaking outage, fixed",
       "started_at": "2026-12-05T16:27:00Z",
       "status": "resolved",
-      "impact": "Epic confirmed a major login and matchmaking problem before a big live event. Reports say it was fixed within about 11 minutes. One site says 38 minutes.",
-      "stated_cause": "Epic has not given a cause. A report says it came right after a surge of players, but Epic has not confirmed that.",
+      "impact": "Epic's status page logged an 11-minute login and matchmaking problem before a live event. One low-quality site claims a separate two-hour outage later, which I could not confirm.",
+      "stated_cause": "Epic has not given a cause. Reports guess a surge of players, but Epic has not confirmed that.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Nacionale",
-          "url": "https://www.nacionale.com/en/articles/is-fortnite-back-up-login-outage-fixed-out-of-time-event-december-5"
-        },
-        {
           "name": "Beinsure",
           "url": "https://beinsure.com/news/fortnite-server-outage-raises-concerns-over-gaming-infrastructure-capacity/"
+        },
+        {
+          "name": "217GS",
+          "url": "https://217gs.com/news/fortnite-outage-dec-2026"
         }
       ]
     },
@@ -170,7 +182,7 @@
       "title": "Cloudflare status page still lists Sites and Services as degraded",
       "started_at": "2026-11-26T16:03:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's feed shows degraded performance, updated at 22:13 UTC today. A tracker site also lists Akamai and Twilio as degraded, but says it sees no internet-wide outage. I found no news of wide customer harm.",
+      "impact": "Cloudflare's feed shows degraded performance, last updated Dec 5 at 22:13 UTC. A tracker says it is one long-running Workers and Queues issue and no internet-wide outage was detected on Dec 5.",
       "stated_cause": "Cloudflare has not said. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
@@ -183,42 +195,26 @@
           "url": "https://www.isinternetup.com/outages"
         }
       ]
-    },
-    {
-      "id": "pakistan-peace-cable-fault-2026-12-01",
-      "category": "telecom",
-      "title": "Second undersea cable fault in Pakistan in two weeks",
-      "started_at": "2026-12-01T00:00:00Z",
-      "status": "ongoing",
-      "impact": "The PEACE cable has an electrical fault. Extra capacity was arranged on other cables, so service continues. I did not find a newer update this run.",
-      "stated_cause": "Pakistan's telecom regulator reports an electrical short circuit. Nobody has said what caused it.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Dawn",
-          "url": "https://www.dawn.com/news/2048457/another-undersea-cable-hit-by-a-fault-pta"
-        }
-      ]
     }
   ],
   "connection_assessment": {
     "verdict": "unrelated",
     "confidence": "medium",
-    "reasoning": "The crypto and tech-stock drops have stated causes in the press: forced selling, quantum worries, and AI revenue fears. Fortnite and Standard Chartered gave routine causes, and the data breaches have no outage tied to them. No official source links any of these events, and no official source reports a cyber attack on markets or banks.",
-    "would_change_my_mind": "An official statement blaming the same company or attacker, or several big systems like exchanges, banks and cloud services failing at the same moment."
+    "reasoning": "The Standard Chartered outage has no stated cause beyond maintenance, and no official source links it to other events. The stock drop is blamed on Nvidia, OpenAI and jobs news, and Bitcoin on forced selling. No exchange or airport system failed. The FAA feed shows only routine closures, and no tracker saw an internet-wide outage.",
+    "would_change_my_mind": "An official statement blaming the same company or attacker, or several big systems failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No confirmed link between events and no major system down."
+    "reason": "No confirmed link between events and no official report of a coordinated attack. The bank outage is large but has a stated maintenance cause."
   },
-  "prep_note": "Nothing special is needed. If you hold crypto or tech stocks, expect big swings and avoid rushed moves. Keep a little cash on hand in case a bank app is down. Change passwords if you used G.SKILL software or are a Woolworths customer.",
+  "prep_note": "If you bank with Standard Chartered in Asia or Africa, use the phone line, ATMs or a branch, and keep some cash on hand. Check bank notices before moving money. Markets reopen Monday, so expect swings around the Fed decision on Wednesday. Avoid G.SKILL downloads until the company says the site is clean.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 81478,
-    "output": 5780,
+    "input": 81416,
+    "output": 5216,
     "searches": 6,
-    "cost_usd": 0.2808
+    "cost_usd": 0.275
   },
   "source_health": [
     {
@@ -226,11 +222,15 @@
       "ok": true
     },
     {
-      "name": "CISA advisories (RSS)",
+      "name": "Google Cloud incidents",
       "ok": true
     },
     {
-      "name": "Google Cloud incidents",
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
+      "name": "CISA advisories (RSS)",
       "ok": true
     },
     {
@@ -240,14 +240,6 @@
     {
       "name": "Azure status (RSS)",
       "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
     }
-  ],
-  "alert_sent": {
-    "at": "2026-12-05T23:02:29.288Z",
-    "reason": "new confirmed critical-sector event"
-  }
+  ]
 }
