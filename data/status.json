@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-06T13:14:00.824Z",
+  "generated_at": "2026-12-06T21:46:13.910Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "Standard Chartered's online banking has now been down more than 24 hours in at least six markets. The bank says it paused services as a security precaution. No official source reports a cyber attack, and I found no link to other events. Bitcoin is steady near 44,000 dollars.",
+  "summary": "Standard Chartered says it is restoring online banking in stages after a security pause that lasted more than a day. Principal Financial also reports a cyber attack that took its systems offline. No official source links these. Bitcoin is steady near 44,000 dollars.",
   "events": [
     {
       "id": "standard-chartered-sg-outage-2026-12-05",
       "category": "banking",
-      "title": "Standard Chartered online banking down 24+ hours across Asia and Africa",
+      "title": "Standard Chartered restoring online banking after 24+ hour outage in Asia and Africa",
       "started_at": "2026-12-04T23:00:00Z",
       "status": "ongoing",
-      "impact": "Online banking is down in Singapore, Hong Kong, India, Pakistan, Kenya and Botswana. Hong Kong's mobile app is back, and some logins are slow. Phone, ATMs and branches work. No restore time given.",
-      "stated_cause": "Bank says it paused online banking as a precaution while adding security measures. Earlier notices only said maintenance. Singapore's regulator is asking about root causes. No official source reports a cyber attack.",
+      "impact": "Online and mobile banking was down in Singapore, Hong Kong, India, Pakistan, Kenya and Botswana. The bank says it has started restoring services step by step. Mobile apps are returning. Websites still showed notices Sunday afternoon.",
+      "stated_cause": "The bank says it paused services as a precaution while adding security measures. Singapore's regulator is asking about root causes. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
         {
-          "name": "The Star (Bloomberg)",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/standard-chartered-suffers-widespread-digital-banking-outage-including-in-hong-kong-india-and-singapore"
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage"
         },
         {
           "name": "Business Standard",
           "url": "https://www.business-standard.com/world-news/standard-chartered-digital-banking-outage-cybersecurity-maintenance-services-126120600338_1.html"
         },
         {
-          "name": "The Standard HK",
-          "url": "https://www.thestandard.com.hk/news/article/350592/Standard-Chartered-pauses-online-banking-services-to-tighten-security-as-mobile-app-resumes"
+          "name": "Free Malaysia Today (Bloomberg)",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/06/standard-chartered-suffers-widespread-digital-banking-outage"
         },
         {
           "name": "3News",
@@ -33,12 +33,56 @@
       ]
     },
     {
+      "id": "principal-financial-cyberattack-2026-12-02",
+      "category": "banking",
+      "title": "Principal Financial Group takes systems offline after cyber attack",
+      "started_at": "2026-12-02T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Websites, the mobile app and call centers were down for several days. The company says it is bringing systems back. Some customers may see delays. It has found no impact on customer data so far.",
+      "stated_cause": "The company told BleepingComputer it found suspicious activity on Dec 2 and shut systems as a precaution. It has not said how attackers got in or who they are.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "GazeWire (citing BleepingComputer)",
+          "url": "https://gazewire.com/technology-innovation/cybersecurity/principal-financial-group-takes-systems-offline-after-cyberattack"
+        },
+        {
+          "name": "Zerohour (citing BleepingComputer)",
+          "url": "https://zerohour.day/item/2885dc19223c5ad8ed698cf2aea9bbdb9b5ac4f7"
+        }
+      ]
+    },
+    {
+      "id": "allstate-prudential-outages-2026-11-23",
+      "category": "banking",
+      "title": "Allstate and Prudential online outages reported restored",
+      "started_at": "2026-11-23T00:00:00Z",
+      "status": "resolved",
+      "impact": "Allstate customers lost web and app access from Nov 23. Prudential customers were locked out of online accounts for more than a week. Both reportedly restored service by Dec 6, per a secondary report.",
+      "stated_cause": "Neither company has named a cause. Prudential's message mentioned enhancing security features. Allstate has filed nothing with the SEC about a cyber attack.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/2026/12/02/prudential-allstate-online-account-outages"
+        },
+        {
+          "name": "Settlement Insight",
+          "url": "https://settlementinsight.com/prudential-system-outage-lawsuit"
+        }
+      ]
+    },
+    {
       "id": "bitcoin-price-check-2026-12-03",
       "category": "markets",
-      "title": "Bitcoin down about 25 percent this week, steady near 44,000 dollars",
+      "title": "Bitcoin down about 25 percent in a week, steady near 44,000 dollars",
       "started_at": "2026-12-03T00:00:00Z",
       "status": "ongoing",
-      "impact": "Price pages show about 43.7K to 44.9K. Coinglass shows a 24-hour range of 40.8K to 45.4K and a 7-day drop of about 27 percent. A few pages still show old 10 percent daily drops. Major exchanges list normal prices.",
+      "impact": "Binance shows about 43.9K and OKX about 43.7K. Coinglass shows a 24-hour range of 40.8K to 45.4K and a 7-day drop near 27 percent. Major exchanges list normal prices. Some pages still show an old 10 percent daily drop.",
       "stated_cause": "No official cause. Crypto press points to quantum computing worries and forced selling. These are press explanations, not confirmed.",
       "confirmed": true,
       "sources": [
@@ -47,16 +91,40 @@
           "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
-          "name": "CoinGecko",
-          "url": "https://www.coingecko.com/en/coins/bitcoin"
-        },
-        {
           "name": "Binance price page",
           "url": "https://www.binance.com/en/price/bitcoin"
         },
         {
           "name": "OKX price page",
           "url": "https://www.okx.com/en-us/price/bitcoin-btc"
+        },
+        {
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
+        }
+      ]
+    },
+    {
+      "id": "iran-gulf-escalation-2026-11-13",
+      "category": "geopolitical",
+      "title": "Hormuz attacks continue; Iran claims five tankers hit, UK monitor reports three",
+      "started_at": "2026-12-04T12:00:00Z",
+      "status": "ongoing",
+      "impact": "Iran's Guards say five tankers caught fire Saturday. The UK maritime monitor reported three vessels struck. The numbers differ and Iran's claims could not be independently checked. Shipping through the strait remains far below normal.",
+      "stated_cause": "Ongoing US-Iran war. Iran says the ships used a banned route. Who caused the explosions is not independently confirmed.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "TBS News",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-says-5-tankers-struck-explosions-strait-hormuz-1624361"
+        },
+        {
+          "name": "CBS News live updates",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        },
+        {
+          "name": "ByteWire News",
+          "url": "https://bytewire.news/irgc-claims-five-tankers-hit-in-hormuz-as-ukmto-reports-three-imo-confirms-151-incidents-since-war-began/"
         }
       ]
     },
@@ -66,7 +134,7 @@
       "title": "US tech stocks fell hard Friday; markets reopen Monday",
       "started_at": "2026-12-04T14:30:00Z",
       "status": "resolved",
-      "impact": "Nasdaq closed down 2.37 percent, the S&P 500 down 1.47 percent and the Dow down 0.77 percent. Nvidia fell about 7.8 percent. US markets are closed today. The Fed meets Wednesday.",
+      "impact": "Nasdaq closed down 2.37 percent, the S&P 500 down 1.47 percent and the Dow down 0.77 percent. US markets are closed today. The Fed meets Wednesday.",
       "stated_cause": "Press blames a delayed Nvidia filing, a weak OpenAI revenue report and a weak jobs report. These are press explanations, not official findings.",
       "confirmed": true,
       "sources": [
@@ -81,38 +149,14 @@
       ]
     },
     {
-      "id": "iran-gulf-escalation-2026-11-13",
-      "category": "geopolitical",
-      "title": "Hormuz fighting continues; Iran claims five more tankers hit",
-      "started_at": "2026-12-04T12:00:00Z",
-      "status": "ongoing",
-      "impact": "Iran's Guards say five tankers exploded Saturday after hitting mines. Iran rarely gives evidence for these claims. A US F-16 went down Friday and the pilot was rescued. Hundreds of ships are waiting at anchorages.",
-      "stated_cause": "Ongoing US-Iran war. Iran says tankers used a route it bans. The US military says main shipping lanes remain clear. The cause of the F-16 loss is under investigation.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CBS News live updates",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-        },
-        {
-          "name": "Al Jazeera live blog",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-        }
-      ]
-    },
-    {
       "id": "gskill-site-hack-2026-12-05",
       "category": "other",
       "title": "G.SKILL website hacked to spread backdoor malware",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Software download links on the PC parts maker's site were changed to a fake site. That site gave out a backdoor program. People who downloaded the software could be infected.",
-      "stated_cause": "Attackers changed the download links. No group is named. G.SKILL had not replied to BleepingComputer when last reported.",
-      "confirmed": true,
+      "impact": "Software download links on the PC parts maker's site pointed to a fake site that gave out a backdoor program. People who downloaded the software could be infected.",
+      "stated_cause": "Attackers changed the download links. No group is named. G.SKILL had not replied to BleepingComputer.",
+      "confirmed": false,
       "sources": [
         {
           "name": "BleepingComputer",
@@ -130,7 +174,7 @@
       "title": "Woolworths says data on up to 14 million Australians was accessed",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. The affected system is offline until fixed. I found no newer update this run.",
+      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. The affected system is offline until fixed. No newer update found.",
       "stated_cause": "Attackers reached a customer database. No group is named. Woolworths told Australian cyber and privacy authorities.",
       "confirmed": true,
       "sources": [
@@ -151,8 +195,8 @@
       "started_at": "2026-12-01T00:00:00Z",
       "status": "ongoing",
       "impact": "Names, job titles, work phone numbers and work emails of employees were accessed. The port says ship traffic and customer data were not affected.",
-      "stated_cause": "Attackers got into systems. The port has not said who did it or how. No group is named.",
-      "confirmed": true,
+      "stated_cause": "Attackers got into systems. The port has not said who did it or how.",
+      "confirmed": false,
       "sources": [
         {
           "name": "BleepingComputer",
@@ -182,7 +226,7 @@
       "title": "Cloudflare status page still lists Sites and Services as degraded",
       "started_at": "2026-11-26T16:03:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's status page still shows degraded performance, last changed Dec 5 at 22:13 UTC. No internet-wide outage has been reported.",
+      "impact": "The status page shows degraded performance, last changed Dec 6 at 19:25 UTC. No internet-wide outage has been reported.",
       "stated_cause": "Cloudflare has not said. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
@@ -194,23 +238,23 @@
     }
   ],
   "connection_assessment": {
-    "verdict": "unrelated",
-    "confidence": "medium",
-    "reasoning": "Standard Chartered says it paused online banking as a security precaution. It has not said what prompted it, and no official source reports an attack. Bitcoin's drop is blamed by the press on quantum worries and forced selling. The breaches at G.SKILL, Woolworths and Rotterdam involve different companies. Nothing official links any of these.",
-    "would_change_my_mind": "An official statement blaming the same company or attacker, or several big banks, clouds or markets failing at the same moment, would make me think they are connected."
+    "verdict": "unknown",
+    "confidence": "low",
+    "reasoning": "Standard Chartered says it paused online banking to add security measures. Principal says it found suspicious activity and shut systems. Allstate and Prudential have named no cause. No official source links any of these, and they use different systems.",
+    "would_change_my_mind": "An official statement blaming the same company or attacker, or several more big financial firms going down at the same moment, would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "The bank outage is large but limited to one company. No official link to other events and no attack reported."
+    "reason": "No confirmed link between incidents and no widespread failure. Standard Chartered is restoring service."
   },
-  "prep_note": "If you bank with Standard Chartered, use the phone line, ATMs or a branch for urgent needs. Watch only the bank's own site for updates. Be careful with texts or calls claiming to be the bank. If you downloaded G.SKILL software since Dec 4, scan your PC. Keep some cash on hand.",
+  "prep_note": "If you bank with Standard Chartered, use the phone line, ATMs or a branch until the website is back. Keep a little cash on hand. If you use Principal, Allstate or Prudential, expect delays and watch for fake emails about your account. Check Monday for official updates.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 139088,
-    "output": 5284,
+    "input": 141209,
+    "output": 6440,
     "searches": 6,
-    "cost_usd": 0.391
+    "cost_usd": 0.4068
   },
   "source_health": [
     {
@@ -226,16 +270,20 @@
       "ok": true
     },
     {
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
       "name": "Azure status (RSS)",
       "ok": true
     },
     {
       "name": "AWS Health (RSS)",
       "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
     }
-  ]
+  ],
+  "alert_sent": {
+    "at": "2026-12-06T21:45:29.693Z",
+    "reason": "new confirmed critical-sector event"
+  }
 }
