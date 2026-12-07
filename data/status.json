@@ -1,78 +1,106 @@
 {
-  "generated_at": "2026-12-06T21:46:13.910Z",
+  "generated_at": "2026-12-07T03:18:17.711Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "Standard Chartered says it is restoring online banking in stages after a security pause that lasted more than a day. Principal Financial also reports a cyber attack that took its systems offline. No official source links these. Bitcoin is steady near 44,000 dollars.",
+  "summary": "South Africa's Transnet reportedly declared force majeure at its container ports after a malware attack. Standard Chartered says most mobile banking is back after a security pause. Principal Financial says it contained a security incident and is restoring systems. Nothing officially links them. Bitcoin is steady near 44,000 dollars.",
   "events": [
+    {
+      "id": "transnet-port-malware-2026-12-04",
+      "category": "other",
+      "title": "Transnet reportedly hit by malware at five South African container terminals",
+      "started_at": "2026-12-04T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Reports say Transnet declared force majeure on Dec 6 after malware disrupted its five container terminals. Durban already had a backlog. No recovery date has been given. The company says early detection kept its data safe.",
+      "stated_cause": "Malware, per one report. Transnet has not confirmed ransomware. Nobody has said who did it. The older Durban delays are a separate problem.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "Rio Times",
+          "url": "https://riotimesonline.com/transnet-cyber-attack-force-majeure-ports"
+        }
+      ]
+    },
     {
       "id": "standard-chartered-sg-outage-2026-12-05",
       "category": "banking",
-      "title": "Standard Chartered restoring online banking after 24+ hour outage in Asia and Africa",
+      "title": "Standard Chartered restores most mobile banking after security pause in Asia and Africa",
       "started_at": "2026-12-04T23:00:00Z",
       "status": "ongoing",
-      "impact": "Online and mobile banking was down in Singapore, Hong Kong, India, Pakistan, Kenya and Botswana. The bank says it has started restoring services step by step. Mobile apps are returning. Websites still showed notices Sunday afternoon.",
-      "stated_cause": "The bank says it paused services as a precaution while adding security measures. Singapore's regulator is asking about root causes. No official source reports a cyber attack.",
+      "impact": "Mobile banking is back in most markets, including Singapore, Hong Kong, India, Pakistan, UAE and Kenya. Some reports say internet banking was still down in places. Contact centers and branches stayed open.",
+      "stated_cause": "The bank says it paused services as a precaution to add security controls. Singapore's regulator confirmed this and is following up. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage"
+          "name": "Reuters via BusinessDay",
+          "url": "https://www.businessday.co.za/world/international-companies/2026-12-06-standard-chartered-restores-digital-banking-after-temporary-shutdown/"
         },
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/world-news/standard-chartered-digital-banking-outage-cybersecurity-maintenance-services-126120600338_1.html"
+          "name": "The Thursday Times (cites MAS)",
+          "url": "https://thursdaytimes.com/2026/12/06/news/economy/standard-chartered-restores-digital-banking-after-outages/"
         },
         {
-          "name": "Free Malaysia Today (Bloomberg)",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/06/standard-chartered-suffers-widespread-digital-banking-outage"
-        },
-        {
-          "name": "3News",
-          "url": "https://3news.com/business/banking/standard-chartered-digital-banking-outage-asia-africa"
+          "name": "Reuters via MyJoyOnline",
+          "url": "https://www.myjoyonline.com/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage/"
         }
       ]
     },
     {
       "id": "principal-financial-cyberattack-2026-12-02",
       "category": "banking",
-      "title": "Principal Financial Group takes systems offline after cyber attack",
+      "title": "Principal Financial confirms security incident, restoring systems",
       "started_at": "2026-12-02T00:00:00Z",
       "status": "ongoing",
-      "impact": "Websites, the mobile app and call centers were down for several days. The company says it is bringing systems back. Some customers may see delays. It has found no impact on customer data so far.",
-      "stated_cause": "The company told BleepingComputer it found suspicious activity on Dec 2 and shut systems as a precaution. It has not said how attackers got in or who they are.",
-      "confirmed": false,
+      "impact": "Website, app and call centers were down for days. The company says it has contained the activity and is bringing systems back. Some delays may remain. It has found no impact on customer data.",
+      "stated_cause": "The company says it saw suspicious activity late Dec 2 and shut everything as a precaution. It has not said the attack type, how attackers got in, or who they are.",
+      "confirmed": true,
       "sources": [
         {
-          "name": "GazeWire (citing BleepingComputer)",
-          "url": "https://gazewire.com/technology-innovation/cybersecurity/principal-financial-group-takes-systems-offline-after-cyberattack"
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
         },
         {
-          "name": "Zerohour (citing BleepingComputer)",
-          "url": "https://zerohour.day/item/2885dc19223c5ad8ed698cf2aea9bbdb9b5ac4f7"
+          "name": "Mallory (cites company statement)",
+          "url": "https://mallory.ai/stories/01a24e07-e9bd-7848-9ffa-ea929025aa12"
         }
       ]
     },
     {
-      "id": "allstate-prudential-outages-2026-11-23",
+      "id": "liberty-mutual-vendor-breach-2026-12-04",
       "category": "banking",
-      "title": "Allstate and Prudential online outages reported restored",
-      "started_at": "2026-11-23T00:00:00Z",
-      "status": "resolved",
-      "impact": "Allstate customers lost web and app access from Nov 23. Prudential customers were locked out of online accounts for more than a week. Both reportedly restored service by Dec 6, per a secondary report.",
-      "stated_cause": "Neither company has named a cause. Prudential's message mentioned enhancing security features. Allstate has filed nothing with the SEC about a cyber attack.",
+      "title": "Liberty Mutual probes vendor breach after extortion emails to customers",
+      "started_at": "2026-12-04T00:00:00Z",
+      "status": "ongoing",
+      "impact": "A new extortion group called Redwire emailed customers, claiming it stole claim records. Liberty Mutual says it is investigating. It says there was no operational impact on its own systems.",
+      "stated_cause": "The company says a third-party vendor used for claim photos was involved. It has not named the vendor. The hackers' data claims are unverified.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers"
+        }
+      ]
+    },
+    {
+      "id": "iran-gulf-escalation-2026-11-13",
+      "category": "geopolitical",
+      "title": "Iran says more tankers hit in Hormuz; outside checks are limited",
+      "started_at": "2026-12-04T12:00:00Z",
+      "status": "ongoing",
+      "impact": "Iran's Guards said five tankers caught fire Saturday and two more on Sunday. A daily brief says no maritime authority backed the five-ship claim. Brent is near 91 dollars. Shipping is far below normal.",
+      "stated_cause": "Ongoing US-Iran war. Iran says ships hit mines on a banned route. What caused each blast is not independently confirmed.",
       "confirmed": true,
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+          "name": "Al Arabiya (AFP)",
+          "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz"
         },
         {
-          "name": "Wisevoter",
-          "url": "https://wisevoter.com/world/us/2026/12/02/prudential-allstate-online-account-outages"
+          "name": "CBS News live updates",
+          "url": "https://cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands"
         },
         {
-          "name": "Settlement Insight",
-          "url": "https://settlementinsight.com/prudential-system-outage-lawsuit"
+          "name": "Straits Daily Brief",
+          "url": "https://straits.live/briefs/2026-12-07"
         }
       ]
     },
@@ -82,69 +110,41 @@
       "title": "Bitcoin down about 25 percent in a week, steady near 44,000 dollars",
       "started_at": "2026-12-03T00:00:00Z",
       "status": "ongoing",
-      "impact": "Binance shows about 43.9K and OKX about 43.7K. Coinglass shows a 24-hour range of 40.8K to 45.4K and a 7-day drop near 27 percent. Major exchanges list normal prices. Some pages still show an old 10 percent daily drop.",
+      "impact": "Coinbase shows about 44.2K, Coinglass 43.8K, OKX 43.7K and CoinGecko 44.9K. The 24-hour range was about 40.8K to 45.4K. Prices match across exchanges. No halts found. Some pages still show an old 10 percent daily drop.",
       "stated_cause": "No official cause. Crypto press points to quantum computing worries and forced selling. These are press explanations, not confirmed.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Coinglass",
-          "url": "https://www.coinglass.com/currencies/BTC"
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
         },
         {
-          "name": "Binance price page",
-          "url": "https://www.binance.com/en/price/bitcoin"
+          "name": "Coinglass",
+          "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
           "name": "OKX price page",
           "url": "https://www.okx.com/en-us/price/bitcoin-btc"
         },
         {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/price/bitcoin"
+          "name": "CoinGecko",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
         }
       ]
     },
     {
-      "id": "iran-gulf-escalation-2026-11-13",
-      "category": "geopolitical",
-      "title": "Hormuz attacks continue; Iran claims five tankers hit, UK monitor reports three",
-      "started_at": "2026-12-04T12:00:00Z",
+      "id": "tceq-texas-cyber-incident-2026-12-04",
+      "category": "other",
+      "title": "Texas environmental agency reports IT outage, calls it a cyber incident",
+      "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Iran's Guards say five tankers caught fire Saturday. The UK maritime monitor reported three vessels struck. The numbers differ and Iran's claims could not be independently checked. Shipping through the strait remains far below normal.",
-      "stated_cause": "Ongoing US-Iran war. Iran says the ships used a banned route. Who caused the explosions is not independently confirmed.",
-      "confirmed": true,
+      "impact": "The agency website shows an outage notice. Permit reviews and investigations continue. Public records requests are paused through Dec 9 or until systems return.",
+      "stated_cause": "The agency's own page says IT outage. A TV report quotes it saying cyber incident. Entry route and data taken are not stated.",
+      "confirmed": false,
       "sources": [
         {
-          "name": "TBS News",
-          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-says-5-tankers-struck-explosions-strait-hormuz-1624361"
-        },
-        {
-          "name": "CBS News live updates",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-        },
-        {
-          "name": "ByteWire News",
-          "url": "https://bytewire.news/irgc-claims-five-tankers-hit-in-hormuz-as-ukmto-reports-three-imo-confirms-151-incidents-since-war-began/"
-        }
-      ]
-    },
-    {
-      "id": "us-tech-selloff-2026-12-04",
-      "category": "markets",
-      "title": "US tech stocks fell hard Friday; markets reopen Monday",
-      "started_at": "2026-12-04T14:30:00Z",
-      "status": "resolved",
-      "impact": "Nasdaq closed down 2.37 percent, the S&P 500 down 1.47 percent and the Dow down 0.77 percent. US markets are closed today. The Fed meets Wednesday.",
-      "stated_cause": "Press blames a delayed Nvidia filing, a weak OpenAI revenue report and a weak jobs report. These are press explanations, not official findings.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Eastern Herald",
-          "url": "https://easternherald.com/market/stock-market-today-december-5-2026/"
-        },
-        {
-          "name": "Bloomingbit",
-          "url": "https://en.bloomingbit.io/feed/news/125936"
+          "name": "PK Sharma briefing (cites FOX 4, The Record)",
+          "url": "https://www.pk-sharma.com/briefing/texas-tceq-cyber-incident-investigations-permit-work-continue"
         }
       ]
     },
@@ -161,10 +161,26 @@
         {
           "name": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev-ping-azure-2026-12-04",
+      "category": "cisa",
+      "title": "CISA lists exploited flaws in Ping Identity and Azure API Management",
+      "started_at": "2026-12-04T12:00:00Z",
+      "status": "ongoing",
+      "impact": "Routine catalog update, not an emergency order. Azure's status feed shows no incidents now. No outage is tied to this. Press also reports Veeam and Acronis flaws under attack.",
+      "stated_cause": "Permission and authorization flaws that attackers are using. No root cause has been published.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CISA alert",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
         },
         {
-          "name": "Igor's Lab",
-          "url": "https://www.igorslab.de/en/leakwatch-week-49-2026-woolworths-customer-data-gskill-malware-compromised-routers-nvidia-amd-intel-hardware-leaks/"
+          "name": "Cloud Security Alliance briefing",
+          "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261206/"
         }
       ]
     },
@@ -181,42 +197,6 @@
         {
           "name": "BleepingComputer",
           "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians"
-        },
-        {
-          "name": "Igor's Lab",
-          "url": "https://www.igorslab.de/en/leakwatch-week-49-2026-woolworths-customer-data-gskill-malware-compromised-routers-nvidia-amd-intel-hardware-leaks/"
-        }
-      ]
-    },
-    {
-      "id": "rotterdam-port-breach-2026-12-03",
-      "category": "other",
-      "title": "Port of Rotterdam says staff data stolen in cyber attack",
-      "started_at": "2026-12-01T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Names, job titles, work phone numbers and work emails of employees were accessed. The port says ship traffic and customer data were not affected.",
-      "stated_cause": "Attackers got into systems. The port has not said who did it or how.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
-        }
-      ]
-    },
-    {
-      "id": "cisa-kev-ping-azure-2026-12-04",
-      "category": "cisa",
-      "title": "CISA lists three exploited flaws: Ping Identity and Azure API Management",
-      "started_at": "2026-12-04T12:00:00Z",
-      "status": "ongoing",
-      "impact": "Routine catalog update, not an emergency order. Azure's status feed shows no incidents. No outage is tied to this.",
-      "stated_cause": "Permission and authorization flaws that attackers are using. No root cause has been published.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CISA alert",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
         }
       ]
     },
@@ -226,7 +206,7 @@
       "title": "Cloudflare status page still lists Sites and Services as degraded",
       "started_at": "2026-11-26T16:03:00Z",
       "status": "ongoing",
-      "impact": "The status page shows degraded performance, last changed Dec 6 at 19:25 UTC. No internet-wide outage has been reported.",
+      "impact": "The status page shows degraded performance, last changed Dec 6 at 19:25 UTC. No internet-wide outage has been reported. AWS, Azure and Google feeds show no new incidents.",
       "stated_cause": "Cloudflare has not said. No official source reports a cyber attack.",
       "confirmed": true,
       "sources": [
@@ -238,35 +218,27 @@
     }
   ],
   "connection_assessment": {
-    "verdict": "unknown",
-    "confidence": "low",
-    "reasoning": "Standard Chartered says it paused online banking to add security measures. Principal says it found suspicious activity and shut systems. Allstate and Prudential have named no cause. No official source links any of these, and they use different systems.",
-    "would_change_my_mind": "An official statement blaming the same company or attacker, or several more big financial firms going down at the same moment, would make me think they are connected."
+    "verdict": "unrelated",
+    "confidence": "medium",
+    "reasoning": "Standard Chartered says it paused services to add security controls, and Singapore's regulator confirmed that. Principal says it found suspicious activity and shut systems. Transnet is reported to have had malware. No official source links any of these, and the companies and countries differ. FAA and cloud feeds show only routine delays.",
+    "would_change_my_mind": "An official statement blaming the same attacker or company, or several large systems in different sectors failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No confirmed link between incidents and no widespread failure. Standard Chartered is restoring service."
+    "reason": "No official link between incidents, no widespread outage, and markets and flights look normal."
   },
-  "prep_note": "If you bank with Standard Chartered, use the phone line, ATMs or a branch until the website is back. Keep a little cash on hand. If you use Principal, Allstate or Prudential, expect delays and watch for fake emails about your account. Check Monday for official updates.",
+  "prep_note": "No action needed for most people. If you use Principal, Standard Chartered or Liberty Mutual, expect some delays and watch for phishing emails about your account. Keep some cash and a backup way to pay. Use official company sites, not links in emails.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 141209,
-    "output": 6440,
+    "input": 81945,
+    "output": 6088,
     "searches": 6,
-    "cost_usd": 0.4068
+    "cost_usd": 0.2848
   },
   "source_health": [
     {
-      "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "CISA advisories (RSS)",
-      "ok": true
-    },
-    {
-      "name": "FAA NAS status",
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
@@ -278,12 +250,20 @@
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "FAA NAS status",
+      "ok": true
+    },
+    {
+      "name": "CISA advisories (RSS)",
+      "ok": true
+    },
+    {
+      "name": "Google Cloud incidents",
       "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-06T21:45:29.693Z",
+    "at": "2026-12-07T03:17:36.559Z",
     "reason": "new confirmed critical-sector event"
   }
 }

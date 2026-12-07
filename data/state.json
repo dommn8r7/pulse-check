@@ -68,11 +68,11 @@
     "glinet-router-breach-2026-12-05",
     "gskill-site-hack-2026-12-05",
     "fortnite-login-outage-2026-12-05",
-    "allstate-prudential-outages-2026-11-23"
+    "allstate-prudential-outages-2026-11-23",
+    "principal-financial-cyberattack-2026-12-02"
   ],
   "last_alert_rank": -1,
   "spend": {
-    "2026-11-23": 0.8169,
     "2026-11-24": 0.552,
     "2026-11-25": 0.8169,
     "2026-11-26": 0.8269,
@@ -85,7 +85,8 @@
     "2026-12-03": 0.2749,
     "2026-12-04": 0.8442,
     "2026-12-05": 0.9626,
-    "2026-12-06": 1.0728
+    "2026-12-06": 1.0728,
+    "2026-12-07": 0.2848
   },
   "consecutive_failures": 0,
   "failure_alerted": false
