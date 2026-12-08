@@ -1,105 +1,89 @@
 {
-  "generated_at": "2026-12-07T15:01:21.013Z",
-  "level": "orange",
+  "generated_at": "2026-12-08T04:14:46.142Z",
+  "level": "yellow",
   "level_changed_from_last_run": true,
-  "summary": "Transnet, South Africa's port operator, has confirmed a cyberattack that disrupted all five of its container terminals. LG Energy Solution also halted battery plants worldwide after a cyberattack. Nobody has officially linked the cases. Bitcoin is near 47,000 dollars and no market halts were found.",
+  "summary": "Recovery is under way after three big incidents over the weekend. Transnet's South African port terminals are restarting, and LG Energy Solution has most plants back. Standard Chartered web banking is still down in some places. No official source links them, and markets show a tech sell-off with no halts.",
   "events": [
     {
       "id": "transnet-port-malware-2026-12-04",
       "category": "other",
-      "title": "Transnet confirms cyberattack, declares force majeure at five container terminals",
+      "title": "Transnet restarting five container terminals after cyberattack",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Transnet found malicious software on Dec 4 and isolated its terminal operating system. It declared force majeure on Dec 6. Cargo handling is disrupted and no restore time is given. Refrigerated cargo goes first.",
-      "stated_cause": "Transnet calls it a cyber security incident and says early detection kept company data safe. It has not named the attacker or the attack type. Older Durban delays came from a separate system change.",
+      "impact": "Transnet says staff access to its Navis terminal system is back and terminals restart in phases. Its ports chief expected all five to be fully running by end of Monday. Full recovery is not yet confirmed.",
+      "stated_cause": "Transnet says malicious software hit its Navis system and the threat was contained. No attacker or attack type has been named. Reuters says details have not been released.",
       "confirmed": true,
       "sources": [
         {
-          "name": "The Mercury (AFP)",
-          "url": "https://themercury.co.za/news/2026-12-07-cyber-attack-disrupts-all-five-of-transnets-container-terminals/"
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471"
         },
         {
-          "name": "Scrolla.Africa",
-          "url": "https://scrolla.africa/cyber-attack-disrupts-five-transnet-container-terminals/"
+          "name": "Reuters via CNBC Africa",
+          "url": "https://www.cnbcafrica.com/2026/south-africas-transnet-begins-phased-restoration-of-port-terminal-system-after-cyber-incident/"
         },
         {
-          "name": "The National",
-          "url": "https://thenational.co.za/news/2026-12-06-transnet-cyberattack-disrupts-cargo-handling-at-five-terminals-as-ports-crisis-deepens/"
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/transnet-restarting-durban-port-operations-after-cyberattack"
         }
       ]
     },
     {
       "id": "lg-energy-solution-cyberattack-2026-12-06",
       "category": "other",
-      "title": "LG Energy Solution halts battery output worldwide after cyberattack",
+      "title": "LG Energy Solution restarts most plants after worldwide shutdown",
       "started_at": "2026-12-06T00:00:00Z",
       "status": "ongoing",
-      "impact": "The battery maker, a supplier to Tesla and GM, stopped production at all its plants. It says about half of its sites have restarted. It has not said which plants or when output is fully back.",
-      "stated_cause": "The company says it saw an external cyberattack early Dec 6 and shut down to stop further damage. No attacker has been named. Its shares fell.",
+      "impact": "All 15 plants stopped. Seven US plants restarted Monday. Seoul Economic Daily says 13 of 15 were running by Dec 8, with Indonesia and Nanjing to follow. Company says the halt covered about a third of yearly sales.",
+      "stated_cause": "The company says it saw an outside cyberattack and shut networks as a precaution. It has not said if it was ransomware. One Korean paper says it is believed to be ransomware. No attacker named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Insurance Journal (Bloomberg)",
-          "url": "https://www.insurancejournal.com/news/international/2026/12/07/894740.htm"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
         },
         {
-          "name": "24/7 Wall St (cites AP, Bloomberg, Reuters)",
-          "url": "https://247wallst.com/investing/2026/12/07/a-cyberattack-halted-a-key-tesla-and-gm-battery-supplier-how-much-did-it-actually-disrupt/"
+          "name": "AP via Chron",
+          "url": "https://www.chron.com/news/world/article/south-korean-battery-maker-lg-energy-solution-22568172.php"
+        },
+        {
+          "name": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/economy/2026/12/08/lg-energy-solution-restarts-13-plants-after-cyberattack"
         }
       ]
     },
     {
       "id": "standard-chartered-sg-outage-2026-12-05",
       "category": "banking",
-      "title": "Standard Chartered online banking still down in some markets",
+      "title": "Standard Chartered web banking still down in some markets",
       "started_at": "2026-12-04T23:00:00Z",
       "status": "ongoing",
-      "impact": "Mobile banking is back in most markets. Internet banking was still down in Hong Kong, India and Singapore on Dec 7. Branches, call centers and ATMs work. No restore date for web banking.",
-      "stated_cause": "The bank says it paused services as a precaution to add security measures. A Bloomberg headline says cyberattacks; the bank's own notices name no threat. Reports conflict on this.",
+      "impact": "Mobile banking is back in most markets. Browser-based internet banking was still off in Singapore, India and Hong Kong as of Monday. Branches, call centers and ATMs work. No restore date given.",
+      "stated_cause": "The bank says it paused services as a precaution while adding security measures. It has not given details. One Bloomberg headline said cyberattacks, but the bank's own notices name no threat. Reports differ.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage"
+          "name": "Retail Banker International",
+          "url": "https://www.retailbankerinternational.com/news/standard-chartered-digital-outage-recovery/"
         },
         {
           "name": "Silicon Republic",
-          "url": "https://www.siliconrepublic.com/enterprise/standard-chartered-revives-services-after-precautionary-disruption"
+          "url": "https://siliconrepublic.com/enterprise/standard-chartered-revives-services-after-precautionary-disruption"
         },
         {
-          "name": "Longbridge (Bloomberg headline)",
-          "url": "https://longbridge.com/en/news/307937658"
+          "name": "Arab News (Reuters)",
+          "url": "https://www.arabnews.pk/pakistan/standard-chartered-restores-digital-banking-services-after-outages-in-pakistan-uae-other-countries-3009210"
         }
       ]
     },
     {
-      "id": "iran-gulf-escalation-2026-11-13",
-      "category": "geopolitical",
-      "title": "Iran says more tankers hit mines in Hormuz; US disables a tanker",
-      "started_at": "2026-12-05T12:00:00Z",
-      "status": "ongoing",
-      "impact": "Iran's Guards said two more tankers hit mines and caught fire Sunday, after five on Saturday. A tracker says the strait is effectively closed. Shipping is far below normal.",
-      "stated_cause": "Ongoing US-Iran war. Iran blames mines on a banned route. The US has a naval blockade of Iranian ports. Outside checks of each blast are limited.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "GMA Network (AP)",
-          "url": "https://gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story"
-        },
-        {
-          "name": "Straits Live daily brief",
-          "url": "https://straits.live/"
-        }
-      ]
-    },
-    {
-      "id": "bitcoin-price-check-2026-12-03",
+      "id": "market-price-check-2026-12-07",
       "category": "markets",
-      "title": "Bitcoin bounces to about 47,000 dollars; US tech stocks slide",
+      "title": "US tech stocks fall again; Bitcoin steady near 47,000 dollars",
       "started_at": "2026-12-03T00:00:00Z",
       "status": "ongoing",
-      "impact": "Coinbase 47.2K, CoinDesk 46.7K, Coinglass 46.7K. Up about 5 percent in a day, down about 20 percent in a week. Prices match across exchanges. No halts found. Nasdaq is down about 1.4 percent, Nvidia 7 percent.",
-      "stated_cause": "No official cause for crypto. Stock moves tie to a chip sell-off and Tesla ending SpaceX merger talks, per CNBC. These are press explanations.",
+      "impact": "Checked against real prices. Bitcoin: Coinbase 47.2K, CoinGlass 46.7K, CoinMarketCap 46.8K. Nasdaq closed down 1.49 percent, S&P 500 down 1.02, Dow down 0.67. Nvidia fell about 5.7 percent. No halts found.",
+      "stated_cause": "No official cause. Press explanations: Nvidia's delayed filing and AI worries, Tesla and SpaceX ending merger talks, and a Fed decision due Wednesday. Bitcoin is down about 20 percent in a week with ETF outflows.",
       "confirmed": true,
       "sources": [
         {
@@ -107,27 +91,43 @@
           "url": "https://www.coinbase.com/price/bitcoin"
         },
         {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/price/1"
-        },
-        {
           "name": "Coinglass",
           "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
-          "name": "CNBC live updates",
+          "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Nasdaq.com",
+          "url": "https://www.nasdaq.com/articles/stock-market-today-dec-7-ionq-rises-following-quantum-computer-deals"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev-exchange-2026-12-07",
+      "category": "cisa",
+      "title": "CISA lists an exploited Microsoft Exchange flaw",
+      "started_at": "2026-12-07T12:00:00Z",
+      "status": "ongoing",
+      "impact": "Routine catalog update, not an emergency order. CISA says attackers are using the flaw. It urges all organizations to patch listed flaws. No outage is tied to it.",
+      "stated_cause": "A cross-site scripting flaw in Microsoft Exchange Server. No root cause or attacker has been published.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CISA alert",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
         }
       ]
     },
     {
       "id": "principal-financial-cyberattack-2026-12-02",
       "category": "banking",
-      "title": "Principal Financial confirms security incident, restoring systems",
+      "title": "Principal Financial security incident, restoring systems",
       "started_at": "2026-12-02T00:00:00Z",
       "status": "ongoing",
-      "impact": "Website, app and call centers were down for days. The company says it has contained the activity and is bringing systems back. It found no impact on customer data. No newer update found today.",
-      "stated_cause": "The company saw suspicious activity late Dec 2 and shut systems as a precaution. It has not said the attack type or who is behind it.",
+      "impact": "Website, app and call centers were down for days. The company says it contained the activity and is bringing systems back. No newer update found this run.",
+      "stated_cause": "The company saw suspicious activity and shut systems as a precaution. It has not said the attack type or who is behind it.",
       "confirmed": true,
       "sources": [
         {
@@ -141,28 +141,12 @@
       ]
     },
     {
-      "id": "liberty-mutual-vendor-breach-2026-12-04",
-      "category": "banking",
-      "title": "Liberty Mutual probes vendor breach after extortion emails",
-      "started_at": "2026-12-04T00:00:00Z",
-      "status": "ongoing",
-      "impact": "A new group called Redwire emailed customers and claims it stole claim records. Liberty Mutual says its own systems were not disrupted. No newer update found today.",
-      "stated_cause": "The company points to a third-party vendor used for claim photos. It has not named the vendor. The hackers' claims are unverified.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers"
-        }
-      ]
-    },
-    {
       "id": "woolworths-breach-2026-12-04",
       "category": "other",
       "title": "Woolworths says data on up to 14 million Australians was accessed",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. The affected system is offline until fixed. No newer update found.",
+      "impact": "Names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. The affected system is offline until fixed. No newer update found this run.",
       "stated_cause": "Attackers reached a customer database. No group is named. Woolworths told Australian cyber and privacy authorities.",
       "confirmed": true,
       "sources": [
@@ -173,80 +157,48 @@
       ]
     },
     {
-      "id": "tceq-texas-cyber-incident-2026-12-04",
-      "category": "other",
-      "title": "Texas environmental agency reports IT outage, calls it a cyber incident",
-      "started_at": "2026-12-04T00:00:00Z",
+      "id": "iran-gulf-escalation-2026-11-13",
+      "category": "geopolitical",
+      "title": "Iran-US war: Hormuz shipping still disrupted (not re-checked this run)",
+      "started_at": "2026-12-05T12:00:00Z",
       "status": "ongoing",
-      "impact": "The agency site shows an outage notice. Permit reviews continue. Public records requests are paused through Dec 9 or until systems return. No newer update found.",
-      "stated_cause": "The agency's page says IT outage. A TV report quotes it saying cyber incident. Entry route and data taken are not stated.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "PK Sharma briefing (cites FOX 4, The Record)",
-          "url": "https://www.pk-sharma.com/briefing/texas-tceq-cyber-incident-investigations-permit-work-continue"
-        }
-      ]
-    },
-    {
-      "id": "gskill-site-hack-2026-12-05",
-      "category": "other",
-      "title": "G.SKILL website hacked to spread backdoor malware",
-      "started_at": "2026-12-04T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Download links on the PC parts maker's site pointed to a fake site with a backdoor program. People who downloaded the software could be infected.",
-      "stated_cause": "Attackers changed the download links. No group is named. G.SKILL had not replied to BleepingComputer.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
-        }
-      ]
-    },
-    {
-      "id": "cisa-kev-ping-azure-2026-12-04",
-      "category": "cisa",
-      "title": "CISA lists exploited flaws in Ping Identity and Azure API Management",
-      "started_at": "2026-12-04T12:00:00Z",
-      "status": "ongoing",
-      "impact": "Routine catalog update, not an emergency order. Azure's status feed shows no incidents now. No outage is tied to it. CISA's feed shows no newer alert.",
-      "stated_cause": "Permission and authorization flaws that attackers are using. No root cause has been published.",
+      "impact": "Last run: Iran said seven tankers hit mines over the weekend and a tracker said the strait was effectively closed. I found no newer report this run, so this is carried over.",
+      "stated_cause": "Ongoing US-Iran war. Iran blames mines on a banned route. The US has a naval blockade of Iranian ports. Outside checks of each blast are limited.",
       "confirmed": true,
       "sources": [
         {
-          "name": "CISA alert",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+          "name": "GMA Network (AP)",
+          "url": "https://gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story"
         }
       ]
     }
   ],
   "connection_assessment": {
-    "verdict": "unknown",
+    "verdict": "unrelated",
     "confidence": "low",
-    "reasoning": "Transnet says malicious software hit its port system. LG says an outside cyberattack made it halt plants. Standard Chartered says it paused banking to add security. Nobody has named a shared company or attacker, and Bloomberg sees no sign of a direct link.",
-    "would_change_my_mind": "An official statement blaming the same attacker or company, or the same software flaw showing up in two or more of these cases."
+    "reasoning": "Transnet says malicious software hit its port system. LG says an outside cyberattack made it shut its networks. Standard Chartered says it paused banking to add security measures. No official source links them, and no shared company or attacker has been named. They did start in the same few days, so causes are still partly unknown.",
+    "would_change_my_mind": "An official statement blaming the same attacker or the same software supplier for these cases, or several more big systems failing at the same moment."
   },
   "alert": {
-    "send": true,
-    "headline": "Cyberattacks hit South African ports and LG battery plants",
-    "reason": "Two large cyber incidents were confirmed in the same 72 hours, plus a bank outage. No link found, but major systems are affected. Level raised to orange."
+    "send": false,
+    "headline": "",
+    "reason": "Recovery is under way. No official link between incidents and no market halts."
   },
-  "prep_note": "If you ship goods through South Africa, expect delays and ask your carrier for updates. Standard Chartered customers can use branches, ATMs or call centers. Be wary of calls or links about restoring access. Watch for EV battery supply news. Keep some cash on hand.",
+  "prep_note": "No action needed for most people. If you bank with Standard Chartered, use the mobile app, a branch or the call center until web banking returns. Be wary of emails or texts about these incidents. Shipping delays from South Africa may last a few days.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 137040,
-    "output": 7286,
+    "input": 79664,
+    "output": 5402,
     "searches": 6,
-    "cost_usd": 0.4069
+    "cost_usd": 0.2733
   },
   "source_health": [
     {
-      "name": "Google Cloud incidents",
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "Google Cloud incidents",
       "ok": true
     },
     {
@@ -254,7 +206,7 @@
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "FAA NAS status",
       "ok": true
     },
     {
@@ -262,12 +214,12 @@
       "ok": true
     },
     {
-      "name": "FAA NAS status",
+      "name": "Cloudflare status",
       "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-07T15:00:29.517Z",
-    "reason": "level ORANGE"
+    "at": "2026-12-08T04:14:09.350Z",
+    "reason": "new confirmed critical-sector event"
   }
 }
