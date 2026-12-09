@@ -74,7 +74,9 @@
     "lg-energy-solution-cyberattack-2026-12-06",
     "market-price-check-2026-12-07",
     "cisa-kev-exchange-2026-12-07",
-    "cloudflare-degraded-2026-12-08"
+    "cloudflare-degraded-2026-12-08",
+    "australia-post-breach-2026-12-09",
+    "apple-services-outage-2026-12-08"
   ],
   "last_alert_rank": -1,
   "spend": {
@@ -91,7 +93,7 @@
     "2026-12-06": 1.0728,
     "2026-12-07": 0.6917,
     "2026-12-08": 0.5618,
-    "2026-12-09": 0.3995
+    "2026-12-09": 0.7036
   },
   "consecutive_failures": 0,
   "failure_alerted": false
