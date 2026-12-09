@@ -1,41 +1,89 @@
 {
-  "generated_at": "2026-12-08T16:32:49.802Z",
+  "generated_at": "2026-12-09T02:29:27.831Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "Recovery is moving along after a cluster of cyberattacks. LG Energy Solution has 13 of 15 plants running, and Transnet's port system is back. New today: Woolworths shut its online shopping after a second security problem. No official source links these cases, and markets show no halts.",
+  "summary": "Two big Australian companies report cyberattacks. Woolworths online shopping is still off, and Australia Post says data on about 5 million customers was accessed. Bell's phone outage in Canada had a power cause and is fixed. No official source links these cases. Markets are steady before the Fed decision.",
   "events": [
     {
       "id": "woolworths-breach-2026-12-04",
       "category": "other",
-      "title": "Woolworths shuts online shopping and rewards after a second security problem",
+      "title": "Woolworths online shopping and rewards still offline after second security problem",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "On Dec 8 online shopping and Everyday Rewards went offline in Australia and New Zealand, including BIG W and Milkrun. Stores stay open. No restore time given. Earlier breach touched about 14 million customers.",
-      "stated_cause": "Woolworths told the stock exchange it found possible unauthorised activity in more systems and isolated them as a precaution. No attacker is named. It has not said if more data was taken.",
+      "impact": "Online shopping, home delivery and Everyday Rewards stay off in Australia and New Zealand. BIG W, BWS and Dan Murphy's online are hit too. Online orders are being refunded. Stores are open. No restore time given.",
+      "stated_cause": "Woolworths told the stock exchange it found possible unauthorised activity by cyber criminals in more systems. It is working with Australia's signals agency and cyber office. No attacker named. An earlier breach touched about 14 million customers.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Cyberpress",
-          "url": "https://cyberpress.org/woolworths-shuts-down-online-shopping/"
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488"
         },
         {
-          "name": "GBHackers",
-          "url": "https://gbhackers.com/woolworths-shuts-down-online-shopping/"
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/woolworths-shares-hit-twomonth-low-as-cyberattack-keeps-online-services-offline-5075105"
         },
         {
-          "name": "Startup Fortune",
-          "url": "https://startupfortune.com/woolworths-shuts-its-websites-and-app-after-second-cyber-incident-in-four-days/"
+          "name": "SBS News",
+          "url": "https://www.sbs.com.au/news/podcast-episode/australia-post-and-woolworths-reeling-from-cyber-hacks-morning-news-bulletin-9-december-2026/500r9ann4"
+        }
+      ]
+    },
+    {
+      "id": "australia-post-breach-2026-12-09",
+      "category": "other",
+      "title": "Australia Post says a cyberattack exposed data on about 5 million customers",
+      "started_at": "2026-12-05T00:00:00Z",
+      "status": "ongoing",
+      "impact": "About 5 million customers had names, addresses and emails accessed. About 335,000 current and former staff also affected, with pay and birth details possible. Postal operations were not affected. The government is investigating.",
+      "stated_cause": "Australia Post says it was a cyberattack with unauthorised access to data and it is contained. Its CEO says no ransom was paid. No attacker named.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "MLex (official statement)",
+          "url": "https://www.mlex.com/mlex/data-privacy-security/articles/2564603"
+        },
+        {
+          "name": "ABC News live",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+        },
+        {
+          "name": "SBS News",
+          "url": "https://www.sbs.com.au/news/podcast-episode/australia-post-and-woolworths-reeling-from-cyber-hacks-morning-news-bulletin-9-december-2026/500r9ann4"
+        }
+      ]
+    },
+    {
+      "id": "bell-telus-outage-2026-12-08",
+      "category": "telecom",
+      "title": "Bell and Telus mobile outage in Ontario and Manitoba, now fixed",
+      "started_at": "2026-12-08T16:30:00Z",
+      "status": "resolved",
+      "impact": "Mobile service dropped for Bell, Telus, Koodo and Public Mobile customers for about five hours. 911 could still be reached. Internet and landlines were not affected. Bell says all service is back.",
+      "stated_cause": "Bell says a power issue at its Toronto data centre. No official source reports a cyber attack.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/business/bell-cell-service-outage-9.7452761"
+        },
+        {
+          "name": "CTV News",
+          "url": "https://www.ctvnews.ca/business/article/bell-telus-service-being-restored-after-cellular-outage-in-ontario-and-manitoba/"
+        },
+        {
+          "name": "BNN Bloomberg (Canadian Press)",
+          "url": "https://www.bnnbloomberg.ca/business/2026/12/08/bell-customers-experiencing-service-outage-in-ontario-and-manitoba/"
         }
       ]
     },
     {
       "id": "lg-energy-solution-cyberattack-2026-12-06",
       "category": "other",
-      "title": "LG Energy Solution has 13 of 15 plants running after cyberattack",
+      "title": "LG Energy Solution plants restarting after cyberattack",
       "started_at": "2026-12-06T00:00:00Z",
       "status": "ongoing",
-      "impact": "All 15 plants stopped on Dec 6. Thirteen had restarted by Tuesday morning. The last two, in China and Indonesia, may restart as early as Wednesday. Experts say earnings impact may be small if all return within a week.",
-      "stated_cause": "The company says it saw an outside attack and shut networks as a precaution. Press say it told Korea's internet agency it suspected ransomware, but the company would not confirm. No attacker named.",
+      "impact": "All 15 plants stopped on Dec 6. As of the last check, 13 had restarted. The last two, in China and Indonesia, may restart as early as Wednesday. I found no newer update this run.",
+      "stated_cause": "The company says it saw an outside attack and shut networks as a precaution. Press say it suspected ransomware, but the company would not confirm. No attacker named.",
       "confirmed": true,
       "sources": [
         {
@@ -55,11 +103,11 @@
     {
       "id": "transnet-port-malware-2026-12-04",
       "category": "other",
-      "title": "Transnet says port system recovered; container terminals loading again",
+      "title": "Transnet port system recovered; final reconnection steps remain",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Ship loading and unloading is back at all container terminals. Teams are still reconnecting links to customers. The force majeure notice stays in place until the final steps are done. Older port backlogs remain.",
-      "stated_cause": "Transnet says malicious software hit its Navis system on Dec 4 and the threat is contained. Early checks show no data was lost. No attacker or attack type has been named.",
+      "impact": "Container terminals are loading again. Teams are still reconnecting links to customers. The force majeure notice stays until the final steps are done. No newer update found this run.",
+      "stated_cause": "Transnet says malicious software hit its Navis system on Dec 4 and the threat is contained. No attacker or attack type named.",
       "confirmed": true,
       "sources": [
         {
@@ -79,11 +127,11 @@
     {
       "id": "standard-chartered-sg-outage-2026-12-05",
       "category": "banking",
-      "title": "Standard Chartered online banking mostly back after about 45 hours",
+      "title": "Standard Chartered online banking mostly back after long outage",
       "started_at": "2026-12-04T23:00:00Z",
       "status": "ongoing",
-      "impact": "The bank says mobile and online banking are back in nearly all major markets and it is still restoring the rest. Downdetector showed problems in Pakistan, Singapore, India, Hong Kong and Kenya.",
-      "stated_cause": "The bank says it saw unusual but limited activity and added security measures. Bloomberg's headline says attempted cyberattacks. The bank has not named an attacker. Singapore's regulator linked it to new security controls.",
+      "impact": "As of the last check, mobile and online banking were back in nearly all major markets, with the rest being restored. No newer update found this run.",
+      "stated_cause": "The bank says it saw unusual but limited activity and added security measures. Bloomberg's headline says attempted cyberattacks. No attacker named.",
       "confirmed": true,
       "sources": [
         {
@@ -103,48 +151,48 @@
     {
       "id": "market-price-check-2026-12-07",
       "category": "markets",
-      "title": "US stocks bounce after tech sell-off; Bitcoin steady near 47,000 dollars",
-      "started_at": "2026-12-03T00:00:00Z",
+      "title": "Bitcoin steady near 47,000 dollars after weekend drop; US stocks edge up",
+      "started_at": "2026-12-05T00:00:00Z",
       "status": "ongoing",
-      "impact": "Checked against prices. Bitcoin about 47.4K (Fortune), 47.8K (CoinGecko via Marketalleys), 46.8K (Yahoo via MLQ). Monday: Nasdaq down 1.49 percent, S&P 500 down 1.02. Tuesday morning stocks up about 0.5 to 0.9 percent. No halts found.",
-      "stated_cause": "No official cause. Press point to AI worries, Nvidia and Tesla falls, and a Fed decision due Wednesday. Bitcoin hit its lowest since January 2024 over the weekend and is down about 20 percent on the week.",
+      "impact": "Checked against prices. Bitcoin traded about 46.5K to 48.2K on Tuesday after a Saturday low near 40.8K, its lowest since Jan 2024. Yahoo Finance says US stocks edged higher Tuesday. No halts found in sources seen.",
+      "stated_cause": "No official cause. Press point to AI worries, chip stock weakness, a crypto quantum-computing scare and a liquidation cascade. Fed decision due Wednesday 19:00 UTC; US inflation data Thursday.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Fortune",
-          "url": "https://fortune.com/article/price-of-bitcoin-12-08-2026"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
         },
         {
-          "name": "Marketalleys",
-          "url": "https://www.marketalleys.com/post/marketalleys-premarket-brief-2026-12-08"
+          "name": "Cryptobriefing",
+          "url": "https://cryptobriefing.com/bitcoin-consolidates-47k-fed-decision/"
         },
         {
-          "name": "MLQ.ai",
-          "url": "https://mlq.ai/news/sp-500-rises-05-at-the-open-as-charter-jumps-10-and-cogent-sinks-35/"
-        },
-        {
-          "name": "Eurasia Business News",
-          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
+          "name": "Bitcoin.com News",
+          "url": "https://news.bitcoin.com/market-updates/bitcoin-price-rebounds-17-as-traders-brace-for-fed-decision-and-inflation-data/"
         }
       ]
     },
     {
       "id": "iran-gulf-escalation-2026-11-13",
       "category": "geopolitical",
-      "title": "Iran says more tankers hit mines in Hormuz",
+      "title": "Iran says more tankers hit mines in Hormuz; UK agency reports projectile strikes",
       "started_at": "2026-12-05T12:00:00Z",
       "status": "ongoing",
-      "impact": "On Dec 7 Iran's Guard said three more tankers, after an earlier one, hit mines and caught fire. The strait remains largely restricted. Oil traders are watching. Outside checks of each blast are limited.",
-      "stated_cause": "Ongoing US-Iran war. Iran says tankers used a banned route. The US has a naval blockade of Iranian ports. Most blast reports come from Iranian state media, relayed by Reuters.",
+      "impact": "On Dec 7 Iran's Guard said three tankers hit mines and caught fire. UKMTO separately reported two tankers hit by unknown projectiles. A later report says an LNG tanker was also struck. Oil traders are watching.",
+      "stated_cause": "Ongoing US-Iran war. Iran says tankers used a banned route. The US has blockaded Iranian ports and accuses Iran of attacking ships. Most blast claims come from Iranian state media. It is unclear if the UKMTO reports match them.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Al Arabiya (Reuters)",
-          "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz"
+          "name": "OPB (AP)",
+          "url": "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/"
         },
         {
-          "name": "GMA Network (AP)",
-          "url": "https://gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story"
+          "name": "IranWire",
+          "url": "https://iranwire.com/en/news/161293-irgc-says-three-tankers-exploded-after-hitting-mines-in-strait-of-hormuz/"
+        },
+        {
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-says-u-doesnt-deal-100626731.html"
         }
       ]
     },
@@ -154,8 +202,8 @@
       "title": "Retain24 gift card system hit by cyberattack in Scandinavia (unconfirmed)",
       "started_at": "2026-12-08T00:00:00Z",
       "status": "ongoing",
-      "impact": "Online gift card buying and use is off for more than 130 retail chains. The company says card balances do not appear affected. It hopes to restore service by the end of this week.",
-      "stated_cause": "Company says it was a cyberattack and reported it to police. No attacker named. Only one outlet found so far, so this is not confirmed.",
+      "impact": "Online gift card buying and use is off for more than 130 retail chains. Company says balances do not appear affected. It hopes to restore service by the end of this week.",
+      "stated_cause": "Company says it was a cyberattack and reported it to police. No attacker named. Only one outlet found, so not confirmed.",
       "confirmed": false,
       "sources": [
         {
@@ -165,28 +213,12 @@
       ]
     },
     {
-      "id": "state-dept-shifts-breach-2026-12-08",
-      "category": "cisa",
-      "title": "US State Department payment system reported offline after breach (unconfirmed)",
-      "started_at": "2026-11-24T00:00:00Z",
-      "status": "ongoing",
-      "impact": "One outlet says a system that pays embassy costs and staff worldwide was taken offline. Backup payment arrangements are said to be in place. I could not find a second source or an official notice.",
-      "stated_cause": "Reported breach about two weeks ago. Attacker and method unknown. Single outlet, so unverified.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "American Bazaar",
-          "url": "https://americanbazaaronline.com/2026/12/08/cyber-breach-shuts-down-us-state-department-payment-system-494069/"
-        }
-      ]
-    },
-    {
       "id": "cloudflare-degraded-2026-12-08",
       "category": "cloud",
-      "title": "Cloudflare status page shows some services degraded",
+      "title": "Cloudflare status page still shows some services degraded",
       "started_at": "2026-12-08T08:37:00Z",
       "status": "ongoing",
-      "impact": "The status page lists its Sites and Services group as degraded performance, last changed about 08:37 UTC. The feed did not show which services or regions. No news reports of a wide outage found.",
+      "impact": "Status feed lists the Sites and Services group as degraded performance, last changed 01:17 UTC. It does not show which services or regions. Amsterdam is under planned maintenance. No news of a wide outage found.",
       "stated_cause": "Unknown. The status page gave no cause in the data I saw.",
       "confirmed": true,
       "sources": [
@@ -202,7 +234,7 @@
       "title": "CISA lists an exploited Microsoft Exchange flaw",
       "started_at": "2026-12-07T12:00:00Z",
       "status": "ongoing",
-      "impact": "Routine catalog update, not an emergency order. CISA says attackers are using the flaw and urges patching. No outage is tied to it. No new CISA emergency directive seen this run.",
+      "impact": "Routine catalog update, not an emergency order. CISA says attackers are using the flaw and urges patching. No outage is tied to it. No new emergency directive seen this run.",
       "stated_cause": "A cross-site scripting flaw in Microsoft Exchange Server. No attacker has been published.",
       "confirmed": true,
       "sources": [
@@ -216,21 +248,21 @@
   "connection_assessment": {
     "verdict": "unknown",
     "confidence": "low",
-    "reasoning": "Transnet says malware hit its port system. LG says an outside attack, with press saying maybe ransomware. StanChart cites unusual activity and Woolworths cites unauthorised activity. No attacker is named and no official source links them.",
-    "would_change_my_mind": "An official statement blaming the same attacker or company, or several big systems failing at the same moment."
+    "reasoning": "Woolworths and Australia Post both report cyberattacks, but each says only that criminals got in, and no one has named a shared company or attacker. Bell blamed a power problem at a data centre. No official source links any of these cases.",
+    "would_change_my_mind": "An official statement blaming the same attacker or the same supplier, or several big systems in unrelated fields failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No official link between incidents and most systems are recovering."
+    "reason": "No official link between incidents and no widespread systemic failure. Woolworths and Australia Post impacts are serious but regional."
   },
-  "prep_note": "No action needed for most people. If you use Standard Chartered or shop at Woolworths, expect delays and check official notices. Watch for phishing emails that mention these breaches. Importers using South African ports should expect some delays.",
+  "prep_note": "If you shop at Woolworths or use Australia Post, watch for scam emails and texts that use these breaches as bait. Do not click links; go to the official site. Keep some cash or a backup payment method handy. Change reused passwords.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 79849,
-    "output": 6877,
+    "input": 137721,
+    "output": 6408,
     "searches": 6,
-    "cost_usd": 0.2885
+    "cost_usd": 0.3995
   },
   "source_health": [
     {
@@ -257,9 +289,5 @@
       "name": "Cloudflare status",
       "ok": true
     }
-  ],
-  "alert_sent": {
-    "at": "2026-12-08T16:32:03.232Z",
-    "reason": "new confirmed critical-sector event"
-  }
+  ]
 }
