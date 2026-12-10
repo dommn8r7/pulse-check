@@ -1,41 +1,45 @@
 {
-  "generated_at": "2026-12-10T06:45:39.773Z",
-  "level": "yellow",
-  "level_changed_from_last_run": false,
-  "summary": "Australia had a bad week for cyber incidents. Woolworths online shopping is still off with no restore time. NAB online banking was knocked out by a DDoS attack, which floods a site with traffic. The government says no single source is behind them. Markets are calm after the Fed hike.",
+  "generated_at": "2026-12-10T23:58:32.722Z",
+  "level": "orange",
+  "level_changed_from_last_run": true,
+  "summary": "Cyberattacks hit unemployment systems in at least 17 US states, and seven states took their sites offline. The Labor Department is investigating. No official source links this to the Australian attacks. Bitcoin also fell about 6 percent, which press tie to the Fed and inflation.",
   "events": [
     {
-      "id": "woolworths-breach-2026-12-04",
+      "id": "us-state-unemployment-attacks-2026-12-04",
       "category": "other",
-      "title": "Woolworths online shopping and rewards still offline after second cyber incident",
+      "title": "Cyberattacks hit state unemployment systems in at least 17 US states",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Online shopping and Everyday Rewards are off. Stores are open. Warehouses are using manual processes. A hacker says it is selling customer data. Customers are getting scam emails.",
-      "stated_cause": "Woolworths calls it a criminal cyber attack and is working with Australian government agencies. No attacker is confirmed. A group called KrimCo claims to hold the data, but that is unproven.",
+      "impact": "Seven states took unemployment sites offline, including Texas, Maryland, New Jersey, Kansas and Pennsylvania. Vendor CGI took down state payment sites, so some state paychecks may be late. Texas says payments continue.",
+      "stated_cause": "Labor Department says it is investigating AI-assisted attacks. AI claim comes from an unnamed official, not a public finding. No attacker named. Unclear if all the state incidents are linked.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Woolworths Group",
-          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html"
         },
         {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
         },
         {
-          "name": "Help Net Security",
-          "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/"
+          "name": "ABC7",
+          "url": "https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
         }
       ]
     },
     {
-      "id": "nab-ddos-2026-12-09",
-      "category": "banking",
-      "title": "NAB online banking knocked out by DDoS attack",
-      "started_at": "2026-12-09T04:00:00Z",
+      "id": "woolworths-breach-2026-12-04",
+      "category": "other",
+      "title": "Woolworths online shopping still offline after second cyber incident",
+      "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "NAB internet banking and app went offline on Wednesday. NAB extended its cut-off time for domestic transfers. Two other big banks reportedly saw attempts that failed. Current NAB status is unknown.",
-      "stated_cause": "Press reports say NAB confirmed a DDoS attack, which floods a site with traffic. No attacker has been named. Current restore status not found.",
+      "impact": "Websites and apps for Woolworths and BIG W are still off, with no restore time. Stores are open. Some supply systems are back, and online orders are being refunded.",
+      "stated_cause": "Woolworths says criminals got into its systems. It is working with Australian government agencies. No attacker is confirmed. Hacker claims of data sales are unproven.",
       "confirmed": true,
       "sources": [
         {
@@ -43,8 +47,108 @@
           "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
         },
         {
-          "name": "Nation Press",
-          "url": "https://www.nationpress.com/international/australia-braces-for-constant-cyberattacks"
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740"
+        },
+        {
+          "name": "RNZ",
+          "url": "https://www.rnz.co.nz/news/business/3135547/what-we-know-so-far-about-the-woolworths-cyber-attack"
+        }
+      ]
+    },
+    {
+      "id": "nab-ddos-2026-12-09",
+      "category": "banking",
+      "title": "NAB online banking restored after DDoS attack",
+      "started_at": "2026-12-09T05:45:00Z",
+      "status": "resolved",
+      "impact": "Internet banking, app and NAB Connect were down more than five hours from about 4:45pm Sydney time Dec 9. NAB says services are back and no account data was compromised. Some business users reported login trouble.",
+      "stated_cause": "NAB says a DDoS attack, which floods a site with traffic. Two other big banks reportedly fended off similar attacks. No attacker named.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+        },
+        {
+          "name": "Neos Kosmos",
+          "url": "https://neoskosmos.com/en/2026/12/10/news/australia/nab-online-services-restored-after-cyber-attack/"
+        },
+        {
+          "name": "ACS Information Age",
+          "url": "https://ia.acs.org.au/article/2026/nab-defends-offshoring-it-roles-after-major-outage.html"
+        }
+      ]
+    },
+    {
+      "id": "market-price-check-2026-12-07",
+      "category": "markets",
+      "title": "Bitcoin and stocks fall after hawkish Fed and inflation data",
+      "started_at": "2026-12-10T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Checked against prices. Bitcoin is near 47,000 to 47,600, down about 5 to 7 percent in 24 hours. Yahoo shows the Russell 2000 down about 3 percent and the VIX up about 26 percent. No halts or exchange glitches seen.",
+      "stated_cause": "Press cite the Fed rate hike, signs of more tightening and sticky US inflation. No official cause for the crypto drop. Spot Bitcoin ETFs kept taking in money.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/price/1"
+        },
+        {
+          "name": "CoinGecko",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/BTC-USD/"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/sg/news/2026/12/10/bitcoin-price-today-etfs-add-dollar809m-in-three-days-as-btc-slides-after-fed/"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev-six-2026-12-09",
+      "category": "cisa",
+      "title": "CISA adds four more exploited flaws Dec 10, after six on Dec 9",
+      "started_at": "2026-12-09T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Dec 10 additions: Palo Alto PAN-OS, Windows, JetBrains TeamCity and Fortinet FortiManager. Attackers are using them now. Agencies must patch, and CISA urges all firms to. No emergency directive seen.",
+      "stated_cause": "CISA cites active exploitation. Who is exploiting them is not stated. SecurityWeek says a .NET flaw is being used against 2,200 servers.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/"
+        }
+      ]
+    },
+    {
+      "id": "nestle-breach-claims-2026-12-06",
+      "category": "other",
+      "title": "Nestle confirms hackers accessed employee and consumer data",
+      "started_at": "2026-12-06T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Nestle is telling affected people and authorities. Earlier, hacker groups claimed a breach and one demanded 80 million dollars. Extent of the data taken is not yet clear.",
+      "stated_cause": "Nestle says there was unauthorized access. It names no group. Hacker claims are unproven.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/"
+        },
+        {
+          "name": "ABC7 headline roundup",
+          "url": "https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/"
         }
       ]
     },
@@ -54,7 +158,7 @@
       "title": "Australia Post data breach covers about 5 million customers",
       "started_at": "2026-12-05T00:00:00Z",
       "status": "ongoing",
-      "impact": "Names, addresses and emails were accessed. Staff pay and super details were also reached. Postal services were not affected. Prime Minister says government learned of it from the media.",
+      "impact": "Names, addresses, emails and some staff pay details were reached. Postal services were not affected. No new update found this run.",
       "stated_cause": "Australia Post says it was a cyberattack. No ransom was paid. No attacker named.",
       "confirmed": true,
       "sources": [
@@ -63,8 +167,24 @@
           "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
         },
         {
-          "name": "Nation Press",
-          "url": "https://www.nationpress.com/international/australia-braces-for-constant-cyberattacks"
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+        }
+      ]
+    },
+    {
+      "id": "tacoma-city-websites-2026-12-10",
+      "category": "other",
+      "title": "Tacoma city websites hit by apparent cyber incident",
+      "started_at": "2026-12-10T00:00:00Z",
+      "status": "ongoing",
+      "impact": "City websites are affected and the size of the problem is unknown. The city has isolated known and suspected systems.",
+      "stated_cause": "City says it is investigating. No cause or attacker stated. Only one source seen.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "KOMO News",
+          "url": "https://komonews.com/news/local/tacoma-government-websites-suffer-apparent-cybersecurity-incident-scope-unknown"
         }
       ]
     },
@@ -74,8 +194,8 @@
       "title": "DoorDash breach: 274 million email addresses reportedly exposed",
       "started_at": "2026-12-03T00:00:00Z",
       "status": "ongoing",
-      "impact": "Have I Been Pwned says it verified 274 million email addresses as real. DoorDash has not said how many users were affected.",
-      "stated_cause": "DoorDash says attackers used AI tools to exploit a flaw. A new group called The Cabal claims the attack. Claim is not independently proven.",
+      "impact": "Have I Been Pwned says it verified 274 million email addresses. DoorDash has not said how many users were affected. No new update found this run.",
+      "stated_cause": "DoorDash says attackers used AI tools to exploit a flaw. A group called The Cabal claims it. That claim is unproven.",
       "confirmed": true,
       "sources": [
         {
@@ -85,77 +205,13 @@
       ]
     },
     {
-      "id": "iran-gulf-escalation-2026-11-13",
-      "category": "geopolitical",
-      "title": "Tanker attacks near Hormuz continue; oil steady near 90 dollars",
-      "started_at": "2026-12-05T12:00:00Z",
-      "status": "ongoing",
-      "impact": "Attacks on ships near the Strait of Hormuz continue. Brent crude settled about 90.10 dollars on Wednesday, down 0.7%. Gulf exports are still flowing, though below pre-war levels.",
-      "stated_cause": "Part of the US-Iran war. Iran says tankers hit mines. Qatar blamed Iran for an LNG tanker strike. Accounts conflict on some incidents.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/crude-oil-prices-gain-escalation-attacks-tankers-persian-gulf"
-        },
-        {
-          "name": "PrimeXBT (Brent settle)",
-          "url": "https://primexbt.com/news/brent-settles-0-7-lower-at-90-10-as-u-s-crude-build-outweighs-hormuz-tanker-atta"
-        }
-      ]
-    },
-    {
-      "id": "market-price-check-2026-12-07",
-      "category": "markets",
-      "title": "Fed hikes 25 bps; bitcoin holds near 50,000; stocks close flat",
-      "started_at": "2026-12-05T00:00:00Z",
-      "status": "resolved",
-      "impact": "Checked against prices. Bitcoin fell to about 41K on Saturday and is back near 50K. The Fed raised rates a quarter point as expected. US stocks dipped, then closed flat. No halts seen.",
-      "stated_cause": "Weekend drop blamed by press on a selling wave and a quantum computing scare. No official cause. The Fed hike was widely expected.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-        },
-        {
-          "name": "FXStreet",
-          "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-crypto-market-hold-steady-as-fed-delivers-widely-expected-rate-hike-202612100145"
-        },
-        {
-          "name": "MarketScreener",
-          "url": "https://www.marketscreener.com/news/bitcoin-holds-below-50-000-ahead-of-fed-decision-ce7850dad18af12d"
-        }
-      ]
-    },
-    {
-      "id": "cisa-kev-six-2026-12-09",
-      "category": "cisa",
-      "title": "CISA adds six actively exploited flaws, including Microsoft .NET, F5 and Cisco",
-      "started_at": "2026-12-09T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Six bugs are being used in real attacks. They cover WhatsApp, Linux, Cisco email, Microsoft .NET and two F5 products. Federal agencies must fix them. Companies should patch too. No emergency directive seen.",
-      "stated_cause": "CISA cites evidence of active exploitation. Who is exploiting them is not stated. Australia's cyber agency also flagged a critical Microsoft framework flaw.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "ABC News live",
-          "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
-        }
-      ]
-    },
-    {
       "id": "cloudflare-degraded-2026-12-08",
       "category": "cloud",
       "title": "Cloudflare still lists Sites and Services as degraded",
       "started_at": "2026-12-08T08:37:00Z",
       "status": "ongoing",
-      "impact": "Status page shows degraded performance for the Sites and Services group, last changed 21:58 UTC Dec 9. No worldwide outage confirmed. AWS, Azure and Google Cloud show no new incidents in the feeds.",
-      "stated_cause": "Unknown for the current degradation. An earlier incident was a configuration problem.",
+      "impact": "Status page shows reduced performance, last changed 21:06 UTC Dec 10. No worldwide outage confirmed. AWS and Azure feeds show no new incidents. Google Cloud's latest report is an October power outage.",
+      "stated_cause": "Unknown for the current slowdown.",
       "confirmed": true,
       "sources": [
         {
@@ -165,13 +221,33 @@
       ]
     },
     {
+      "id": "iran-gulf-escalation-2026-11-13",
+      "category": "geopolitical",
+      "title": "Tanker attacks near Hormuz continue; Brent near 90 dollars",
+      "started_at": "2026-12-05T12:00:00Z",
+      "status": "ongoing",
+      "impact": "Attacks on ships near the Strait of Hormuz continue. Brent crude is about 90 to 92 dollars. Gulf crude is still flowing, though well below prewar levels.",
+      "stated_cause": "Part of the US-Iran war. Iran's navy says tankers hit mines. Accounts of some incidents conflict.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/crude-oil-prices-gain-escalation-attacks-tankers-persian-gulf"
+        },
+        {
+          "name": "Particle",
+          "url": "https://particle.news/story/tanker-incidents-in-strait-of-hormuz-lift-oil-prices"
+        }
+      ]
+    },
+    {
       "id": "lg-energy-solution-cyberattack-2026-12-06",
       "category": "other",
       "title": "LG Energy Solution plants restarting after cyberattack",
       "started_at": "2026-12-06T00:00:00Z",
       "status": "ongoing",
-      "impact": "All 15 plants stopped on Dec 6. By the last check, 13 had restarted. The last two, in China and Indonesia, may restart soon. No newer update found this run.",
-      "stated_cause": "Company says it saw an outside attack and shut networks as a precaution. Press say ransomware was suspected, but the company has not confirmed. No attacker named.",
+      "impact": "All 15 plants stopped Dec 6. By the last report, 13 had restarted. No newer update found this run.",
+      "stated_cause": "Company saw an outside attack and shut networks as a precaution. Press say ransomware was suspected, but the company has not confirmed.",
       "confirmed": true,
       "sources": [
         {
@@ -183,86 +259,30 @@
           "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
         }
       ]
-    },
-    {
-      "id": "standard-chartered-sg-outage-2026-12-05",
-      "category": "banking",
-      "title": "Standard Chartered online banking mostly back after long outage",
-      "started_at": "2026-12-04T23:00:00Z",
-      "status": "ongoing",
-      "impact": "By the last check, online banking was back in nearly all major markets. No newer update found this run.",
-      "stated_cause": "The bank cites unusual but limited activity and added security steps. Bloomberg's headline says attempted cyberattacks. No attacker named.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/stanchart-works-to-restore-online-banking-after-cyberattack"
-        },
-        {
-          "name": "EuropaWire (bank statement)",
-          "url": "https://news.europawire.eu/standard-chartered-progressively-restores-digital-banking-services-following-precautionary-suspension/2026/12/08/17/19/04/192783/"
-        }
-      ]
-    },
-    {
-      "id": "transnet-port-malware-2026-12-04",
-      "category": "other",
-      "title": "Transnet port system recovered; final reconnection steps remain",
-      "started_at": "2026-12-04T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Container terminals are loading again. Some customer links are still being reconnected. No newer update found this run.",
-      "stated_cause": "Transnet says malicious software hit its Navis system on Dec 4 and is contained. No attacker or attack type named.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "The Witness",
-          "url": "https://witness.co.za/news/2026/12/08/transnet-restores-container-operations-after-cyber-attack"
-        },
-        {
-          "name": "BusinessDay",
-          "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/"
-        }
-      ]
-    },
-    {
-      "id": "nestle-breach-claims-2026-12-06",
-      "category": "other",
-      "title": "Nestle investigating possible cyberattack after hacker group claims",
-      "started_at": "2026-12-06T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Two hacking groups claim a breach and one demands 80 million dollars. Nestle says it has found no impact on operations so far. Data theft claims are not verified.",
-      "stated_cause": "Nestle names no group. Hacker claims are unproven. I found it in only one source with a link.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Help Net Security",
-          "url": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/"
-        }
-      ]
     }
   ],
   "connection_assessment": {
-    "verdict": "unknown",
+    "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Woolworths and Australia Post are data breaches. NAB was hit by a DDoS attack. Australia's Home Affairs Minister says there is no single source behind these three. Abroad, LG, Transnet, Standard Chartered and DoorDash each have their own stated causes. Nobody has linked them.",
-    "would_change_my_mind": "An official statement blaming the same attacker or the same company, or several big systems failing at the same moment."
+    "reasoning": "US state unemployment sites: Labor Dept is probing AI-assisted attacks, no attacker named. NAB says a traffic flood hit it. Woolworths says criminals got in. No official source links the US and Australian incidents. Some reports mention AI tools in several.",
+    "would_change_my_mind": "An official statement blaming the same attacker or the same company, or several big systems failing at the same moment, would make me think they are connected."
   },
   "alert": {
-    "send": false,
-    "headline": "",
-    "reason": "No confirmed link between incidents and no sign of widespread failure. Australian incidents are being watched."
+    "send": true,
+    "headline": "Cyberattacks hit unemployment systems in at least 17 US states",
+    "reason": "Seven states took sites offline, some state paychecks may be late, and the Labor Department has opened an investigation. No official link to other incidents yet."
   },
-  "prep_note": "If you shop or bank in Australia, expect delays and scam emails. Do not click links in messages about Woolworths or Australia Post. Go to the official site. Keep some cash handy and use strong, unique passwords. Install pending software updates, especially for Microsoft, F5 and Cisco products.",
+  "prep_note": "If you claim unemployment or get paid by a state, check your state site and keep records. Keep some cash and a backup way to pay. Use unique passwords, watch for scam emails and install updates. Expect delays, not a crisis.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 143952,
-    "output": 6631,
+    "input": 141462,
+    "output": 7546,
     "searches": 6,
-    "cost_usd": 0.4142
+    "cost_usd": 0.4184
   },
   "source_health": [
     {
-      "name": "FAA NAS status",
+      "name": "Google Cloud incidents",
       "ok": true
     },
     {
@@ -270,7 +290,7 @@
       "ok": true
     },
     {
-      "name": "Google Cloud incidents",
+      "name": "FAA NAS status",
       "ok": true
     },
     {
@@ -278,16 +298,16 @@
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "Cloudflare status",
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "AWS Health (RSS)",
       "ok": true
     }
   ],
-  "alert_held": {
-    "at": "2026-12-10T06:44:54.686Z",
-    "reason": "new confirmed critical-sector event"
+  "alert_sent": {
+    "at": "2026-12-10T23:57:41.402Z",
+    "reason": "level ORANGE"
   }
 }
