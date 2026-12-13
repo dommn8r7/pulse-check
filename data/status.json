@@ -1,122 +1,106 @@
 {
-  "generated_at": "2026-12-12T23:58:33.676Z",
+  "generated_at": "2026-12-13T13:09:58.611Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "US state government systems are still being hit. Unemployment sites in 17 states and health marketplaces in nine states were affected, and a payment system used by five states was hit Friday. Some health sites are back. No official source links these events. Markets look steady.",
+  "summary": "US state government systems are still being disrupted. Unemployment systems in at least 17 states were hit, and the New York Times reportedly counts more than two dozen. The Social Security Administration has reportedly cut some links to state systems. Six of nine health marketplaces are back. Bitcoin and markets look steady.",
   "events": [
-    {
-      "id": "vimo-health-exchanges-2026-12-10",
-      "category": "other",
-      "title": "Vendor Vimo incident: health insurance marketplaces offline in 9 states, 6 now restored",
-      "started_at": "2026-12-11T02:00:00Z",
-      "status": "ongoing",
-      "impact": "Vimo says service is back in Georgia, Minnesota, New Jersey, New Mexico, Oregon and Virginia. Illinois, Nevada and Pennsylvania are still being worked on. Deadlines moved to Dec 22 or Dec 31. The federal site stayed up.",
-      "stated_cause": "CMS cites unusual activity and unscheduled maintenance. A Vimo spokesperson told AP she could not say if it was a cyberattack. A WSJ source says it looked organized. Vimo thinks no customer data leaked so far.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Archyde (relaying AP, CMS, Vimo statement)",
-          "url": "https://www.archyde.com/unusual-cyber-activity-disrupts-state-health-insurance-marketplaces/"
-        },
-        {
-          "name": "ByteWire (citing NBC News)",
-          "url": "https://bytewire.news/suspected-vimo-cyberattack-hits-nine-state-aca-exchanges-extends-deadlines/"
-        },
-        {
-          "name": "WSJ via Yahoo",
-          "url": "https://www.yahoo.com/news/us/articles/suspected-cyberattack-disrupts-health-insurance-041400225.html"
-        }
-      ]
-    },
     {
       "id": "us-state-unemployment-attacks-2026-12-04",
       "category": "other",
-      "title": "Cyberattacks on state unemployment systems: at least 17 states hit; Maryland declares emergency",
+      "title": "Cyberattacks on state unemployment systems: at least 17 states, Maryland emergency, SSA links cut",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "At least 7 states took portals offline. Texas has been down about a week. Maryland's governor declared a state of emergency Friday. Some states take claims by phone. Payments are mostly continuing.",
-      "stated_cause": "The Labor Department has opened a criminal investigation. AP reports AI-assisted attacks. No attacker named. AP says it is not clear whether all cases are linked.",
+      "impact": "Texas has been down about a week. Maryland's governor declared an emergency Friday and is using the National Guard. The NYT reportedly counts over two dozen states. SSA has reportedly cut links to many state systems, which may delay new claims.",
+      "stated_cause": "Federal officials call it a cyberattack. The Labor Dept is running a criminal probe. AP reports AI-assisted attacks. No attacker is named. Maryland says each state runs a different vendor.",
       "confirmed": true,
       "sources": [
         {
-          "name": "ABC13 Houston",
-          "url": "https://abc13.com/story/texas-unemployment-website-remains-down-cyber-incident/20154081/"
+          "name": "ABC13 Houston (Dec 13)",
+          "url": "https://abc13.com/story/texas-unemployment-website-remains-down-cyber-incident/20154081"
         },
         {
-          "name": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states"
+          "name": "Frederick News Post (Dec 12)",
+          "url": "https://fredericknewspost.com/news/economy_and_business/employment/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/article_b3e24dcd-5a49-553f-9c24-8154c0d3bbeb.html"
         },
         {
-          "name": "StateScoop",
-          "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
         },
         {
-          "name": "CBS Baltimore",
-          "url": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/"
+          "name": "WLT Report (SSA, citing AP)",
+          "url": "https://wltreport.com/2026/12/12/social-security-administration-severs-state-computer-connections-amid-cyberattacks-heres-what-claimants-need-to-know"
         }
       ]
     },
     {
       "id": "cgi-state-payment-systems-2026-12-11",
       "category": "payments",
-      "title": "State payroll and payment systems taken offline; Alaska system hit as part of a multi-state incident",
-      "started_at": "2026-12-11T00:00:00Z",
+      "title": "CGI took state payroll and payment systems offline in at least seven states",
+      "started_at": "2026-12-10T00:00:00Z",
       "status": "ongoing",
-      "impact": "Illinois and Iowa officials said vendor CGI took payment systems offline. Alaska's state payment system was down most of Friday and is reportedly back. Alaska says no financial data was taken. Some state worker paychecks could be delayed.",
-      "stated_cause": "Reports point to a government software platform run by CGI. Yahoo says CGI was not tied to the unemployment attacks. Details come second-hand and may change.",
+      "impact": "Illinois, Iowa, Arizona, Colorado, Michigan, Utah and Wyoming were hit, and Alaska was down Friday. Iowa is restored and Alaska is reportedly back. Some paychecks could be delayed. Arizona is rerunning an older payroll.",
+      "stated_cause": "CGI told states an unauthorized actor tried to reach its Advantage databases, then took them offline. No data theft has been reported. No attacker is named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Yahoo Tech",
-          "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html"
+          "name": "SC World",
+          "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
         },
         {
-          "name": "RedState",
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/multiple-states-taken-payment-systems-162106324.html"
+        },
+        {
+          "name": "RedState (Alaska)",
           "url": "https://redstate.com/wardclark/2026/12/12/one-contractor-multiple-states-cyberattack-forces-alaska-to-shut-down-payment-system-n2210420"
-        },
-        {
-          "name": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states"
         }
       ]
     },
     {
-      "id": "principal-financial-401k-outage-2026-12-12",
-      "category": "banking",
-      "title": "Principal Financial outage reported to block 401(k) access for some employees",
-      "started_at": "2026-12-12T00:00:00Z",
+      "id": "vimo-health-exchanges-2026-12-10",
+      "category": "other",
+      "title": "Vendor Vimo incident: 6 of 9 state health marketplaces restored",
+      "started_at": "2026-12-10T21:00:00Z",
       "status": "ongoing",
-      "impact": "Only a headline was seen. It says staff at American Express and McCormick lost 401(k) access. Size and length unknown.",
-      "stated_cause": "Unknown. Only a headline was seen, so cause and scale are unverified.",
-      "confirmed": false,
+      "impact": "Vimo says Georgia, Minnesota, New Jersey, New Mexico, Oregon and Virginia are back. Illinois, Nevada and Pennsylvania are still being worked on. Pennsylvania's deadline is Dec 22 and Illinois' is Dec 31. HealthCare.gov stayed up.",
+      "stated_cause": "Vimo took its systems down after unusual activity. CMS cites unscheduled maintenance. A WSJ source says it looked like a coordinated cyberattack. Vimo reportedly thinks no customer data leaked so far.",
+      "confirmed": true,
       "sources": [
         {
-          "name": "Global Community Weekly (headline list)",
-          "url": "https://globalcommunityweekly.substack.com/p/maryland-becomes-first-us-state-to"
+          "name": "AOL (NBC statement)",
+          "url": "https://www.aol.com/articles/unusual-cyber-activity-causes-states-033312000.html"
+        },
+        {
+          "name": "WSJ via Yahoo",
+          "url": "https://www.yahoo.com/news/us/articles/suspected-cyberattack-disrupts-health-insurance-041400225.html"
+        },
+        {
+          "name": "Cybersixt",
+          "url": "https://cybersixt.com/originals/vimo-aca-marketplace-outage"
         }
       ]
     },
     {
       "id": "woolworths-breach-2026-12-04",
       "category": "other",
-      "title": "Woolworths online shopping still offline after cyber attack",
+      "title": "Woolworths online shopping and rewards still offline, day 5 of shutdown",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Online shopping and rewards are still down with no restore time. Some supply chain systems are back. Stores are open, but some have supply gaps. About 14 million customers had data accessed. Online orders are being refunded.",
-      "stated_cause": "Woolworths calls it a criminal cyber attack and shut online sales on purpose. It is working with Australian government cyber agencies. No attacker is officially named.",
+      "impact": "Online shopping and Everyday Rewards remain down with no restore time. Stores are open. About 14 million customer records were accessed. Rewards points redeemed during the shutdown will be excluded.",
+      "stated_cause": "Woolworths calls it a criminal cyber attack, its second in days. A group called KrimCo claims to be selling the data. Australian agencies are helping. No official attacker is named.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "The Nightly (Dec 12)",
+          "url": "https://thenightly.com.au/business/woolworths-cyber-attack-grocery-giant-issues-update-and-another-apology-to-customers-c-23289694"
+        },
         {
           "name": "ABC News (Dec 11)",
           "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
         },
         {
-          "name": "News.com.au",
-          "url": "https://www.news24.com.au/business/tech-and-innovation/woolworths-shopping-remains-offline-as-several-other-australian-companies-caught-up-in-cyber-crisis/news-story/08caee4bfb2005d332fa24554f289bc6"
-        },
-        {
-          "name": "ABC News (Dec 9)",
-          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406"
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/"
         }
       ]
     },
@@ -126,8 +110,8 @@
       "title": "David Jones customer data breached in cyber attack in Australia",
       "started_at": "2026-12-10T00:00:00Z",
       "status": "ongoing",
-      "impact": "David Jones confirmed customer data was breached, tied to its loyalty program. The Attorney-General's Department incident from the last run had no new update. Size unknown.",
-      "stated_cause": "Called a cyber attack. No cause or attacker stated. Mostly reported by ABC, so details may change.",
+      "impact": "David Jones confirmed customer data tied to its loyalty program was breached. The size is unknown. No new update found this run.",
+      "stated_cause": "Called a cyber attack. No cause or attacker stated. Mostly reported by ABC.",
       "confirmed": true,
       "sources": [
         {
@@ -137,13 +121,37 @@
       ]
     },
     {
+      "id": "cba-app-outage-2026-12-12",
+      "category": "banking",
+      "title": "Commonwealth Bank app and NetBank outage Saturday, fixed by evening",
+      "started_at": "2026-12-12T07:00:00Z",
+      "status": "resolved",
+      "impact": "Over 3,000 Downdetector reports. Some customers were logged out and could not sign in. Card payments, online payments and ATMs kept working. CBA says it was fixed by 7:45pm AEDT.",
+      "stated_cause": "CBA says a technical issue and that there is no evidence of a cyber incident. No outside source has said otherwise.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Yahoo News Australia",
+          "url": "https://au.news.yahoo.com/major-aus-bank-hit-outage-073038672.html"
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://newsbytesapp.com/news/science/commonwealth-bank-australia-customers-locked-out-of-services-after-technical-glitch/story"
+        },
+        {
+          "name": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/is-commonwealth-bank-down-commbank-app-outage"
+        }
+      ]
+    },
+    {
       "id": "nab-ddos-2026-12-09",
       "category": "banking",
       "title": "NAB online banking restored after DDoS attack",
       "started_at": "2026-12-09T05:45:00Z",
       "status": "resolved",
-      "impact": "Internet banking, app and NAB Connect were down more than five hours on Dec 9. NAB says services are back and no account data was compromised.",
-      "stated_cause": "NAB says a DDoS attack, which floods a site with traffic. Two other big banks reportedly fended off similar attacks. No attacker named.",
+      "impact": "Internet banking, app and NAB Connect were down for hours on Dec 9. Services are back and NAB says no account data was compromised.",
+      "stated_cause": "NAB says a DDoS attack, which floods a site with traffic. No attacker named.",
       "confirmed": true,
       "sources": [
         {
@@ -151,56 +159,48 @@
           "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
         },
         {
-          "name": "Neos Kosmos",
-          "url": "https://neoskosmos.com/en/2026/12/10/news/australia/nab-online-services-restored-after-cyber-attack/"
+          "name": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/is-commonwealth-bank-down-commbank-app-outage"
         }
       ]
     },
     {
-      "id": "market-price-check-2026-12-07",
+      "id": "market-price-check-2026-12-13",
       "category": "markets",
-      "title": "Markets steady Friday; Bitcoin about 47,700 to 48,100 Saturday after a choppy week",
-      "started_at": "2026-12-10T00:00:00Z",
+      "title": "Bitcoin steady near 47,700 to 48,400 after rebound; no sign of a crash",
+      "started_at": "2026-12-12T00:00:00Z",
       "status": "ongoing",
-      "impact": "Checked against prices. Friday: Nasdaq up 1.1%, S&P 500 up 0.3%, Dow down 0.3%, Brent oil down about 6%. Bitcoin is up 2 to 5% in a day, after a 7% drop on Dec 10. Crypto fear gauge is at extreme fear. No halts seen.",
-      "stated_cause": "Press point to Fed signals of two more rate hikes in 2027, not to any outage or cyber event. No official source ties the moves to cyber events.",
+      "impact": "Price sites show Bitcoin about 47,500 to 48,400, up 1 to 5% on the day. Its Dec 5 low was near 41,000. I found no halts or exchange problems. Stock indexes were not re-pulled this run; Friday's close looked steady.",
+      "stated_cause": "Press point to rate and oil moves, not outages or cyber events. No official source ties price moves to the cyber incidents.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Investing.com",
-          "url": "https://www.investing.com/crypto/bitcoin/historical-data"
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
         },
         {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/price/bitcoin"
+          "name": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/"
         },
         {
-          "name": "OKX Orbit",
-          "url": "https://www.okx.com/en-us/orbit/insight/december-12-us-stocks-stopped-falling-but-bitcoin-still-hasnt-escaped-extreme-panic-95201065876064"
-        },
-        {
-          "name": "Cryptonomist",
-          "url": "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-can-clear-daily-trend-stays-december-12-2026/"
+          "name": "Around Prague (Coinbase data)",
+          "url": "https://aroundprague.cz/en/news/us/why-is-bitcoin-up-today-price-jumps-5-35-to-48-131-as-it-recovers-part-of-its"
         }
       ]
     },
     {
       "id": "cisa-kev-six-2026-12-09",
       "category": "cisa",
-      "title": "CISA adds one more exploited flaw Dec 11 (Vite); no emergency directive",
+      "title": "CISA adds exploited Vite flaw Dec 11; no emergency directive",
       "started_at": "2026-12-09T00:00:00Z",
       "status": "ongoing",
-      "impact": "The Dec 11 addition is a flaw in Vite, a web tool. Earlier additions Dec 9 and 10 covered several products. Federal agencies must patch. The CISA feed shows nothing newer.",
-      "stated_cause": "CISA cites active exploitation. Who is exploiting the flaws is not stated.",
+      "impact": "The CISA feed shows nothing newer than the Dec 11 Vite addition. No emergency directive seen. Federal agencies must patch.",
+      "stated_cause": "CISA cites active exploitation. Who is exploiting the flaw is not stated.",
       "confirmed": true,
       "sources": [
         {
           "name": "CISA (Dec 11)",
           "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
-        },
-        {
-          "name": "CISA (Dec 10)",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
       ]
     },
@@ -210,7 +210,7 @@
       "title": "Cloudflare still lists Sites and Services as degraded",
       "started_at": "2026-12-08T08:37:00Z",
       "status": "ongoing",
-      "impact": "Status page shows reduced performance, last changed Dec 11 at 16:30 UTC. No worldwide outage reported. AWS and Azure feeds show no new incidents. FAA feed shows only routine delays.",
+      "impact": "Status page shows reduced performance, last changed Dec 13 at 11:16 UTC. No worldwide outage reported. Azure and AWS feeds show no new incidents. FAA shows only airport closures to small private aircraft.",
       "stated_cause": "Unknown for the current slowdown.",
       "confirmed": true,
       "sources": [
@@ -219,76 +219,28 @@
           "url": "https://www.cloudflarestatus.com"
         }
       ]
-    },
-    {
-      "id": "iran-gulf-escalation-2026-11-13",
-      "category": "geopolitical",
-      "title": "Another tanker hit near Strait of Hormuz Friday",
-      "started_at": "2026-12-05T12:00:00Z",
-      "status": "ongoing",
-      "impact": "UKMTO says a tanker was struck by an unknown projectile Friday near Khasab, Oman. Crew are safe. Iran's Guard also says two tankers hit mines. Reuters could not verify that. Brent oil fell about 6% Friday.",
-      "stated_cause": "Part of the US-Israel war with Iran. The projectile source is unknown. Iran's mine claims are unverified.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Al Arabiya (UKMTO)",
-          "url": "https://english.alarabiya.net/News/gulf/2026/12/12/tanker-struck-by-unknown-projectile-near-strait-of-hormuz-ukmto-says"
-        },
-        {
-          "name": "Middle East Monitor (Anadolu)",
-          "url": "https://middleeastmonitor.com/20261211-iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz"
-        }
-      ]
-    },
-    {
-      "id": "ukraine-grid-strikes-2026-12-11",
-      "category": "power",
-      "title": "Russian strikes cut power in Kyiv and nine regions; outages scheduled Dec 12",
-      "started_at": "2026-12-11T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Ukraine's Energy Ministry said Kyiv and nine regions lost some power. Hourly outage schedules applied Dec 12. Not rechecked this run.",
-      "stated_cause": "Ukrainian officials blame Russian attacks on energy sites. Not independently checked by wire services here.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Finway (Ukrenergo schedules)",
-          "url": "https://finway.com.ua/en/power-outages-rivne-and-the/"
-        },
-        {
-          "name": "Travel and Tour World",
-          "url": "https://www.travelandtourworld.com/news/article/ukraine-rescuers-urge-extra-travel-time-on-december-12-as-icy-weather-warning-issued/"
-        }
-      ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "The nine health marketplaces share one vendor, Vimo. The unemployment sites use different vendors, and AP says it is not clear they are linked. CGI took payment systems offline, but Yahoo says CGI was not tied to the unemployment attacks. No official source links the US events to each other or to the Australian ones.",
-    "would_change_my_mind": "An official statement blaming the same attacker or the same company for the unemployment, health and payment outages, or big banks, airlines or markets failing at the same time."
+    "reasoning": "Inside two groups the cause is shared: Vimo ran the nine health sites, and CGI ran the payment systems. Unemployment sites use different vendors, and CGI says it was not tied to them. AP says it is unclear if all are linked. Nothing officially links the US events to Australia.",
+    "would_change_my_mind": "An official statement blaming one attacker or one company for the unemployment, payroll and health site outages would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Level is unchanged at orange. The newest items are more state systems affected, but no official link or sign of wider spread."
+    "reason": "Ongoing US state incidents show no new official link or new sector hit; no change from last run."
   },
-  "prep_note": "If you use a state unemployment or health site, check your state agency page for the phone line and new deadlines. Keep a record of claim dates and payments. Do not click links in unexpected emails about benefits or insurance. Keep some cash and a backup way to pay for groceries.",
+  "prep_note": "If you rely on state benefits or pay, check your state's official site and phone line, and expect delays. Ignore texts or emails asking for logins, since officials warn of scams. Health plan shoppers in Illinois, Nevada or Pennsylvania should check the new deadlines. Keep a little cash and a backup way to pay bills.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 81978,
-    "output": 8187,
+    "input": 81372,
+    "output": 6127,
     "searches": 6,
-    "cost_usd": 0.3058
+    "cost_usd": 0.284
   },
   "source_health": [
-    {
-      "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
-    },
     {
       "name": "CISA advisories (RSS)",
       "ok": true
@@ -302,12 +254,20 @@
       "ok": true
     },
     {
+      "name": "Google Cloud incidents",
+      "ok": true
+    },
+    {
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
       "name": "AWS Health (RSS)",
       "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-12T23:57:39.370Z",
+    "at": "2026-12-13T13:09:14.161Z",
     "reason": "new confirmed event at orange"
   }
 }
