@@ -87,7 +87,9 @@
     "cgi-state-payment-systems-2026-12-11",
     "cba-app-outage-2026-12-12",
     "market-price-check-2026-12-13",
-    "market-price-check-2026-12-14"
+    "market-price-check-2026-12-14",
+    "azure-storage-outage-2026-12-13",
+    "cisa-kev-2026-12-11"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -104,7 +106,7 @@
     "2026-12-11": 0.2924,
     "2026-12-12": 0.5984,
     "2026-12-13": 0.284,
-    "2026-12-14": 0.2738
+    "2026-12-14": 0.6619
   },
   "consecutive_failures": 0,
   "failure_alerted": false

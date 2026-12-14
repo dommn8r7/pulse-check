@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T04:58:52.689Z",
+  "generated_at": "2026-12-14T22:17:31.973Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Several US state computer systems are still disrupted by cyber incidents at different vendors. Unemployment sites in Kansas, Maryland, Missouri and Texas were still down Saturday, and Social Security cut some links to state systems. Bitcoin looks steady. No official source ties the incidents together.",
+  "summary": "Cyberattacks on US state computer systems are still disrupting services. Social Security cut some links to state unemployment systems, and Maryland declared an emergency. Separately, a Microsoft cloud outage on Dec 13-14 cancelled flights in India. Microsoft blames a software fault, not an attack.",
   "events": [
     {
       "id": "us-state-unemployment-attacks-2026-12-04",
@@ -10,25 +10,21 @@
       "title": "Cyberattacks on state unemployment systems: at least 17 states, SSA links cut",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "As of Saturday, unemployment sites in Kansas, Maryland, Missouri and Texas were still offline. New Jersey and Wisconsin are back. SSA paused links to state systems, which may slow new claims.",
-      "stated_cause": "Officials call it a cyberattack and experts suspect AI tools. Pennsylvania says it has no evidence of a security incident. No attacker is named. Different states give different reasons.",
+      "impact": "At least 17 states were hit and at least 7 took systems offline. SSA paused links to state unemployment systems, which may slow new claims. Maryland declared a state of emergency. A Trump memo orders states to review their systems.",
+      "stated_cause": "Officials call it a cyberattack and experts suspect AI tools. No attacker is named. SSA says it acted to stop any attack from spreading.",
       "confirmed": true,
       "sources": [
         {
-          "name": "ABC7 Chicago (AP)",
-          "url": "https://abc7chicago.com/post/ai-cyberattack-news-today-social-security-administration-cuts-off-computer-connections-states-amid-cyberattacks/20157989"
+          "name": "The Record",
+          "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment"
         },
         {
-          "name": "Ticker News",
-          "url": "https://tickernews.co/ssa-suspends-some-state-links-after-cyberattacks-benefits-impacted"
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks"
         },
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
-        },
-        {
-          "name": "StateScoop",
-          "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+          "name": "Stateline",
+          "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services"
         }
       ]
     },
@@ -38,8 +34,8 @@
       "title": "CGI took state payroll and payment systems offline in several states",
       "started_at": "2026-12-08T00:00:00Z",
       "status": "ongoing",
-      "impact": "Arizona, Colorado, Illinois, Iowa, Michigan, Utah and Wyoming were hit, plus Alaska and Nevada's CORE.NV. Illinois and Iowa are back. Arizona is using older payroll data, so some paychecks may be wrong.",
-      "stated_cause": "CGI says it saw suspicious activity on a Phoenix server on Dec 8 and an unauthorized actor tried to reach databases. It then took its systems offline. No data theft is reported. No attacker named.",
+      "impact": "Illinois and Iowa are restored. Reports say Arizona, Michigan, Utah and Wyoming were still down or using old payroll data as of Friday and Saturday. Arizona warned about 39,000 workers that paychecks may be wrong.",
+      "stated_cause": "CGI says it found suspicious activity on a Phoenix server on Dec 8 and took its systems offline. No data theft is confirmed. No attacker is named.",
       "confirmed": true,
       "sources": [
         {
@@ -47,144 +43,132 @@
           "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
         },
         {
-          "name": "MLQ.ai",
-          "url": "https://mlq.ai/news/cgi-cyber-incident-knocks-state-payroll-systems-offline-in-several-states/"
+          "name": "KCCI",
+          "url": "https://www.kcci.com/article/cgi-state-iowa-payment-processing-system-payroll-offline-suspicious-activity/74665748"
         },
         {
-          "name": "BreachNews (Nevada)",
-          "url": "https://breachnews.com/cyber-attacks/state-health-insurance-marketplaces-offline-vimo-unusual-activity/"
+          "name": "CyberSIXT",
+          "url": "https://cybersixt.com/originals/cgi-state-payroll-cyber-incident"
         }
       ]
     },
     {
       "id": "vimo-health-exchanges-2026-12-10",
       "category": "other",
-      "title": "Vendor Vimo incident: most state health marketplaces restored",
+      "title": "Vendor Vimo incident: state health marketplaces",
       "started_at": "2026-12-10T21:00:00Z",
       "status": "ongoing",
-      "impact": "Six of nine were back by Saturday. Pennsylvania's Pennie reportedly came back Sunday. Illinois and Nevada were still unconfirmed. Pennsylvania's deadline is Dec 22 and Illinois' is Dec 31.",
-      "stated_cause": "Vimo took systems down after unusual activity. Pennie says its vendor found a cyber security incident. New Mexico is looking into unauthorized access. Vimo could not confirm a cyberattack to AP.",
+      "impact": "At least nine state health marketplaces went offline Thursday. Most were reported back by the weekend. No fresh status for Illinois and Nevada was found this run.",
+      "stated_cause": "Possibly another cyberattack, but not confirmed. Vimo could not confirm a cyberattack to AP. A vendor reported unusual activity.",
       "confirmed": true,
       "sources": [
         {
-          "name": "World Today Journal (Pennie)",
-          "url": "https://world-today-journal.com/pennie-restored-after-outage-8-state-marketplaces-affected-illinois-extends-deadline/"
+          "name": "Stateline",
+          "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services"
         },
         {
           "name": "Cybersixt",
           "url": "https://cybersixt.com/originals/vimo-aca-marketplace-outage"
-        },
-        {
-          "name": "AOL (NBC statement)",
-          "url": "https://www.aol.com/articles/unusual-cyber-activity-causes-states-033312000.html"
         }
       ]
     },
     {
-      "id": "woolworths-breach-2026-12-04",
-      "category": "other",
-      "title": "Woolworths online shopping still offline; sales hit A$180 million; Bunnings also breached",
-      "started_at": "2026-12-04T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Online shopping is still down and expected to stay down tomorrow. Some stores have empty shelves. Woolworths says A$180 million of sales are lost so far. Bunnings emailed customers about a data breach.",
-      "stated_cause": "Woolworths calls it a criminal cyber attack. Bunnings says the breach was found in its own investigation. No official attacker is named.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "ABC News live (Dec 14)",
-          "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://in.investing.com/news/stock-market-news/woolworths-says-online-shopping-remains-shut-after-cyberattack-resumption-unclear-5755530"
-        },
-        {
-          "name": "ABC News (Dec 11)",
-          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
-        }
-      ]
-    },
-    {
-      "id": "au-david-jones-ag-dept-2026-12-10",
-      "category": "other",
-      "title": "David Jones customer data breached in cyber attack in Australia",
-      "started_at": "2026-12-10T00:00:00Z",
-      "status": "ongoing",
-      "impact": "David Jones confirmed customer loyalty data was breached. The size is unknown. No new update found this run.",
-      "stated_cause": "Called a cyber attack. No cause or attacker stated. Reported mainly by ABC.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
-        }
-      ]
-    },
-    {
-      "id": "cba-app-outage-2026-12-12",
-      "category": "banking",
-      "title": "Commonwealth Bank app outage Saturday, fixed by evening",
-      "started_at": "2026-12-12T07:00:00Z",
+      "id": "azure-storage-outage-2026-12-13",
+      "category": "cloud",
+      "title": "Microsoft Azure storage outage across many regions; IndiGo cancels flights",
+      "started_at": "2026-12-13T17:20:00Z",
       "status": "resolved",
-      "impact": "Thousands of outage reports. Some customers could not sign in. Cards and ATMs kept working. Fixed Saturday evening.",
-      "stated_cause": "CBA says a technical issue and no evidence of a cyber incident. No outside source has said otherwise.",
+      "impact": "About 11 hours of failed storage, virtual machines and databases in many regions. India's IndiGo cancelled about 260-287 flights, roughly 12% of its day. Microsoft says most services were fixed by 04:30 UTC Dec 14.",
+      "stated_cause": "Microsoft blames a faulty server software piece called Host Agent, with signs of memory corruption. Microsoft says it found no evidence of a cybersecurity event.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Yahoo News Australia",
-          "url": "https://au.news.yahoo.com/major-aus-bank-hit-outage-073038672.html"
+          "name": "TechRadar",
+          "url": "https://www.techradar.com/pro/a-massive-microsoft-azure-outage-saw-hundreds-of-flights-cancelled-and-businesses-hit"
         },
         {
-          "name": "NewsBytes",
-          "url": "https://newsbytesapp.com/news/science/commonwealth-bank-australia-customers-locked-out-of-services-after-technical-glitch/story"
-        }
-      ]
-    },
-    {
-      "id": "nab-ddos-2026-12-09",
-      "category": "banking",
-      "title": "NAB online banking restored after DDoS attack",
-      "started_at": "2026-12-09T05:45:00Z",
-      "status": "resolved",
-      "impact": "Internet banking and the app were down for hours on Dec 9. Services are back and NAB says no account data was compromised.",
-      "stated_cause": "NAB says a DDoS attack, which floods a site with traffic. No attacker named.",
-      "confirmed": true,
-      "sources": [
+          "name": "Cybernews",
+          "url": "https://cybernews.com/security/microsoft-azure-global-outage/"
+        },
         {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+          "name": "Forbes India",
+          "url": "https://www.forbesindia.com/business/aviation/microsoft-outage-disrupts-indigo-operations-over-260-flights-cancelled-article/3001574"
         }
       ]
     },
     {
       "id": "market-price-check-2026-12-14",
       "category": "markets",
-      "title": "Bitcoin steady near 47,500 to 48,200; no sign of a crash",
-      "started_at": "2026-12-12T00:00:00Z",
+      "title": "US stocks and Bitcoin fell Monday; reported reasons are market-related",
+      "started_at": "2026-12-14T14:30:00Z",
       "status": "ongoing",
-      "impact": "Price sites show Bitcoin about 47,500 to 48,200, within 1% of yesterday and up about 10% on the week. The Dec 5 low was near 41,400. I saw no halts or exchange problems. Stock indexes were not re-pulled this run.",
-      "stated_cause": "No official source ties price moves to the cyber incidents or to any outage.",
+      "impact": "S&P 500 fell 1.15% to 6,984.58. Dow fell 1.01%. Bitcoin dropped about 3% to roughly 46,400, down from about 48,000 on Saturday. I saw no halts or exchange problems.",
+      "stated_cause": "Reports cite AI funding fears, Fed rate-hike worries and Oracle earnings nerves. No source ties the drop to the outages or cyberattacks. One site showed a stale 78,200 Bitcoin price, which I ignored.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/price/bitcoin"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
         },
         {
-          "name": "Coinglass",
-          "url": "https://www.coinglass.com/currencies/BTC"
+          "name": "CryptoTicker",
+          "url": "https://cryptoticker.io/en/crypto-news-vix-25-wall-street-sell-off-bitcoin/"
         },
         {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/price/bitcoin"
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/14/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next-2/"
         }
       ]
     },
     {
-      "id": "cisa-kev-six-2026-12-09",
+      "id": "woolworths-breach-2026-12-04",
+      "category": "other",
+      "title": "Woolworths online shopping still offline after cyber attack; Bunnings also breached",
+      "started_at": "2026-12-04T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Online shopping in Australia and New Zealand is still unavailable. Some stores had empty shelves. Everyday Rewards reportedly returned Dec 12, but points earned since Dec 8 cannot be used yet.",
+      "stated_cause": "Woolworths calls it a criminal cyber attack and is working with Australian cyber agencies. No attacker is named.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "ABC News (Dec 11)",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Woolworths_cyber_attacks"
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-degraded-2026-12-08",
+      "category": "cloud",
+      "title": "Cloudflare Sites and Services listed as degraded",
+      "started_at": "2026-12-08T08:37:00Z",
+      "status": "ongoing",
+      "impact": "Cloudflare status page shows reduced performance, last changed Dec 14 at 14:24 UTC. Cloudflare Radar lists no ongoing country-level internet outages. FAA shows only weather delays in Florida and DC.",
+      "stated_cause": "Unknown for the Cloudflare slowdown. FAA delays are listed as thunderstorms and low clouds.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Cloudflare Status",
+          "url": "https://www.cloudflarestatus.com"
+        },
+        {
+          "name": "FAA NAS status",
+          "url": "https://nasstatus.faa.gov"
+        },
+        {
+          "name": "World Monitor (Cloudflare Radar)",
+          "url": "https://www.worldmonitor.app/tools/internet-outages/"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev-2026-12-11",
       "category": "cisa",
       "title": "CISA adds exploited Vite flaw Dec 11; no emergency directive",
-      "started_at": "2026-12-09T00:00:00Z",
+      "started_at": "2026-12-11T00:00:00Z",
       "status": "ongoing",
       "impact": "The CISA feed shows nothing newer than the Dec 11 Vite addition. No emergency directive seen.",
       "stated_cause": "CISA cites active exploitation. Who is exploiting the flaw is not stated.",
@@ -197,22 +181,18 @@
       ]
     },
     {
-      "id": "cloudflare-degraded-2026-12-08",
-      "category": "cloud",
-      "title": "Cloudflare still lists Sites and Services as degraded",
-      "started_at": "2026-12-08T08:37:00Z",
+      "id": "au-david-jones-2026-12-10",
+      "category": "other",
+      "title": "David Jones customer data breached in cyber attack in Australia",
+      "started_at": "2026-12-10T00:00:00Z",
       "status": "ongoing",
-      "impact": "Status page shows reduced performance, last changed Dec 13 at 11:16 UTC. No worldwide outage reported. Azure shows no incidents. FAA shows weather delays at DFW, IAH and MCO, and only small-aircraft closures.",
-      "stated_cause": "Unknown for the current slowdown. FAA delays are listed as thunderstorms.",
-      "confirmed": true,
+      "impact": "David Jones confirmed customer loyalty data was breached. The size is unknown. No new update found.",
+      "stated_cause": "Called a cyber attack. No cause or attacker stated. Reported mainly by ABC.",
+      "confirmed": false,
       "sources": [
         {
-          "name": "Cloudflare Status",
-          "url": "https://www.cloudflarestatus.com"
-        },
-        {
-          "name": "FAA NAS status",
-          "url": "https://nasstatus.faa.gov"
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
         }
       ]
     }
@@ -220,27 +200,23 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Unemployment sites: officials call it a cyberattack and suspect AI tools, but nobody names who did it. CGI says someone tried to reach its databases, and Vimo cites unusual activity. Each hit a different company, and nobody official links them. Australian incidents look separate.",
-    "would_change_my_mind": "An official statement blaming one attacker or one company for the US state incidents, or big systems in other sectors failing at the same moment, would make me think they are connected."
+    "reasoning": "The state unemployment attacks are called cyberattacks, but no attacker is named. CGI and Vimo each say their own systems saw suspicious activity. AP says it is unclear if the payroll and unemployment attacks are linked. The Azure outage was a Microsoft software fault, and no official source links it to the others.",
+    "would_change_my_mind": "An official statement naming one attacker or one company behind the state, CGI and Vimo incidents would make me think they are connected. So would several big systems in other sectors failing at once."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No new escalation since the last run. Several systems are recovering and no official link has been stated."
+    "reason": "No new official sign of a wider coordinated attack since the last run. The state incidents are already known and the Azure outage is fixed."
   },
-  "prep_note": "If you rely on state benefits or a state paycheck, check your state's official site and keep a phone number handy. Expect delays on new unemployment claims. Be careful with texts and emails about claims, and use only official state links. Health sign-up deadlines were extended in Illinois and Pennsylvania.",
+  "prep_note": "If you use state services, check your state agency site for updates. Unemployment filers should keep records of claim dates and expect delays. State workers should check pay stubs. Watch for phishing emails that claim to be from these agencies. Do not click links; go to the official site yourself.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 80352,
-    "output": 5310,
+    "input": 136871,
+    "output": 5434,
     "searches": 6,
-    "cost_usd": 0.2738
+    "cost_usd": 0.3881
   },
   "source_health": [
-    {
-      "name": "Azure status (RSS)",
-      "ok": true
-    },
     {
       "name": "Google Cloud incidents",
       "ok": true
@@ -250,20 +226,24 @@
       "ok": true
     },
     {
-      "name": "FAA NAS status",
+      "name": "Azure status (RSS)",
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "FAA NAS status",
       "ok": true
     },
     {
       "name": "Cloudflare status",
       "ok": true
+    },
+    {
+      "name": "AWS Health (RSS)",
+      "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-14T04:58:18.183Z",
+    "at": "2026-12-14T22:16:49.968Z",
     "reason": "new confirmed event at orange"
   }
 }
