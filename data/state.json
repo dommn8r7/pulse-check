@@ -86,11 +86,11 @@
     "vimo-health-exchanges-2026-12-10",
     "cgi-state-payment-systems-2026-12-11",
     "cba-app-outage-2026-12-12",
-    "market-price-check-2026-12-13"
+    "market-price-check-2026-12-13",
+    "market-price-check-2026-12-14"
   ],
   "last_alert_rank": 2,
   "spend": {
-    "2026-11-30": 0.547,
     "2026-12-01": 0.2892,
     "2026-12-02": 0.2925,
     "2026-12-03": 0.2749,
@@ -103,7 +103,8 @@
     "2026-12-10": 0.8326,
     "2026-12-11": 0.2924,
     "2026-12-12": 0.5984,
-    "2026-12-13": 0.284
+    "2026-12-13": 0.284,
+    "2026-12-14": 0.2738
   },
   "consecutive_failures": 0,
   "failure_alerted": false
