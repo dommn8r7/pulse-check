@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-15T16:41:07.514Z",
+  "generated_at": "2026-12-16T07:58:41.772Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "State unemployment systems are still being hit by cyberattacks. Connecticut shut its portal on Monday, and Mississippi's is still down. Social Security remains cut off from state unemployment systems. Markets fell Monday, but sources blame interest rates and AI spending fears, not the outages.",
+  "summary": "Cyberattacks on US state systems are still disrupting services. Maryland and Texas unemployment sites were still down Monday, and Utah's payroll system was still being restored. Allstate now says it believes AI-driven attacks hit it. Stocks and Bitcoin fell again, but sources point to interest rates.",
   "events": [
     {
       "id": "us-state-unemployment-attacks-2026-12-04",
       "category": "other",
-      "title": "Cyberattacks on state unemployment systems keep spreading; SSA links still cut",
+      "title": "Cyberattacks on state unemployment systems continue",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "At least 17 states were hit. Connecticut shut its portal Monday, so checks and new claims have stopped. Mississippi's portal is down until further notice. Maryland is in a state of emergency. SSA links remain cut.",
-      "stated_cause": "Officials call it a cyberattack and experts suspect AI tools. The Labor Dept has opened a criminal investigation. No attacker is named. South Carolina says a previously unknown flaw exposed data on about 2,400 people.",
+      "impact": "At least 17 states were hit. As of Monday, Maryland had no restore date and Texas still had claims systems down. Connecticut shut its system and Mississippi reported a coordinated attack. Social Security cut its links to state systems.",
+      "stated_cause": "Officials call it a cyberattack. Maryland's governor says it looked AI-driven. The Labor Dept inspector general is acting. No attacker is named. AP's source said it is not clear all outages were attacks.",
       "confirmed": true,
       "sources": [
         {
           "name": "StateScoop",
-          "url": "https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/"
+          "url": "https://statescoop.com/two-more-states-report-unemployment-system-cyberattacks-as-others-ramp-up-defenses-amid-barrage/"
         },
         {
-          "name": "PBS NewsHour (AP)",
-          "url": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks"
+          "name": "The Banner",
+          "url": "https://www.thebanner.com/politics-power/state-government/maryland-ai-cyberattack-2ZZPW5YS2REPDASW2VECGMD62A/"
         },
         {
-          "name": "KKTV",
-          "url": "https://www.kktv.com/science-and-tech/data-privacy-and-cybersecurity/cyberattacks-threaten-unemployment-benefits-as-ai-powered-hacks-spread-to-federal-agencies"
+          "name": "Stateline",
+          "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"
         }
       ]
     },
     {
       "id": "cgi-state-payment-systems-2026-12-11",
       "category": "payments",
-      "title": "CGI took state payroll and payment systems offline in several states",
+      "title": "CGI shutdown of state payroll and payment systems: recovery uneven",
       "started_at": "2026-12-08T00:00:00Z",
       "status": "ongoing",
-      "impact": "Illinois and Iowa are restored. Iowa paid state workers on time. Reports from Friday said Arizona, Michigan, Utah and Wyoming were still down. I found no newer status for those four states.",
-      "stated_cause": "CGI says it saw suspicious activity on its servers on Dec 8 and took its hosted systems offline as a precaution. No attacker is named.",
+      "impact": "Illinois and Iowa are restored. Utah's system was still offline Monday, but officials say workers will be paid on time. I found no fresh status for Arizona, Michigan and Wyoming.",
+      "stated_cause": "CGI says it saw suspicious activity on a server on Dec 8 and took hosted systems offline as a precaution. No attacker is named. AP said it is unclear if this is tied to the unemployment attacks.",
       "confirmed": true,
       "sources": [
         {
-          "name": "SC World",
-          "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
+          "name": "Utah News Dispatch",
+          "url": "https://utahnewsdispatch.com/2026/12/14/utah-state-employee-payroll-system-outage-cyberattack/"
         },
         {
-          "name": "Iowa Governor's office",
-          "url": "https://governor.iowa.gov/press-release/2026-12-11/state-iowa-payment-processing-restored-payroll-processed-time"
+          "name": "SC World",
+          "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
         },
         {
           "name": "CyberSIXT",
@@ -53,117 +53,113 @@
       ]
     },
     {
-      "id": "vimo-health-exchanges-2026-12-10",
+      "id": "allstate-ai-attack-2026-12-16",
       "category": "other",
-      "title": "Vendor Vimo incident: state health marketplaces",
-      "started_at": "2026-12-10T21:00:00Z",
+      "title": "Allstate says it believes AI-driven attacks hit its systems",
+      "started_at": "2026-11-18T00:00:00Z",
       "status": "ongoing",
-      "impact": "At least nine state health marketplaces went offline Thursday. Most were reported back by the weekend. I found no new status this run.",
-      "stated_cause": "Possibly another cyberattack, but that is not confirmed. A vendor reported unusual activity.",
+      "impact": "New disclosure this week. Allstate took some apps and systems offline. Customers and agents lost account access. It offered agents money to cover costs.",
+      "stated_cause": "Allstate told the SEC it saw suspicious activity from Nov 18 and believes AI-driven attacks were involved. The full scope is unknown. No attacker is named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Eurasia Review (Stateline)",
-          "url": "https://eurasiareview.com/15122026-cyberattacks-hit-more-us-states-disrupting-key-services"
+          "name": "Pluang (citing TechCrunch)",
+          "url": "https://pluang.com/en/news-feed/allstate-ungkap-serangan-siber-ai-dan-gangguan-sistem"
         },
         {
-          "name": "Cybersixt",
-          "url": "https://cybersixt.com/originals/vimo-aca-marketplace-outage"
-        }
-      ]
-    },
-    {
-      "id": "market-price-check-2026-12-14",
-      "category": "markets",
-      "title": "Stocks and Bitcoin fell Monday; Bitcoin still weak Tuesday",
-      "started_at": "2026-12-14T14:30:00Z",
-      "status": "ongoing",
-      "impact": "S&P 500 fell 1.15% Monday to 6,984.58. Bitcoin is about 44,300 to 45,700, down roughly 4-6% in a day, and Ether fell about 6.6%. Tuesday stock moves are mixed after Oracle earnings. I saw no halts or exchange problems.",
-      "stated_cause": "Reports cite Fed rate-hike worries, AI spending fears, ETF outflows and a stronger dollar. No source links the drop to the outages or cyberattacks.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/article/price-of-bitcoin-12-15-2026"
-        },
-        {
-          "name": "CryptoTicker",
-          "url": "https://cryptoticker.io/en/crypto-news-vix-25-wall-street-sell-off-bitcoin/"
+          "name": "Mezha",
+          "url": "https://mezha.net/eng/news/mezha-210921403214c30421169042_allstate_says_it"
         }
       ]
     },
     {
       "id": "woolworths-breach-2026-12-04",
       "category": "other",
-      "title": "Woolworths cyberattack: sales loss reported, systems still being restored",
+      "title": "Woolworths online shopping to stay off until the new year",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Woolworths told the stock exchange it lost about 180 million dollars in sales. Store and distribution centre work was disrupted. No restore date has been given.",
-      "stated_cause": "Woolworths calls it a criminal cyberattack. It is working with Australian cyber agencies. No attacker is named.",
+      "impact": "New update today. Woolworths says online services will return in stages after the new year. A database with about 14 million customer records was reached. It is rerouting supplies to keep shelves stocked.",
+      "stated_cause": "Woolworths calls it a criminal cyberattack. Australia's PM says investigators think criminal groups are behind a wave of attacks there. No attacker is named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+          "name": "Malay Mail",
+          "url": "https://www.malaymail.com/news/money/2026/12/16/a-nightmare-before-christmas-australias-woolworths-to-stay-offline-until-new-year-after-massive-cyberattack/247412"
         },
         {
-          "name": "Help Net Security",
-          "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/"
+          "name": "Reuters via Daily Guardian",
+          "url": "https://thedailyguardian.com/news/science-tech/cyberattack-hit-woolworths-wont-resume-online-shopping-until-new-year-784087/"
         }
       ]
     },
     {
-      "id": "uk-energy-fsb-attribution-2026-12-14",
-      "category": "geopolitical",
-      "title": "UK says Russian security service was behind a June attack on its energy sector",
+      "id": "market-price-check-2026-12-15",
+      "category": "markets",
+      "title": "Stocks and Bitcoin slipped again Tuesday",
+      "started_at": "2026-12-14T14:30:00Z",
+      "status": "ongoing",
+      "impact": "S&P 500 closed near 6,893, down about 1.3% Tuesday after a 1.15% fall Monday. Bitcoin is about 44,900, up about 1% in 24 hours but down about 11% in 7 days. The low was near 43,700. I saw no halts or exchange problems.",
+      "stated_cause": "Reports cite inflation, high interest rates and rate-hike worries. No source links the drop to the outages or cyberattacks.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "MarketAlleys",
+          "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-16"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/crypto/bitcoin/historical-data"
+        },
+        {
+          "name": "KuCoin",
+          "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev-2026-12-15",
+      "category": "cisa",
+      "title": "CISA adds VMware vCenter and ONLYOFFICE flaws; IIS flaw still being exploited",
+      "started_at": "2026-12-15T00:00:00Z",
+      "status": "ongoing",
+      "impact": "CISA added two exploited flaws on Dec 15. Its alert on a serious Windows web server flaw was updated Dec 14. Federal agencies face short deadlines. I saw no emergency directive.",
+      "stated_cause": "CISA cites active exploitation. Trade reports link an AI-assisted attacker to the vCenter flaw, but I saw only secondary reports. CISA names no attacker and does not tie this to the state attacks.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CISA (Dec 15)",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA IIS alert",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+        }
+      ]
+    },
+    {
+      "id": "redsys-card-data-2026-12-14",
+      "category": "banking",
+      "title": "Report: Spain's Redsys payment gateway lost card data",
       "started_at": "2026-12-14T00:00:00Z",
       "status": "ongoing",
-      "impact": "This is a new government statement about a past attack from June. I found no sign of a new energy outage tied to it.",
-      "stated_cause": "The UK Prime Minister said the UK is almost certain Russia's FSB was responsible. I saw this only through one secondary report.",
+      "impact": "One roundup says a cyberattack stole data on at least half a million Spanish cards. I could not check this with a second source or Redsys.",
+      "stated_cause": "Reported as a cyberattack. Nobody is named. Unverified.",
       "confirmed": false,
       "sources": [
         {
-          "name": "MS NOW (Maddow Blog)",
-          "url": "https://www.ms.now/rachel-maddow-show/maddowblog/kuwait-iran-burnham-russia-europe"
-        }
-      ]
-    },
-    {
-      "id": "cisa-kev-2026-12-11",
-      "category": "cisa",
-      "title": "CISA keeps adding exploited flaws; no emergency directive seen",
-      "started_at": "2026-12-08T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Recent additions include an unpatched Exchange flaw (Dec 8), a Windows IIS flaw with an emergency Microsoft fix (Dec 10), and Fortinet, Palo Alto and Vite flaws. Federal agencies have short deadlines. Nothing newer found.",
-      "stated_cause": "CISA cites active exploitation. None of the Dec 10-11 flaws is tied to a named attacker. No link to the state attacks is stated.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CISA (Dec 11)",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
-        },
-        {
-          "name": "CISA (Dec 10)",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+          "name": "SITG Consulting roundup",
+          "url": "https://www.sitg-consulting.com/post/ai-assisted-cyber-attacks-16-december-2026"
         }
       ]
     },
     {
       "id": "azure-storage-outage-2026-12-13",
       "category": "cloud",
-      "title": "Microsoft Azure storage outage across many regions; IndiGo cancels flights",
+      "title": "Microsoft Azure storage outage (resolved)",
       "started_at": "2026-12-13T17:20:00Z",
       "status": "resolved",
-      "impact": "About 11 hours of failed storage and virtual machines. IndiGo cancelled about 260-287 flights. Most services were fixed by 04:30 UTC Dec 14. The Azure status feed shows no open issue now.",
-      "stated_cause": "Microsoft blames a faulty server software piece called Host Agent. It says it found no evidence of a cybersecurity event.",
+      "impact": "About 11 hours of storage and virtual machine problems. IndiGo cancelled about 260 flights. The Azure status feed shows no open issue now.",
+      "stated_cause": "Microsoft blamed a faulty server software piece called Host Agent. It said it found no evidence of a cybersecurity event.",
       "confirmed": true,
       "sources": [
         {
@@ -171,44 +167,40 @@
           "url": "https://www.techradar.com/pro/a-massive-microsoft-azure-outage-saw-hundreds-of-flights-cancelled-and-businesses-hit"
         },
         {
-          "name": "Forbes India",
-          "url": "https://www.forbesindia.com/business/aviation/microsoft-outage-disrupts-indigo-operations-over-260-flights-cancelled-article/3001574"
+          "name": "Azure Status",
+          "url": "https://azure.status.microsoft/en-us/status/"
         }
       ]
     },
     {
       "id": "cloudflare-degraded-2026-12-08",
       "category": "cloud",
-      "title": "Cloudflare Sites and Services listed as degraded",
+      "title": "Cloudflare Sites and Services still listed as degraded",
       "started_at": "2026-12-08T08:37:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's status page shows reduced performance, last changed 16:23 UTC today. One outage tracker saw no internet-wide outage and no DNS, BGP or undersea cable problems today.",
-      "stated_cause": "Unknown for the Cloudflare slowdown.",
+      "impact": "Cloudflare's status page shows reduced performance, last changed 23:22 UTC Dec 15. I found no news of a wider internet outage.",
+      "stated_cause": "Unknown.",
       "confirmed": true,
       "sources": [
         {
           "name": "Cloudflare Status",
           "url": "https://www.cloudflarestatus.com"
-        },
-        {
-          "name": "IsInternetUp",
-          "url": "https://www.isinternetup.com/outages"
         }
       ]
     },
     {
-      "id": "faa-weather-delays-2026-12-15",
-      "category": "aviation",
-      "title": "FAA delays today are weather-related",
-      "started_at": "2026-12-15T16:40:00Z",
-      "status": "ongoing",
-      "impact": "San Francisco has a ground delay for low clouds. Florida and New York airports have short weather delays. No ground stop or air-traffic system failure is listed.",
-      "stated_cause": "Low ceilings and weather. No system fault reported.",
+      "id": "yap-cable-outage-2026-12-16",
+      "category": "telecom",
+      "title": "Yap (Micronesia) phone and cellular outage from undersea cable loss",
+      "started_at": "2026-12-16T02:00:00Z",
+      "status": "resolved",
+      "impact": "Phone, cellular and international calls were down for about 8 hours in Yap State. Service was back before 10:00 local time. Local and small in scale.",
+      "stated_cause": "The operator says it lost connection on the undersea cable between Pohnpei and Guam.",
       "confirmed": true,
       "sources": [
         {
-          "name": "FAA NAS status",
-          "url": "https://nasstatus.faa.gov"
+          "name": "Yap State Government",
+          "url": "https://yapstate.gov.fm/post/fsmtc-reports-temporary-telecommunications-service-disruption-in-yap-state"
         }
       ]
     }
@@ -216,31 +208,23 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "The unemployment attacks, the CGI shutdown and the health marketplace outage hit state services in the same two weeks. Officials call the unemployment attacks cyberattacks and suspect AI tools, but nobody has named an attacker. CGI and Vimo are separate companies, and no official source links them. Azure's outage was blamed on a software fault. Markets are blamed on interest rates.",
-    "would_change_my_mind": "An official statement blaming one attacker or one company for the unemployment, payroll and health marketplace outages would make me think they are connected."
+    "reasoning": "State unemployment sites: officials call it a cyberattack, some say AI-driven, and no attacker is named. CGI says it saw suspicious activity and shut systems as a precaution. AP said it is unclear if the two are linked. No official source links them to Allstate, Woolworths or the market drop.",
+    "would_change_my_mind": "An official statement naming the same attacker or the same company behind the state, Allstate and CGI incidents would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Level is unchanged. The state attacks are still spreading, but no new official link between incidents."
+    "reason": "No new official link between incidents and no sign of failures in aviation, markets or power. Level stays orange because state systems are still down."
   },
-  "prep_note": "If you rely on state unemployment or state payroll, check your state's website for updates and keep records of claims. Watch for scam emails or calls that mention these outages. Use official state sites only. Keep some cash and a backup payment method handy in case a payment system is slow.",
+  "prep_note": "If you use a state unemployment or payroll system, check the official state site for updates and keep records of claims. Watch your accounts for odd changes to email or bank details. Keep some cash and a backup way to pay bills. Apply software updates.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 81940,
-    "output": 5977,
+    "input": 138296,
+    "output": 6351,
     "searches": 6,
-    "cost_usd": 0.2836
+    "cost_usd": 0.4001
   },
   "source_health": [
-    {
-      "name": "AWS Health (RSS)",
-      "ok": true
-    },
-    {
-      "name": "FAA NAS status",
-      "ok": true
-    },
     {
       "name": "Google Cloud incidents",
       "ok": true
@@ -250,16 +234,24 @@
       "ok": true
     },
     {
-      "name": "CISA advisories (RSS)",
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
       "name": "Azure status (RSS)",
       "ok": true
+    },
+    {
+      "name": "CISA advisories (RSS)",
+      "ok": true
+    },
+    {
+      "name": "FAA NAS status",
+      "ok": true
     }
   ],
-  "alert_sent": {
-    "at": "2026-12-15T16:40:26.473Z",
+  "alert_held": {
+    "at": "2026-12-16T07:57:56.579Z",
     "reason": "new confirmed event at orange"
   }
 }
