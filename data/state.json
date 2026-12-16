@@ -90,7 +90,12 @@
     "market-price-check-2026-12-14",
     "azure-storage-outage-2026-12-13",
     "cisa-kev-2026-12-11",
-    "faa-weather-delays-2026-12-15"
+    "faa-weather-delays-2026-12-15",
+    "market-price-check-2026-12-15",
+    "cisa-kev-2026-12-15",
+    "allstate-ai-attack-2026-12-16",
+    "nigeria-grid-collapse-2026-12-16",
+    "ukraine-power-attacks-2026-12-15"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -107,7 +112,7 @@
     "2026-12-13": 0.284,
     "2026-12-14": 0.6619,
     "2026-12-15": 0.2836,
-    "2026-12-16": 0.4001
+    "2026-12-16": 0.8042
   },
   "consecutive_failures": 0,
   "failure_alerted": false
