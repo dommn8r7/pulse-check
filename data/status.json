@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T18:51:14.493Z",
+  "generated_at": "2026-12-17T00:52:51.018Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Cyberattacks on US state unemployment systems are still causing outages. Several states remain offline, and officials call it a coordinated attack. No attacker is named. Bitcoin fell about 5% today and stocks fell Tuesday, but reports blame interest rates, not the attacks.",
+  "summary": "Cyberattacks on US state unemployment sites are still the main story. Officials call them coordinated, and no attacker is named. Some state payroll systems are still recovering from a separate vendor shutdown. Bitcoin is down about 4% in a day, but reports blame interest rates. Stocks rebounded Wednesday.",
   "events": [
     {
       "id": "us-state-unemployment-attacks-2026-12-04",
@@ -10,25 +10,25 @@
       "title": "Cyberattacks on state unemployment systems continue",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "At least 17 states were hit. Connecticut and Mississippi were still offline Monday. Kansas is mixed: one report says it is still offline, the state says services are coming back in steps. Social Security cut its links to state systems.",
-      "stated_cause": "Officials call it a cyberattack. Maryland's governor says it looked AI-driven. Mississippi says coordinated. No attacker is named. AP's source said it was unclear if every outage was an attack.",
+      "impact": "At least 17 states were hit and at least 7 took portals offline. Connecticut shut down its system Monday and Mississippi reported an attack. Kansas was still offline Dec 15. Social Security cut its links to state systems.",
+      "stated_cause": "Officials call it a cyberattack. Maryland's governor says it looked AI-driven. Mississippi says coordinated. No attacker is named. NBC noted some sites are offline for other reasons, like software upgrades.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "CBIA",
-          "url": "https://www.cbia.com/news/issues-policies/cyberattack-shuts-down-unemployment-system"
-        },
-        {
-          "name": "Kansas Reflector",
-          "url": "https://kansasreflector.com/2026/12/15/kansas-unemployment-system-remains-offline-after-attack-prompting-demands-from-congressman/"
-        },
         {
           "name": "StateScoop",
           "url": "https://statescoop.com/two-more-states-report-unemployment-system-cyberattacks-as-others-ramp-up-defenses-amid-barrage/"
         },
         {
-          "name": "KSNT via Yahoo",
-          "url": "https://yahoo.com/news/us/articles/ai-cyberattack-caused-kansas-unemployment-212059837.html"
+          "name": "Stateline",
+          "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/cyberattacks-disrupt-17-state-unemployment-portals-ap-says"
+        },
+        {
+          "name": "Kansas Reflector",
+          "url": "https://kansasreflector.com/2026/12/15/kansas-unemployment-system-remains-offline-after-attack-prompting-demands-from-congressman/"
         }
       ]
     },
@@ -39,7 +39,7 @@
       "started_at": "2026-12-08T00:00:00Z",
       "status": "ongoing",
       "impact": "Illinois and Iowa are restored. Utah's system was still offline Monday, but workers will be paid on time. I found no fresh status for Arizona, Michigan and Wyoming.",
-      "stated_cause": "CGI saw suspicious activity on a server in Phoenix on Dec 8 and took hosted systems offline as a precaution. No attacker is named. A CGI spokesperson said it was not connected to the unemployment incidents.",
+      "stated_cause": "CGI saw suspicious activity on a Phoenix server on Dec 8 and took hosted systems offline as a precaution. No attacker is named. AP said it was unclear if this is linked to the unemployment attacks.",
       "confirmed": true,
       "sources": [
         {
@@ -51,52 +51,60 @@
           "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
         },
         {
-          "name": "Yahoo Tech",
-          "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html"
-        }
-      ]
-    },
-    {
-      "id": "market-price-check-2026-12-15",
-      "category": "markets",
-      "title": "Bitcoin down about 5% today; stocks fell Tuesday",
-      "started_at": "2026-12-14T14:30:00Z",
-      "status": "ongoing",
-      "impact": "Bitcoin fell from about 45,000 to about 42,700 in 24 hours, with about 485 million in bets wiped out. S&P 500 closed at 6,893 Tuesday, down 1.3%. Stocks were up about 0.7% midday Wednesday. I saw no halts or exchange failures.",
-      "stated_cause": "Reports cite the Fed's rate hike, sticky inflation, weak tech stocks and US-Iran tension. No source links the moves to the outages or cyberattacks.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Bitcoin.com News",
-          "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out/"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+          "name": "Yahoo (Iowa restored)",
+          "url": "https://www.yahoo.com/news/us/articles/iowas-payment-system-back-online-151514223.html"
         }
       ]
     },
     {
       "id": "cisa-kev-2026-12-15",
       "category": "cisa",
-      "title": "CISA adds VMware vCenter and ONLYOFFICE flaws to exploited list",
+      "title": "CISA adds 22 exploited flaws on Dec 16, including a Cisco firewall bug",
       "started_at": "2026-12-15T00:00:00Z",
       "status": "ongoing",
-      "impact": "Federal agencies must fix both flaws by Dec 18. Reports say the vCenter flaw let an attacker take over a login directory. This is a routine-style catalog update, not an emergency directive.",
-      "stated_cause": "CISA cites active exploitation. Press reports tie the vCenter case to an AI-assisted attack in Japan. CISA does not link either flaw to the state attacks.",
+      "impact": "Federal agencies must fix the Cisco firewall VPN flaw (top severity score) by Dec 19 and check for signs of earlier break-ins. Two flaws added Dec 15 (VMware vCenter, ONLYOFFICE) are due Dec 18. Routine-style catalog updates, not an emergency directive.",
+      "stated_cause": "Cisco says attackers have exploited the firewall flaw since November. CISA cites active exploitation. No source I saw links these flaws to the state attacks.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "CISA (Dec 16, 22 flaws)",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
         {
           "name": "CISA (Dec 15)",
           "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         },
         {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+          "name": "BreachNews (Cisco)",
+          "url": "https://breachnews.com/cyber-attacks/cisco-asa-ftd-cve-2026-131524-vpn-rce-exploited/"
+        }
+      ]
+    },
+    {
+      "id": "market-price-check-2026-12-15",
+      "category": "markets",
+      "title": "Bitcoin near 43,500, down about 4% in a day; stocks rebounded Wednesday",
+      "started_at": "2026-12-14T14:30:00Z",
+      "status": "ongoing",
+      "impact": "Price sites show Bitcoin around 43,400 to 43,900, down about 4% in 24 hours and 13% to 16% on the week. The S&P 500 rose 1.17% to 6,974 Wednesday after falling 1.3% Tuesday. I saw no trading halts or exchange failures.",
+      "stated_cause": "Reports cite rate-hike worries, ETF outflows, weak tech stocks and a chip-stock rebound on US-China trade hopes. No source links the moves to the outages or cyberattacks.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CoinGecko",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "name": "Coinglass",
+          "url": "https://www.coinglass.com/currencies/BTC"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-223106859.html"
         }
       ]
     },
@@ -106,7 +114,7 @@
       "title": "Allstate says it believes AI-driven attacks hit its systems",
       "started_at": "2026-11-18T00:00:00Z",
       "status": "ongoing",
-      "impact": "New disclosure this week. Allstate took some apps and systems offline. Customers and agents lost account access.",
+      "impact": "Disclosed this week. Allstate took some apps and systems offline. Customers and agents lost account access. I did not re-check this item in this run.",
       "stated_cause": "Allstate told the SEC it saw suspicious activity from Nov 18 and believes AI-driven attacks were involved. Full scope unknown. No attacker is named.",
       "confirmed": true,
       "sources": [
@@ -126,7 +134,7 @@
       "title": "Woolworths online shopping to stay off until the new year",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Online services will return in stages after the new year. A database with about 14 million customer records was reached. Stores are being kept stocked by rerouting supplies.",
+      "impact": "Online services return in stages after the new year. About 14 million customer records were reached. Stores are being kept stocked by rerouting supplies.",
       "stated_cause": "Woolworths calls it a criminal cyberattack. Australia's PM says investigators think criminal groups are behind a wave of attacks there. No attacker is named.",
       "confirmed": true,
       "sources": [
@@ -146,49 +154,17 @@
       "title": "Nigeria national power grid collapses again",
       "started_at": "2026-12-16T13:05:00Z",
       "status": "ongoing",
-      "impact": "Power generation fell from about 2,830 MW to 0.5 MW within an hour. Nationwide blackout. Nigeria has had repeated grid collapses this year.",
-      "stated_cause": "The grid operator cites a major system disturbance after losing about 839 MW of generation. No cyberattack is reported by the sources I saw.",
+      "impact": "Power generation fell from about 2,830 MW to 0.5 MW within an hour. Nationwide blackout. The grid operator began restoring supply. Nigeria has had repeated collapses this year.",
+      "stated_cause": "The grid operator says power lines tripped and about 838 MW of generation was lost, causing a major outage. Investigation is ongoing. No cyberattack is reported by the sources I saw.",
       "confirmed": true,
       "sources": [
         {
           "name": "Vanguard",
           "url": "https://www.vanguardngr.com/2026/12/nationwide-blackout-as-national-grid-collapses-again-drops-to-0-5mw/"
-        }
-      ]
-    },
-    {
-      "id": "azure-storage-outage-2026-12-13",
-      "category": "cloud",
-      "title": "Microsoft Azure storage outage (resolved)",
-      "started_at": "2026-12-13T17:20:00Z",
-      "status": "resolved",
-      "impact": "About 11 hours of storage and virtual machine problems. IndiGo cancelled about 260 flights. The Azure status feed shows no open issue now.",
-      "stated_cause": "Microsoft blamed a faulty server software piece called Host Agent. It said it found no evidence of a cybersecurity event.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "TechRadar",
-          "url": "https://www.techradar.com/pro/a-massive-microsoft-azure-outage-saw-hundreds-of-flights-cancelled-and-businesses-hit"
         },
         {
-          "name": "Azure Status",
-          "url": "https://azure.status.microsoft/en-us/status/"
-        }
-      ]
-    },
-    {
-      "id": "cloudflare-degraded-2026-12-08",
-      "category": "cloud",
-      "title": "Cloudflare Sites and Services still listed as degraded",
-      "started_at": "2026-12-08T08:37:00Z",
-      "status": "ongoing",
-      "impact": "Status page shows reduced performance, last changed 18:10 UTC today. I found no news of a wider internet outage.",
-      "stated_cause": "Unknown.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Cloudflare Status",
-          "url": "https://www.cloudflarestatus.com"
+          "name": "TheFact Daily (NISO statement)",
+          "url": "https://thefact.ng/niso-explains-nationwide-power-outage/"
         }
       ]
     },
@@ -198,7 +174,7 @@
       "title": "Russian shelling again cuts power in seven Ukrainian regions",
       "started_at": "2026-12-15T00:00:00Z",
       "status": "ongoing",
-      "impact": "Some customers in seven regions lost power. Hourly rolling blackouts are in effect in most regions today. Repairs are under way.",
+      "impact": "Some customers in seven regions lost power. Hourly rolling blackouts are in effect in most regions. Repairs are under way.",
       "stated_cause": "Ukraine's Energy Ministry blames Russian shelling of power sites. This is a long-running war pattern.",
       "confirmed": true,
       "sources": [
@@ -209,12 +185,44 @@
       ]
     },
     {
+      "id": "cloudflare-degraded-2026-12-08",
+      "category": "cloud",
+      "title": "Cloudflare Sites and Services still listed as degraded",
+      "started_at": "2026-12-08T08:37:00Z",
+      "status": "ongoing",
+      "impact": "Status feed shows reduced performance, last changed Dec 16 at 19:45 UTC. I found no news of a wider internet outage.",
+      "stated_cause": "Unknown.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Cloudflare Status",
+          "url": "https://www.cloudflarestatus.com"
+        }
+      ]
+    },
+    {
+      "id": "unverified-cisa-ed-27-01-claim-2026-12-14",
+      "category": "cisa",
+      "title": "Unverified: claim of AI attacks on NASA and Energy Dept and a new CISA emergency directive",
+      "started_at": "2026-12-12T00:00:00Z",
+      "status": "ongoing",
+      "impact": "One aggregator site says about 82 federal and state systems were hit Dec 12-13. It cites a CISA emergency directive. The CISA advisory list I saw shows no such directive. Treat as a lead only.",
+      "stated_cause": "Unknown. Single low-quality source. No wire service or CISA page confirms it.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "Finexus aggregator",
+          "url": "https://api.finexus.net/api/news/events/8eab8afd-824f-4edc-9027-a3b99de241f2/html"
+        }
+      ]
+    },
+    {
       "id": "thinkorswim-login-2026-12-16",
       "category": "markets",
       "title": "Report: Thinkorswim login problems",
       "started_at": "2026-12-16T00:00:00Z",
       "status": "ongoing",
-      "impact": "One outage-tracker article says many US users report login and app problems on Schwab's Thinkorswim. Schwab has not been quoted. Scale is unknown.",
+      "impact": "One outage-tracker article says many US users report login and app problems on Schwab's Thinkorswim. Schwab has not been quoted. Scale is unknown. Markets traded normally.",
       "stated_cause": "Unknown.",
       "confirmed": false,
       "sources": [
@@ -244,33 +252,25 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "The state unemployment attacks are called coordinated by Mississippi, but no attacker is named. CGI says it saw suspicious activity on its own server, and a CGI spokesperson said it was not connected to the unemployment incidents. Azure blamed a software fault. Markets point to rates.",
-    "would_change_my_mind": "An official statement blaming the same attacker or company for the state, CGI and Allstate incidents, or big banks, airlines or cloud services failing at the same moment, would change my view."
+    "reasoning": "State officials call the unemployment attacks coordinated, and one governor says they looked AI-driven. No attacker is named. CGI says it saw suspicious activity on one server, and a CGI spokesperson earlier said it was not tied to the unemployment attacks. Market drops are blamed on interest rates. The Nigeria blackout is blamed on tripped power lines.",
+    "would_change_my_mind": "An official statement blaming the same attacker or company for the unemployment and payroll outages, or big systems in unrelated sectors failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No clear new escalation since the last run. Existing state cyber incidents are still ongoing and market moves have stated non-cyber causes."
+    "reason": "No change since the last run. No new confirmed cross-sector failure and no official link between incidents."
   },
-  "prep_note": "If you rely on a state unemployment or payroll system, check your state agency site for updates and keep records of claims. Watch bank and benefit accounts for odd changes. Use strong passwords and two-step login. Keep some cash on hand. Nothing here calls for panic.",
+  "prep_note": "If you rely on a state unemployment or payroll system, check your state's official site or phone line for status. Watch your bank and benefit accounts for odd changes. Use strong, unique passwords and turn on two-step login. Keep a little cash on hand.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 136958,
-    "output": 7020,
+    "input": 84898,
+    "output": 7245,
     "searches": 6,
-    "cost_usd": 0.4041
+    "cost_usd": 0.3022
   },
   "source_health": [
     {
-      "name": "Azure status (RSS)",
-      "ok": true
-    },
-    {
       "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "FAA NAS status",
       "ok": true
     },
     {
@@ -278,16 +278,20 @@
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "Cloudflare status",
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "FAA NAS status",
+      "ok": true
+    },
+    {
+      "name": "Azure status (RSS)",
+      "ok": true
+    },
+    {
+      "name": "AWS Health (RSS)",
       "ok": true
     }
-  ],
-  "alert_sent": {
-    "at": "2026-12-16T18:50:23.803Z",
-    "reason": "new confirmed event at orange"
-  }
+  ]
 }
