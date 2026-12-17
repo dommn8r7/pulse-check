@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-17T07:05:08.102Z",
+  "generated_at": "2026-12-17T14:13:35.357Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Cyberattacks on US state government systems are still the main story. The New York Times reports at least 25 states were targeted, and Maine took its unemployment site offline Monday. No attacker is named. Flights and stock trading look normal. Bitcoin is down about 4% on rate worries.",
+  "summary": "The cyberattacks on US state government systems are still the main story. More states, including Connecticut and Mississippi, have reported attacks or shut systems down. No attacker is named. Stocks rebounded Wednesday, and no flight or market system failures were reported. Bitcoin is weak but not halted.",
   "events": [
     {
       "id": "us-state-unemployment-attacks-2026-12-04",
       "category": "other",
-      "title": "Cyberattacks on state unemployment and other state systems continue",
+      "title": "Cyberattacks on state unemployment systems continue to spread",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "At least 17 unemployment systems were hit, and the NYT says at least 25 states were targeted. Maine went offline Monday and no benefits go out this week. Kansas, Maryland and Connecticut are still offline. Social Security cut its links. A federal criminal probe is open.",
-      "stated_cause": "Officials call it a coordinated attack and some say AI was used. No attacker is named. NBC noted some sites are down for other reasons, and Pennsylvania says it found no security incident.",
+      "impact": "At least 17 states were targeted, and at least 7 took portals offline. Connecticut shut its system Monday and Mississippi reported an attack. Social Security cut its links to state systems. Maryland declared an emergency.",
+      "stated_cause": "Officials call it coordinated, and some say AI tools were used. No attacker is named. NBC said some sites are down for other reasons, such as software upgrades.",
       "confirmed": true,
       "sources": [
         {
-          "name": "WGME (Maine)",
-          "url": "https://wgme.com/news/local/maine-unemployment-benefits-portal-still-offline-today-after-new-wave-of-cyberattacks"
+          "name": "StateScoop",
+          "url": "https://statescoop.com/two-more-states-report-unemployment-system-cyberattacks-as-others-ramp-up-defenses-amid-barrage/"
         },
         {
           "name": "Stateline",
-          "url": "https://stateline.org/2026/12/16/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis"
+          "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"
         },
         {
           "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems/"
+          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
         },
         {
-          "name": "StateScoop",
-          "url": "https://statescoop.com/two-more-states-report-unemployment-system-cyberattacks-as-others-ramp-up-defenses-amid-barrage/"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
         }
       ]
     },
@@ -38,8 +38,8 @@
       "title": "CGI shutdown of state payroll and payment systems: recovery uneven",
       "started_at": "2026-12-08T00:00:00Z",
       "status": "ongoing",
-      "impact": "Illinois and Iowa are restored. Utah's system was still offline Monday, but workers will be paid on time. I found no fresh status for Arizona, Michigan and Wyoming. Colorado also reported effects.",
-      "stated_cause": "CGI saw suspicious activity on a Phoenix server on Dec 8 and took its hosted systems offline as a precaution. No attacker is named. AP said it is unclear if this links to the unemployment attacks.",
+      "impact": "Iowa and Illinois are back. I found no fresh word on Arizona, Michigan, Utah and Wyoming. Arizona reran an old payroll, so some pay may be off.",
+      "stated_cause": "CGI saw suspicious activity on a Phoenix server on Dec 8 and shut its hosted systems as a precaution. A CGI spokesperson said it was not tied to the unemployment attacks. No attacker is named.",
       "confirmed": true,
       "sources": [
         {
@@ -47,12 +47,100 @@
           "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
         },
         {
-          "name": "Utah News Dispatch",
-          "url": "https://utahnewsdispatch.com/2026/12/14/utah-state-employee-payroll-system-outage-cyberattack"
+          "name": "KXEL (Iowa)",
+          "url": "https://kxel.com/news/2026/12/13/systems-back-online-state-payroll-met"
         },
         {
-          "name": "Yahoo (Iowa restored)",
-          "url": "https://www.yahoo.com/news/us/articles/iowas-payment-system-back-online-151514223.html"
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html"
+        }
+      ]
+    },
+    {
+      "id": "m365-outage-2026-12-17",
+      "category": "cloud",
+      "title": "Microsoft 365 outage: sign-in problems and errors",
+      "started_at": "2026-12-17T12:00:00Z",
+      "status": "ongoing",
+      "impact": "Users report repeated login prompts and error 503 in Teams, OneDrive and other apps. Microsoft says signs of improvement but has not confirmed full recovery. Reports reached only a few dozen at peak. A Statesman report calls it the third outage this week.",
+      "stated_cause": "Microsoft has not given a cause or blamed a cyberattack. For an earlier Azure disruption, Microsoft's Dec 16 review pointed to an internal security scan (reported by one outlet).",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "GBHackers",
+          "url": "https://gbhackers.com/microsoft-365-outage-triggers-repeated-login-prompts-and-http-503-errors/"
+        },
+        {
+          "name": "The Statesman",
+          "url": "https://www.thestatesman.com/business/microsoft-365-hit-by-third-outage-in-a-week-teams-and-onedrive-users-affected-1503675595.html"
+        }
+      ]
+    },
+    {
+      "id": "tmobile-dc-region-2026-12-17",
+      "category": "telecom",
+      "title": "T-Mobile outage in DC, Maryland and Virginia, partly restored",
+      "started_at": "2026-12-17T05:07:00Z",
+      "status": "ongoing",
+      "impact": "Phones were stuck in SOS mode from about 12:30 a.m. ET. Mint Mobile, Metro and US Mobile were also hit. Service began returning around 2 a.m. ET, but some users still had problems later. No nationwide outage is confirmed.",
+      "stated_cause": "Unknown. T-Mobile had not explained the cause in what I saw. Reports rely on outage trackers and smaller sites.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "Beinsure",
+          "url": "https://beinsure.com/news/t-mobile-outage-latest-network-status/"
+        },
+        {
+          "name": "Rolling Out",
+          "url": "https://rollingout.com/2026/12/17/t-mobile-outage-dc-sos-phones-credit/"
+        },
+        {
+          "name": "Talk With Tech",
+          "url": "https://talkwithtech.com/t-mobile-outage-today-dc-sos/"
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-degraded-2026-12-08",
+      "category": "cloud",
+      "title": "Cloudflare Sites and Services still listed as degraded",
+      "started_at": "2026-12-08T08:37:00Z",
+      "status": "ongoing",
+      "impact": "The status feed shows reduced performance, last changed Dec 17 at 12:29 UTC. I found no news of a wider internet outage.",
+      "stated_cause": "Unknown.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Cloudflare Status",
+          "url": "https://www.cloudflarestatus.com"
+        }
+      ]
+    },
+    {
+      "id": "market-price-check-2026-12-17",
+      "category": "markets",
+      "title": "Bitcoin about 43,300 to 45,100, weak on the week; US stocks rebounded Wednesday",
+      "started_at": "2026-12-14T14:30:00Z",
+      "status": "ongoing",
+      "impact": "Price sites disagree on the 24-hour move, from down 4% to up 2%. Bitcoin is down about 14% to 16% on the week. The S&P 500 rose 1.17% to 6,974 Wednesday, and futures are higher today. No trading halts seen.",
+      "stated_cause": "Reports cite fund outflows and fears of more interest rate hikes. Stocks rose on chip news and US-China talks. No source links these moves to the outages or attacks.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CoinGecko",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
+        },
+        {
+          "name": "OKX",
+          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
+        },
+        {
+          "name": "Zacks",
+          "url": "https://www.zacks.com/stock/news/3046878/stock-market-news-for-dec-17-2026"
         }
       ]
     },
@@ -62,45 +150,13 @@
       "title": "CISA adds 22 exploited flaws on Dec 16, including a Cisco firewall bug",
       "started_at": "2026-12-15T00:00:00Z",
       "status": "ongoing",
-      "impact": "Federal agencies must fix the Cisco firewall VPN flaw by Dec 19. Two flaws added Dec 15 (VMware vCenter, ONLYOFFICE) are due Dec 18. This is a routine catalog update, not an emergency directive. The CISA feed shows nothing newer.",
-      "stated_cause": "CISA cites evidence of active exploitation. Cisco says attackers have used the firewall flaw since November. No source I saw links these flaws to the state attacks.",
+      "impact": "Federal agencies must fix the Cisco firewall flaw by Dec 19. This is a routine catalog update, not an emergency directive. The CISA feed shows nothing newer.",
+      "stated_cause": "CISA cites evidence of active exploitation. No source I saw links these flaws to the state attacks.",
       "confirmed": true,
       "sources": [
         {
           "name": "CISA (Dec 16, 22 flaws)",
           "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA (Dec 15)",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-        }
-      ]
-    },
-    {
-      "id": "market-price-check-2026-12-15",
-      "category": "markets",
-      "title": "Bitcoin near 43,400, down about 4% in a day; US stocks rebounded Wednesday",
-      "started_at": "2026-12-14T14:30:00Z",
-      "status": "ongoing",
-      "impact": "Price sites show Bitcoin at about 42,600 to 43,700, down about 4% in 24 hours (one site shows 7%) and 14% to 16% on the week. The S&P 500 rose 1.17% to 6,974 Wednesday. I saw no trading halts or exchange failures.",
-      "stated_cause": "Reports cite spot ETF outflows and worry about interest rate hikes. Stocks rebounded on US-China chip trade talk. No source links the moves to the outages or cyberattacks.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CoinGecko",
-          "url": "https://www.coingecko.com/en/coins/bitcoin"
-        },
-        {
-          "name": "Coinglass",
-          "url": "https://www.coinglass.com/currencies/BTC"
-        },
-        {
-          "name": "Decrypt",
-          "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
-        },
-        {
-          "name": "HDFC Sky (US close)",
-          "url": "https://hdfcsky.com/news/nasdaq-surges-1-48percent-as-chip-stocks-rally-helping-wall-street-recover-recent-losses-dec-17-2026"
         }
       ]
     },
@@ -110,8 +166,8 @@
       "title": "Allstate says it believes AI-driven attacks hit its systems",
       "started_at": "2026-11-18T00:00:00Z",
       "status": "ongoing",
-      "impact": "Disclosed this week. Allstate took some apps and systems offline, and customers and agents lost account access. I did not re-check this item in this run.",
-      "stated_cause": "Allstate told the SEC it saw suspicious activity from Nov 18 and believes AI-driven attacks were involved. Full scope unknown. No attacker is named.",
+      "impact": "Disclosed this week. Some apps and systems were taken offline, and customers and agents lost account access. I did not re-check this item in this run.",
+      "stated_cause": "Allstate told the SEC it saw suspicious activity from Nov 18 and believes AI-driven attacks were involved. No attacker is named.",
       "confirmed": true,
       "sources": [
         {
@@ -130,7 +186,7 @@
       "title": "Woolworths online shopping to stay off until the new year",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Online services return in stages after the new year. About 14 million customer records were reached. Stores are kept stocked by rerouting supplies. I did not re-check this run.",
+      "impact": "Online services return in stages after the new year. About 14 million customer records were reached. I did not re-check this run.",
       "stated_cause": "Woolworths calls it a criminal cyberattack. No attacker is named.",
       "confirmed": true,
       "sources": [
@@ -147,11 +203,11 @@
     {
       "id": "nigeria-grid-collapse-2026-12-16",
       "category": "power",
-      "title": "Nigeria national power grid collapses, recovery under way",
+      "title": "Nigeria national power grid collapse, recovery under way",
       "started_at": "2026-12-16T12:05:00Z",
       "status": "ongoing",
-      "impact": "A nationwide blackout hit Wednesday afternoon. By early Thursday, power allocated to distributors had recovered to about 2,687 MW, up from about 1,010 MW the night before.",
-      "stated_cause": "The grid operator says several transmission lines tripped, taking generation from the Delta and Okpai plants off the grid. No cyberattack is reported by the sources I saw.",
+      "impact": "A nationwide blackout hit Wednesday. Power to distributors had recovered to about 2,687 MW by early Thursday. I did not re-check this run.",
+      "stated_cause": "The grid operator says several transmission lines tripped. No cyberattack is reported in the sources I saw.",
       "confirmed": true,
       "sources": [
         {
@@ -165,62 +221,18 @@
       ]
     },
     {
-      "id": "tmobile-dc-region-2026-12-17",
-      "category": "telecom",
-      "title": "Report: T-Mobile outage in DC, Maryland and Virginia",
-      "started_at": "2026-12-17T05:07:00Z",
-      "status": "ongoing",
-      "impact": "Outage trackers show hundreds of reports of phones stuck in SOS mode and lost calls, texts and data. It looks regional. Whether service is back is unknown.",
-      "stated_cause": "Unknown. T-Mobile has not been quoted in what I saw. Based on outage trackers and a low-quality site only.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "GeoBlackout",
-          "url": "https://geoblackout.com/us/report/internet/tmobile"
-        },
-        {
-          "name": "Swikblog",
-          "url": "https://swikblog.com/t-mobile-outage-today-sos-mode/"
-        }
-      ]
-    },
-    {
-      "id": "cloudflare-degraded-2026-12-08",
-      "category": "cloud",
-      "title": "Cloudflare Sites and Services still listed as degraded",
-      "started_at": "2026-12-08T08:37:00Z",
-      "status": "ongoing",
-      "impact": "The status feed shows reduced performance, last changed Dec 16 at 19:45 UTC. I found no news of a wider internet outage. One outage roundup saw no internet-wide problem today.",
-      "stated_cause": "Unknown.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Cloudflare Status",
-          "url": "https://www.cloudflarestatus.com"
-        },
-        {
-          "name": "IsInternetUp",
-          "url": "https://www.isinternetup.com/outages"
-        }
-      ]
-    },
-    {
-      "id": "faa-weather-ground-stops-2026-12-15",
+      "id": "faa-delays-2026-12-17",
       "category": "aviation",
-      "title": "Storm ground stops in the Northeast; none active now",
-      "started_at": "2026-12-15T23:43:00Z",
-      "status": "resolved",
-      "impact": "Thunderstorms and wind caused ground stops at five East Coast airports Tuesday evening and at LaGuardia and San Jose later. The FAA feed shows no ground stops now, only planned airport closures.",
-      "stated_cause": "Weather: storms, high winds and low clouds. No air-traffic system fault was reported.",
+      "title": "Weather delays at Chicago O'Hare and Miami; no ground stops",
+      "started_at": "2026-12-17T14:12:00Z",
+      "status": "ongoing",
+      "impact": "The FAA feed shows departure delays of 16 to 30 minutes at O'Hare (snow and ice) and Miami (weather). No ground stops are listed. Other listed closures are planned.",
+      "stated_cause": "Weather. No air-traffic system fault is reported.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Yahoo Travel",
-          "url": "https://travel.yahoo.com/news/articles/weather-leads-hundreds-flights-delayed-183241091.html"
-        },
-        {
-          "name": "CBS San Francisco",
-          "url": "https://www.cbsnews.com/sanfrancisco/news/faa-initiates-ground-stop-at-san-jose-mineta-international-airport-due-to-low-ceilings/"
+          "name": "FAA airport status feed",
+          "url": "http://www.fly.faa.gov/AirportStatus.dtd"
         }
       ]
     }
@@ -228,33 +240,29 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "The unemployment attacks are called coordinated by officials, but nobody has named an attacker. CGI says it saw suspicious activity on one server and shut systems as a precaution. AP said it is unclear if that is linked to the unemployment attacks. The Nigeria blackout, Bitcoin drop and storm delays all have stated causes that are not cyber.",
-    "would_change_my_mind": "An official statement blaming the same attacker or the same company for the unemployment sites and CGI, or several big systems in different sectors failing at the same time."
+    "reasoning": "The state unemployment attacks are described by officials as coordinated, and some say AI tools were used, but no attacker is named. The CGI payroll shutdown began after suspicious activity on one CGI server, and CGI says it is not tied to the unemployment attacks. AP said it is unclear if they link. Microsoft, T-Mobile, Cloudflare, Nigeria's grid and the markets have separate or unknown causes, and nothing officially links them.",
+    "would_change_my_mind": "An official statement blaming the same attacker or company for the state, CGI and Microsoft problems, or several big systems failing at the same moment, would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Level is unchanged at orange. The state attacks are widening, but there are no new failures in other sectors."
+    "reason": "No new escalation or official link across sectors since the last run."
   },
-  "prep_note": "If you use a state unemployment or payroll system, check the state's official page and use phone or in-person options. Watch your bank and credit accounts for odd activity. Keep some cash and a little buffer for delayed payments. Use only official state websites, not links in texts or emails.",
+  "prep_note": "If you rely on state benefits or state pay, check your state agency website and keep a phone number handy. Watch for fake emails or texts about benefits and do not click unexpected links. Keep some cash and your bank app working in case a payment is delayed. Use Wi-Fi calling if your phone shows SOS.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 81656,
-    "output": 5988,
+    "input": 85879,
+    "output": 6498,
     "searches": 6,
-    "cost_usd": 0.2832
+    "cost_usd": 0.2967
   },
   "source_health": [
-    {
-      "name": "CISA advisories (RSS)",
-      "ok": true
-    },
     {
       "name": "Google Cloud incidents",
       "ok": true
     },
     {
-      "name": "Azure status (RSS)",
+      "name": "Cloudflare status",
       "ok": true
     },
     {
@@ -262,16 +270,20 @@
       "ok": true
     },
     {
+      "name": "CISA advisories (RSS)",
+      "ok": true
+    },
+    {
       "name": "AWS Health (RSS)",
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "Azure status (RSS)",
       "ok": true
     }
   ],
-  "alert_held": {
-    "at": "2026-12-17T07:04:26.973Z",
+  "alert_sent": {
+    "at": "2026-12-17T14:12:52.820Z",
     "reason": "new confirmed event at orange"
   }
 }

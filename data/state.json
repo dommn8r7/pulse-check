@@ -95,7 +95,10 @@
     "cisa-kev-2026-12-15",
     "allstate-ai-attack-2026-12-16",
     "nigeria-grid-collapse-2026-12-16",
-    "ukraine-power-attacks-2026-12-15"
+    "ukraine-power-attacks-2026-12-15",
+    "m365-outage-2026-12-17",
+    "market-price-check-2026-12-17",
+    "faa-delays-2026-12-17"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -112,7 +115,7 @@
     "2026-12-14": 0.6619,
     "2026-12-15": 0.2836,
     "2026-12-16": 0.8042,
-    "2026-12-17": 0.5854
+    "2026-12-17": 0.8821
   },
   "consecutive_failures": 0,
   "failure_alerted": false
