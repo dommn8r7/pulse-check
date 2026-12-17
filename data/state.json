@@ -98,7 +98,9 @@
     "ukraine-power-attacks-2026-12-15",
     "m365-outage-2026-12-17",
     "market-price-check-2026-12-17",
-    "faa-delays-2026-12-17"
+    "faa-delays-2026-12-17",
+    "orlen-gas-trading-cyberattack-2026-12-17",
+    "hormuz-ship-strikes-2026-12-17"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -115,7 +117,7 @@
     "2026-12-14": 0.6619,
     "2026-12-15": 0.2836,
     "2026-12-16": 0.8042,
-    "2026-12-17": 1.1752
+    "2026-12-17": 1.4771
   },
   "consecutive_failures": 0,
   "failure_alerted": false

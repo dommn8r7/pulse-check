@@ -1,138 +1,106 @@
 {
-  "generated_at": "2026-12-17T19:40:42.174Z",
+  "generated_at": "2026-12-17T23:31:36.221Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Cyberattacks on US state unemployment systems are still the main story. Social Security cut its links to state systems, and Connecticut says its portal stays down until about Dec 22. No attacker is named. Stocks and Bitcoin rose today, and no trading halts were seen.",
+  "summary": "Poland's Orlen energy company says a cyberattack halted its gas trading and cut a refinery off from its IT systems. Attacks on US state unemployment systems also continue. Stocks and Bitcoin rose sharply today. No official source links these events.",
   "events": [
+    {
+      "id": "orlen-gas-trading-cyberattack-2026-12-17",
+      "category": "power",
+      "title": "Poland's Orlen hit by cyberattack; gas trading halted",
+      "started_at": "2026-12-17T10:00:00Z",
+      "status": "ongoing",
+      "impact": "Orlen cut its Plock refinery off from IT systems and stopped its own gas trading on the Polish exchange. Some card payments failed. All 30 Lithuanian stations closed. Its Czech unit limited fuel orders. The refinery still runs.",
+      "stated_cause": "Orlen says the attack was likely from the east. No country or group is named. How the attackers got in is unknown.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CEO.com.pl (citing Reuters)",
+          "url": "https://ceo.com.pl/en/orlen-cyberattack-gas-trading-lithuania-57841/"
+        },
+        {
+          "name": "Security Affairs (citing Reuters)",
+          "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html"
+        },
+        {
+          "name": "Cybernews",
+          "url": "https://cybernews.com/news/orlen-poland-cyberattack-gas-trading-disruption/"
+        },
+        {
+          "name": "TVP World",
+          "url": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack"
+        }
+      ]
+    },
     {
       "id": "us-state-unemployment-attacks-2026-12-04",
       "category": "other",
       "title": "Cyberattacks on state unemployment systems continue",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "At least 17 states were hit and at least 7 took portals offline. Connecticut shut its system Dec 13 and expects to relaunch about Dec 22. Social Security paused links to state systems. The Labor Dept says a criminal probe is under way.",
-      "stated_cause": "Officials call it coordinated and say AI tools were used. No attacker is named. Some sites may be down for other reasons, such as upgrades.",
+      "impact": "At least 17 states were hit and at least 7 took portals offline. Social Security cut its links to state systems. Maryland declared an emergency. The federal government opened a criminal probe. I saw no new restorations today.",
+      "stated_cause": "Officials call it coordinated and say AI tools were used. No attacker is named. Some sites are down for other reasons, such as software upgrades.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "Connecticut Dept of Labor",
-          "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery"
-        },
-        {
-          "name": "Stateline",
-          "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"
-        },
         {
           "name": "SecurityWeek (AP)",
           "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
         },
         {
+          "name": "StateScoop",
+          "url": "https://statescoop.com/two-more-states-report-unemployment-system-cyberattacks-as-others-ramp-up-defenses-amid-barrage/"
+        },
+        {
           "name": "Yahoo (SSA cutoff)",
           "url": "https://www.yahoo.com/news/us/articles/social-security-agency-cuts-off-120008132.html"
+        },
+        {
+          "name": "Connecticut Dept of Labor",
+          "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery"
         }
       ]
     },
     {
-      "id": "cgi-state-payment-systems-2026-12-11",
-      "category": "payments",
-      "title": "CGI shutdown of state payroll and payment systems: recovery uneven",
-      "started_at": "2026-12-08T00:00:00Z",
+      "id": "hormuz-ship-strikes-2026-12-17",
+      "category": "geopolitical",
+      "title": "Tanker attacks and explosions in the Strait of Hormuz",
+      "started_at": "2026-12-16T00:00:00Z",
       "status": "ongoing",
-      "impact": "Illinois and Iowa are back. I could not confirm that Arizona, Michigan, Utah and Wyoming are fully back. Arizona reran an old payroll, so some pay may be wrong.",
-      "stated_cause": "CGI saw suspicious activity on a Phoenix server on Dec 8 and shut hosted systems as a precaution. CGI said it was not tied to the unemployment attacks. No attacker is named.",
+      "impact": "At least seven attacks on ships were reported in 24 hours. Oil (WTI) rose about 3% to near 81 dollars. Ship traffic through the strait is very low.",
+      "stated_cause": "Iran's Guard Corps says tankers hit mines or blew up. The US has disputed earlier mine claims. Accounts conflict.",
       "confirmed": true,
       "sources": [
         {
-          "name": "SC World",
-          "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
+          "name": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/17/irgc-declares-new-era-maritime-control-4-ships-explode-strait-hormuz/"
         },
         {
-          "name": "KXEL (Iowa)",
-          "url": "https://kxel.com/news/2026/12/13/systems-back-online-state-payroll-met"
+          "name": "Babypips market recap",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
         },
         {
-          "name": "Yahoo Tech",
-          "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html"
-        }
-      ]
-    },
-    {
-      "id": "m365-outage-2026-12-17",
-      "category": "cloud",
-      "title": "Microsoft 365 sign-in problems (earlier today)",
-      "started_at": "2026-12-17T12:00:00Z",
-      "status": "ongoing",
-      "impact": "Earlier reports described repeated login prompts and error 503 in Teams and OneDrive. The Azure status feed shows no active incidents at 19:40 UTC. I did not re-check Microsoft 365 itself.",
-      "stated_cause": "Microsoft has not given a cause or blamed a cyberattack.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "GBHackers",
-          "url": "https://gbhackers.com/microsoft-365-outage-triggers-repeated-login-prompts-and-http-503-errors/"
-        },
-        {
-          "name": "The Statesman",
-          "url": "https://www.thestatesman.com/business/microsoft-365-hit-by-third-outage-in-a-week-teams-and-onedrive-users-affected-1503675595.html"
-        }
-      ]
-    },
-    {
-      "id": "tmobile-dc-region-2026-12-17",
-      "category": "telecom",
-      "title": "T-Mobile outage in DC, Maryland and Virginia",
-      "started_at": "2026-12-17T05:07:00Z",
-      "status": "ongoing",
-      "impact": "Phones showed SOS from about 12:30 a.m. ET. Mint Mobile, Metro and US Mobile were also hit. Scattered complaints continued later in other states. No nationwide outage is confirmed.",
-      "stated_cause": "Unknown. T-Mobile gave no cause in what I saw. Reports rely on outage trackers and smaller sites.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Beinsure",
-          "url": "https://beinsure.com/news/t-mobile-outage-latest-network-status/"
-        },
-        {
-          "name": "Talk With Tech",
-          "url": "https://talkwithtech.com/t-mobile-outage-today-dc-sos/"
-        },
-        {
-          "name": "StatusGator",
-          "url": "https://statusgator.com/services/t-mobile"
-        }
-      ]
-    },
-    {
-      "id": "cloudflare-degraded-2026-12-08",
-      "category": "cloud",
-      "title": "Cloudflare Sites and Services listed as degraded",
-      "started_at": "2026-12-08T08:37:00Z",
-      "status": "ongoing",
-      "impact": "The status feed shows reduced performance, last changed Dec 17 at 17:15 UTC. I found no news of a wider internet outage.",
-      "stated_cause": "Unknown.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Cloudflare Status",
-          "url": "https://www.cloudflarestatus.com"
+          "name": "National Security Journal",
+          "url": "https://nationalsecurityjournal.org/iran-is-launching-desperate-attacks-on-basically-anything-floating-to-try-and-break-the-us-navys-blockade/"
         }
       ]
     },
     {
       "id": "market-price-check-2026-12-17",
       "category": "markets",
-      "title": "Stocks rally and Bitcoin rebounds; no halts seen",
+      "title": "Stocks surge and Bitcoin rebounds; no halts seen",
       "started_at": "2026-12-16T22:00:00Z",
-      "status": "ongoing",
-      "impact": "At midday the S&P 500 was up about 2.8% near 7,166 and the Nasdaq up about 3.7%. Bitcoin is about 45,300 to 46,200, up 4% to 8% in 24 hours and about 3% down on the week. Its low was 42,450 Wednesday evening.",
-      "stated_cause": "Reports cite chip optimism and US-China chip talks for stocks. Bitcoin followed stocks despite ETF outflows. No source links these moves to the outages or attacks.",
+      "status": "resolved",
+      "impact": "The S&P 500 closed at 7,197, up 3.2%. The Nasdaq closed at 24,420, up 4.1%. Bitcoin is about 45,300 to 46,200, up 4% to 8% in a day and down about 3% on the week. Its low was 42,450 Wednesday night.",
+      "stated_cause": "Reports cite an AI-chip rally led by Nvidia. Bitcoin followed stocks despite ETF outflows. No source links these moves to the outages or attacks.",
       "confirmed": true,
       "sources": [
         {
-          "name": "TheStreet",
-          "url": "https://realmoney.thestreet.com/stock-market-today/the-us-day-ahead-micron-another-full-slate-of-data-and-lutnick-on-capitol-hill-headline-thursday"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
         },
         {
-          "name": "Nasdaq/Motley Fool",
-          "url": "https://www.nasdaq.com/articles/stock-market-midday-dec-17-markets-rally-tech-megacaps-rebound-chip-optimism"
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
         },
         {
           "name": "CoinGecko",
@@ -149,70 +117,42 @@
       ]
     },
     {
-      "id": "cisa-kev-2026-12-15",
-      "category": "cisa",
-      "title": "CISA adds 22 exploited flaws; Cisco confirms top-severity firewall flaw being attacked",
-      "started_at": "2026-12-15T00:00:00Z",
+      "id": "schwab-thinkorswim-desktop-2026-12-16",
+      "category": "banking",
+      "title": "Schwab thinkorswim desktop app problems, second day",
+      "started_at": "2026-12-16T09:30:00Z",
       "status": "ongoing",
-      "impact": "Federal agencies must fix most of the new flaws by Dec 19. Cisco says a maximum-severity ASA and FTD VPN flaw is being exploited. This is a routine catalog update, not an emergency directive.",
-      "stated_cause": "Active exploitation of software flaws. No source I saw links these to the state attacks.",
-      "confirmed": true,
+      "impact": "Traders report login and install failures on the desktop app. Web and mobile versions are reported to work. Schwab has not said the fix is complete.",
+      "stated_cause": "Unknown. Schwab acknowledged an issue but I saw no cause. Reports come from smaller sites, so I could not check Schwab's own notice.",
+      "confirmed": false,
       "sources": [
         {
-          "name": "CISA (Dec 16)",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+          "name": "Sunday Guardian",
+          "url": "https://sundayguardianlive.com/world/thinkorswim-outage-today-thinkorswim-down-in-us-again-traders-report-another-day-of-login-failures-and-frozen-desktop-app-as-questions-mount-over-update-rollback-check-latest-update-337463/"
         },
         {
-          "name": "Security Boulevard OT News",
-          "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-17-2026/"
+          "name": "Swikblog",
+          "url": "https://swikblog.com/thinkorswim-desktop-outage/"
         }
       ]
     },
     {
-      "id": "orlen-gas-trading-cyberattack-2026-12-17",
-      "category": "power",
-      "title": "Poland's Orlen reportedly halts gas trading after cyberattack",
-      "started_at": "2026-12-17T00:00:00Z",
+      "id": "cgi-state-payment-systems-2026-12-11",
+      "category": "payments",
+      "title": "CGI shutdown of state payroll and payment systems: recovery uneven",
+      "started_at": "2026-12-08T00:00:00Z",
       "status": "ongoing",
-      "impact": "One headline says the energy company stopped gas trading. I found no details or second source, so scale and impact are unknown.",
-      "stated_cause": "Reported as a cyberattack. No attacker named in what I saw.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Cybernews",
-          "url": "https://cybernews.com/"
-        }
-      ]
-    },
-    {
-      "id": "hormuz-ship-strikes-2026-12-17",
-      "category": "geopolitical",
-      "title": "Report of wider Iranian strikes on ships near the Strait of Hormuz",
-      "started_at": "2026-12-17T00:00:00Z",
-      "status": "ongoing",
-      "impact": "A market note citing the Wall Street Journal says oil rose on this. I did not check the original report.",
-      "stated_cause": "Reported as Iran targeting US-backed convoys. Unverified by me.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Investrade (citing WSJ)",
-          "url": "https://investrade.com/mid-morning-look-december-17-2026/"
-        }
-      ]
-    },
-    {
-      "id": "faa-delays-2026-12-17",
-      "category": "aviation",
-      "title": "Storm ground stops at Miami and Fort Lauderdale",
-      "started_at": "2026-12-17T14:12:00Z",
-      "status": "ongoing",
-      "impact": "The FAA feed lists weather ground stops at FLL and MIA, ending 3:30 pm EST. Miami departure delays are over an hour. Other closures listed are planned.",
-      "stated_cause": "Thunderstorms. No air-traffic system fault is reported.",
+      "impact": "Illinois and Iowa are back. I could not confirm that Arizona, Michigan, Utah and Wyoming are fully back. I did not re-check this run.",
+      "stated_cause": "CGI saw suspicious activity on a server on Dec 8 and shut hosted systems as a precaution. CGI said it was not tied to the unemployment attacks. No attacker is named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "FAA airport status feed",
-          "url": "http://www.fly.faa.gov/AirportStatus.dtd"
+          "name": "SC World",
+          "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
+        },
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html"
         }
       ]
     },
@@ -235,26 +175,118 @@
           "url": "https://mezha.net/eng/news/mezha-210921403214c30421169042_allstate_says_it"
         }
       ]
+    },
+    {
+      "id": "m365-outage-2026-12-17",
+      "category": "cloud",
+      "title": "Microsoft 365 sign-in problems",
+      "started_at": "2026-12-17T12:00:00Z",
+      "status": "ongoing",
+      "impact": "Users saw repeated login prompts and error 503. Microsoft reported signs of improvement but had not confirmed full recovery. The Azure status feed lists no incidents at 23:30 UTC.",
+      "stated_cause": "Microsoft has not given a cause or blamed a cyberattack.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "GBHackers",
+          "url": "https://gbhackers.com/microsoft-365-outage-triggers-repeated-login-prompts-and-http-503-errors/"
+        },
+        {
+          "name": "The Statesman",
+          "url": "https://www.thestatesman.com/business/microsoft-365-hit-by-third-outage-in-a-week-teams-and-onedrive-users-affected-1503675595.html"
+        }
+      ]
+    },
+    {
+      "id": "tmobile-dc-region-2026-12-17",
+      "category": "telecom",
+      "title": "T-Mobile outage in DC, Maryland and Virginia",
+      "started_at": "2026-12-17T05:07:00Z",
+      "status": "ongoing",
+      "impact": "Phones showed SOS from about 12:30 a.m. ET. Mint Mobile, Metro and US Mobile were also hit. A nationwide outage is not confirmed. I found no new updates this run.",
+      "stated_cause": "Unknown. T-Mobile gave no cause in what I saw. Reports rely on outage trackers and smaller sites.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "Beinsure",
+          "url": "https://beinsure.com/news/t-mobile-outage-latest-network-status/"
+        },
+        {
+          "name": "Talk With Tech",
+          "url": "https://talkwithtech.com/t-mobile-outage-today-dc-sos/"
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-degraded-2026-12-08",
+      "category": "cloud",
+      "title": "Cloudflare Sites and Services listed as degraded",
+      "started_at": "2026-12-08T08:37:00Z",
+      "status": "ongoing",
+      "impact": "The status feed still shows reduced performance, last changed Dec 17 at 17:15 UTC. I found no news of a wider internet outage.",
+      "stated_cause": "Unknown.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Cloudflare Status",
+          "url": "https://www.cloudflarestatus.com"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev-2026-12-15",
+      "category": "cisa",
+      "title": "CISA adds 22 exploited flaws; Cisco firewall flaw under attack",
+      "started_at": "2026-12-15T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Federal agencies must fix most of the new flaws by Dec 19. Cisco says a top-severity ASA and FTD flaw is being exploited. This is a routine catalog update, not an emergency directive.",
+      "stated_cause": "Active use of software flaws by attackers. No source I saw links these to the state or Orlen attacks.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CISA (Dec 16)",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "Security Boulevard OT News",
+          "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-17-2026/"
+        }
+      ]
+    },
+    {
+      "id": "faa-delays-2026-12-17",
+      "category": "aviation",
+      "title": "Storm delays at Fort Lauderdale and Miami",
+      "started_at": "2026-12-17T14:12:00Z",
+      "status": "ongoing",
+      "impact": "The FAA feed shows a thunderstorm ground delay at FLL, averaging about 3.5 hours. Miami departures are delayed 30 to 45 minutes. FLL is closed to diverted airline flights overnight. SFO has a smaller delay.",
+      "stated_cause": "Thunderstorms. No air-traffic system fault is reported.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "FAA airport status feed",
+          "url": "http://www.fly.faa.gov/AirportStatus.dtd"
+        }
+      ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "The state unemployment attacks are called coordinated by officials, but no attacker is named. CGI says its payroll shutdown was not tied to them, and AP said it is unclear. The T-Mobile, Microsoft and Cloudflare problems have no stated cause, and the Orlen report is unconfirmed.",
-    "would_change_my_mind": "An official statement blaming the same attacker or company, or several big systems failing at the same moment, would make me think they are connected."
+    "reasoning": "The US state attacks are called coordinated, and officials and Allstate both say AI tools were used. Nobody has named an attacker. Orlen says its attack was likely from the east but names no one. CGI, Microsoft, T-Mobile and Schwab have given no cause, and nothing officially links any of them.",
+    "would_change_my_mind": "An official statement blaming the same attacker or company for Orlen, the US state systems or the Allstate attack would change my view."
   },
   "alert": {
-    "send": false,
-    "headline": "",
-    "reason": "No new confirmed escalation since the last run."
+    "send": true,
+    "headline": "Poland's Orlen reports cyberattack; gas trading halted",
+    "reason": "Two or more outlets, citing Reuters and company statements, report a confirmed attack on a major energy company. Gas trading stopped and a refinery was cut off from IT systems. No official attacker is named."
   },
-  "prep_note": "If you rely on state benefits or state paychecks, check your state agency site for updates and keep a little cash handy. Watch bank and benefit accounts for changes you did not make. Use strong passwords and two-step sign-in. Be wary of unexpected calls or emails about unemployment claims.",
+  "prep_note": "No action is needed for most people. If you use state unemployment, use phone options and watch for scam emails or texts. Check bank and card statements. In Poland, Lithuania or Czechia, carry some cash for fuel. Keep a backup way to place trades.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 82974,
-    "output": 6714,
+    "input": 85443,
+    "output": 7099,
     "searches": 6,
-    "cost_usd": 0.2931
+    "cost_usd": 0.3019
   },
   "source_health": [
     {
@@ -263,10 +295,6 @@
     },
     {
       "name": "Azure status (RSS)",
-      "ok": true
-    },
-    {
-      "name": "Cloudflare status",
       "ok": true
     },
     {
@@ -280,6 +308,14 @@
     {
       "name": "AWS Health (RSS)",
       "ok": true
+    },
+    {
+      "name": "Cloudflare status",
+      "ok": true
     }
-  ]
+  ],
+  "alert_sent": {
+    "at": "2026-12-17T23:30:49.753Z",
+    "reason": "new confirmed event at orange"
+  }
 }
