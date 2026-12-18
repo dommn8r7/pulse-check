@@ -1,17 +1,61 @@
 {
-  "generated_at": "2026-12-18T05:02:42.433Z",
+  "generated_at": "2026-12-18T11:08:29.769Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Poland's Orlen says a cyberattack halted its gas trading and cut its main refinery off from company IT systems. The refinery still runs. US state unemployment systems are still recovering from separate attacks. No official source links the two. Stocks and Bitcoin show no sign of a crash.",
+  "summary": "A US cyberattack wave is widening. About 40 state unemployment systems were hit, and the State Department took some systems offline. Separately, Poland's Orlen is still dealing with a cyberattack that halted gas trading. No official source links the two. Stocks and Bitcoin show no crash.",
   "events": [
+    {
+      "id": "us-state-unemployment-attacks-2026-12-04",
+      "category": "other",
+      "title": "Cyberattacks on state unemployment systems widen to about 40 states",
+      "started_at": "2026-12-04T00:00:00Z",
+      "status": "ongoing",
+      "impact": "WSJ, citing a federal official, says nearly 40 state systems were hit. Some sites are still down (CT, KS, MD, ME, MS). Connecticut may return Dec 22. Its breach exposed data on 66,399 filers. Social Security links are paused.",
+      "stated_cause": "Experts say the attacks look AI-assisted. The Labor Dept inspector general has a criminal probe open. No one has been named. Counts differ: the Washington Times says 17 states, WSJ says about 40.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Cyprus Mail (Reuters/WSJ)",
+          "url": "https://cyprus-mail.com/2026/12/18/us-state-department-takes-systems-offline-over-suspected-cyberattack"
+        },
+        {
+          "name": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/17/jobless-claims-remain-uncertain-cyberattacks-17-state-unemployment/"
+        },
+        {
+          "name": "NHPR",
+          "url": "https://nhpr.org/2026-12-17/ct-unemployment-checks-could-resume-next-week-as-state-says-to-prepare-for-more-cyber-attacks"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621"
+        }
+      ]
+    },
+    {
+      "id": "us-federal-agencies-hacked-2026-12-14",
+      "category": "cisa",
+      "title": "US State Department takes systems offline; other federal agencies hacked",
+      "started_at": "2026-12-14T00:00:00Z",
+      "status": "ongoing",
+      "impact": "An internal memo seen by Reuters says the State Department took some systems offline after a possible security incident. Reuters earlier reported hacks at NASA, Energy and the Patent Office. Justice Dept officials confirmed they were hit too.",
+      "stated_cause": "Unknown. The State Department calls it a potential security incident. Reports call it a wave of attacks, but no official source has linked it to the state unemployment attacks.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Cyprus Mail (Reuters)",
+          "url": "https://cyprus-mail.com/2026/12/18/us-state-department-takes-systems-offline-over-suspected-cyberattack"
+        }
+      ]
+    },
     {
       "id": "orlen-gas-trading-cyberattack-2026-12-17",
       "category": "power",
       "title": "Poland's Orlen hit by cyberattack; gas trading halted",
       "started_at": "2026-12-17T10:00:00Z",
       "status": "ongoing",
-      "impact": "Gas trading on the Polish exchange is halted. The Plock refinery is cut off from IT systems but runs normally. Some card payments failed, Lithuanian stations closed, and the Czech unit limited wholesale orders. No restart time given.",
-      "stated_cause": "Orlen says the attack was likely from the East. Polish media point to Russia, but Orlen and Polish officials have not formally named anyone. How the attackers got in is unknown.",
+      "impact": "Gas trading on the Polish exchange is halted. The Plock refinery runs but is cut off from IT. Card payments failed at some stations. Stations closed in Lithuania and Slovakia. Fuel releases from depots resumed Thursday evening. No restart time for trading.",
+      "stated_cause": "Orlen says the attack likely came from the East. Poland's energy minister said Orlen pointed to Russia. Russia has denied such accusations. No formal naming by officials. How attackers got in is unknown.",
       "confirmed": true,
       "sources": [
         {
@@ -19,96 +63,88 @@
           "url": "https://live.euronext.com/en/financial-news/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations"
         },
         {
-          "name": "Insurance Journal (Reuters)",
-          "url": "https://www.insurancejournal.com/news/international/2026/12/17/896290.htm"
+          "name": "TVN24",
+          "url": "https://tvn24.pl/biznes/z-kraju/co-wiadomo-o-cyberataku-na-orlen-najwazniejsze-informacje-st9394470"
         },
         {
           "name": "Dark Web Informer",
           "url": "https://darkwebinformer.com/orlen-cyberattack-halts-gas-trading-and-disrupts-operations"
         },
         {
-          "name": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/17/poland-s-largest-energy-company-hit-by-major-cyberattack-from-the-east-forcing-closure-of-all-its-gas-stations-in-lithuania"
-        }
-      ]
-    },
-    {
-      "id": "us-state-unemployment-attacks-2026-12-04",
-      "category": "other",
-      "title": "Cyberattacks on state unemployment systems: recovery slow",
-      "started_at": "2026-12-04T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Washington Times says 17 states were hit. Connecticut says data on 66,399 filers was exposed, and its portal may return Dec 22. Social Security links to state systems are still suspended. One outlet says nearly 40 states, which I could not confirm.",
-      "stated_cause": "Officials tie the attacks to AI tools. A Labor Department criminal probe is open. No attacker is named. State counts differ between outlets.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Washington Times",
-          "url": "https://www.washingtontimes.com/news/2026/dec/17/jobless-claims-remain-uncertain-cyberattacks-17-state-unemployment/"
-        },
-        {
-          "name": "CT Public",
-          "url": "https://www.ctpublic.org/news/2026-12-17/ct-unemployment-checks-could-resume-next-week-as-state-says-to-prepare-for-more-cyber-attacks"
-        },
-        {
-          "name": "Yahoo (SSA cutoff)",
-          "url": "https://www.yahoo.com/news/us/articles/social-security-agency-cuts-off-120008132.html"
-        },
-        {
-          "name": "NewsBytes",
-          "url": "https://www.newsbytesapp.com/news/world/cyberattacks-disrupt-state-unemployment-systems-in-nearly-40-states/tldr"
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2026/12/18/55134_major_cyberattack_disrupts_orlen.html"
         }
       ]
     },
     {
       "id": "hormuz-ship-strikes-2026-12-17",
       "category": "geopolitical",
-      "title": "Tanker fires and explosions near the Strait of Hormuz",
+      "title": "Tanker attacks near the Strait of Hormuz continue",
       "started_at": "2026-12-16T00:00:00Z",
       "status": "ongoing",
-      "impact": "Iran says three tankers hit mines on Dec 17. Saudi state media also reported an attack on a Jazan power station that cut power to a limited number of customers. Ship traffic stays thin.",
-      "stated_cause": "Iran's navy says the tankers hit mines in a banned area. The US has earlier said main routes were clear of mines. Accounts conflict and I could not check them independently.",
+      "impact": "Iran says four tankers exploded after hitting mines on Dec 17. A Singapore-flagged tanker with Indian crew was hit by an unknown projectile; all crew are safe. Reports say up to eight tankers were attacked in a day, and oil rose.",
+      "stated_cause": "Iran's Guards say the ships used unauthorised channels and hit mines. The projectile that hit the Indian-crew tanker is unidentified. Accounts conflict and I could not check them independently.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Arab News (Reuters)",
-          "url": "https://www.arabnews.com/middle-east/irans-navy-says-oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-3016815"
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
         },
         {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/world/middle-east/news/tanker-ablaze-after-hitting-mine-hormuz-4363641"
+          "name": "Siasat",
+          "url": "https://www.siasat.com/tanker-carrying-15-indian-seafarers-targeted-in-hormuz-attack-3603660/"
         },
         {
-          "name": "IANS via The Hawk",
-          "url": "https://www.thehawk.in/news/world/middle-east/three-violating-oil-tankers-ablaze-in-hormuz-strait-irans-armed-forces"
+          "name": "IBTimes Australia",
+          "url": "https://www.ibtimes.com.au/tanker-attacks-surge-strait-hormuz-shipping-disrupted-1880880"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev-2026-12-15",
+      "category": "cisa",
+      "title": "CISA keeps adding exploited flaws (Cisco, SAP, Windows, Drupal)",
+      "started_at": "2026-12-15T00:00:00Z",
+      "status": "ongoing",
+      "impact": "CISA added 22 flaws Dec 16 and three more Dec 17 (Barracuda, PingAM, Drupal). It also added an SAP flaw and a Windows web-server flaw. Federal deadlines are Dec 19 and 20. This is routine catalog work, not a new emergency order.",
+      "stated_cause": "Attackers are using software flaws. Cisco says use of its firewall flaw began in November. No source I saw links these to the Orlen or US government attacks.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CISA (Dec 16)",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "eSecurity Planet",
+          "url": "https://www.esecurityplanet.com/threats/news-cisa-iis2bleed-windows-patch/"
+        },
+        {
+          "name": "Cryptika",
+          "url": "https://www.cryptika.com/cisa-warns-of-three-actively-exploited-flaws-affecting-barracuda-ping-identity-and-drupal/"
         }
       ]
     },
     {
       "id": "market-price-check-2026-12-18",
       "category": "markets",
-      "title": "Bitcoin steady after rebound; no halts or crash seen",
+      "title": "Bitcoin steady near 44,000 to 46,000; stocks jump; no halts seen",
       "started_at": "2026-12-16T22:00:00Z",
       "status": "resolved",
-      "impact": "Bitcoin is about 44,500 to 45,400 after a low near 42,500 on Wednesday. Stocks jumped Dec 17 on a chip rally. One crypto report lists lower index levels than earlier closes, so exact stock figures differ by source.",
-      "stated_cause": "Reports cite a chip-stock rally and a Bank of Japan rate decision to watch. No source links price moves to the outages or attacks.",
+      "impact": "Bitcoin hit about 42,500 on Dec 16, rebounded to 46,400, and is near 44,400 to 45,600 now. Nasdaq rose on a chip rally Dec 17. Sources differ on the size of the gain (about 1.5% to 4%). Crypto fear index is very low.",
+      "stated_cause": "Reports cite the chip rally, rate decisions and ETF outflows. Bitcoin's slide began with an early-December drop tied to an AI-and-crypto warning. No source links prices to the outages.",
       "confirmed": true,
       "sources": [
         {
+          "name": "KuCoin",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-slips-to-44-700-amid-nvidia-rally-and-bank-of-japan-rate-hike"
+        },
+        {
+          "name": "Crypto Times",
+          "url": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-today-btc-drops-below-45k-amid-extreme-fear-in-the-crypto-market/"
+        },
+        {
           "name": "Eurasia Business News",
           "url": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
-        },
-        {
-          "name": "OKX",
-          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
-        },
-        {
-          "name": "Coinglass",
-          "url": "https://www.coinglass.com/currencies/BTC"
-        },
-        {
-          "name": "KuCoin",
-          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
         }
       ]
     },
@@ -118,7 +154,7 @@
       "title": "Microsoft 365 sign-in problems",
       "started_at": "2026-12-17T08:58:00Z",
       "status": "resolved",
-      "impact": "Users saw repeated login prompts and error 503 in Teams, OneDrive and other apps. Microsoft says the problem is fixed. Azure feed shows no incidents now.",
+      "impact": "Users saw repeated login prompts and error 503 in Teams and OneDrive. Microsoft says it is fixed. The Azure status feed shows no incidents now.",
       "stated_cause": "Microsoft has not given a cause. No source reports a cyberattack, and Microsoft has not said whether one was ruled out.",
       "confirmed": true,
       "sources": [
@@ -133,28 +169,12 @@
       ]
     },
     {
-      "id": "nab-online-banking-2026-12-18",
-      "category": "banking",
-      "title": "NAB account balance glitch in Australia",
-      "started_at": "2026-12-17T21:00:00Z",
-      "status": "resolved",
-      "impact": "Some customers could not see balances or saw zero. Payments worked. The bank says it is fixed.",
-      "stated_cause": "NAB says an internal system change caused it and that it was not a cyberattack. This is the bank's own statement. A separate NAB outage a week earlier was later called a cyberattack.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "News24 Australia",
-          "url": "https://www.news24.com.au/business/finance/nab-confirms-customers-hit-by-online-banking-outage-but-rules-out-cyberattack/news-story/2156362b40dfb0b9e337c813ed696a21"
-        }
-      ]
-    },
-    {
       "id": "cloudflare-degraded-2026-12-08",
       "category": "cloud",
       "title": "Cloudflare Sites and Services listed as degraded",
       "started_at": "2026-12-08T08:37:00Z",
       "status": "ongoing",
-      "impact": "The status feed still shows reduced performance, last changed Dec 17 at 17:15 UTC. I found no news of a wider internet outage.",
+      "impact": "Cloudflare's status page still shows reduced performance, last changed Dec 18 at 07:25 UTC. I found no news of a wider internet outage.",
       "stated_cause": "Unknown.",
       "confirmed": true,
       "sources": [
@@ -165,45 +185,13 @@
       ]
     },
     {
-      "id": "cisa-kev-2026-12-15",
-      "category": "cisa",
-      "title": "CISA adds 22 exploited flaws; Cisco firewall flaw under attack",
-      "started_at": "2026-12-15T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Federal agencies must fix most new flaws by Dec 19. This is a routine catalog update, not an emergency directive. No new CISA emergency action in the latest feed.",
-      "stated_cause": "Attackers are using software flaws. No source I saw links them to the Orlen or state attacks.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CISA (Dec 16)",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
-        }
-      ]
-    },
-    {
-      "id": "schwab-thinkorswim-desktop-2026-12-16",
-      "category": "banking",
-      "title": "Schwab thinkorswim desktop app problems",
-      "started_at": "2026-12-16T09:30:00Z",
-      "status": "ongoing",
-      "impact": "Traders reported login and install failures on the desktop app. I found no new update this run, so the current status is unknown.",
-      "stated_cause": "Unknown. Reports come from smaller sites, not from Schwab's own notice.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Sunday Guardian",
-          "url": "https://sundayguardianlive.com/world/thinkorswim-outage-today-thinkorswim-down-in-us-again-traders-report-another-day-of-login-failures-and-frozen-desktop-app-as-questions-mount-over-update-rollback-check-latest-update-337463/"
-        }
-      ]
-    },
-    {
       "id": "faa-delays-2026-12-18",
       "category": "aviation",
-      "title": "Weather delays at Miami and Chicago O'Hare",
-      "started_at": "2026-12-17T14:12:00Z",
+      "title": "No FAA delays or ground stops listed",
+      "started_at": "2026-12-18T11:07:00Z",
       "status": "ongoing",
-      "impact": "The FAA feed shows Miami departures delayed 46 minutes to 1 hour and O'Hare delays of 16 to 30 minutes. No ground stops are listed.",
-      "stated_cause": "Weather and traffic management. No air-traffic system fault is reported.",
+      "impact": "The FAA feed at 11:07 UTC lists only routine airport closure notices. No ground stops or delay programs. No air-traffic system fault is reported.",
+      "stated_cause": "Not applicable.",
       "confirmed": true,
       "sources": [
         {
@@ -214,25 +202,37 @@
     }
   ],
   "connection_assessment": {
-    "verdict": "unknown",
+    "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Orlen says its attack was likely from the East, but no one is formally named. The state unemployment attacks have no named attacker either. No official source links them. The Microsoft and bank glitches have stated or unannounced causes with no link to either attack.",
-    "would_change_my_mind": "An official statement blaming the same attacker or company for Orlen and the US state attacks, or several big systems failing at the same moment."
+    "reasoning": "The US state and federal agency attacks may be one wave, since reports group them. Officials have named no attacker or method for either. Orlen says the attack came from the East, and nobody has tied it to the US cases. The Microsoft and Cloudflare issues have no stated cause.",
+    "would_change_my_mind": "An official statement blaming the same attacker or company for the US and Orlen attacks, or other big systems failing at the same time, would make me think they are connected."
   },
   "alert": {
-    "send": false,
-    "headline": "",
-    "reason": "Nothing new meets the alert bar since the last run. Orlen and the state attacks are already known and no official link has appeared."
+    "send": true,
+    "headline": "US cyberattack wave widens: about 40 state jobless systems hit, State Dept systems offline",
+    "reason": "New in the last day: a federal official says nearly 40 states were hit, and the State Department took systems offline. No link to Orlen is confirmed."
   },
-  "prep_note": "Keep some cash on hand if you use Orlen stations in Poland, Lithuania or Czechia. US filers should only use official state unemployment sites and watch bank accounts for odd changes. Use strong passwords and install updates, especially on Cisco firewalls.",
+  "prep_note": "Check state unemployment or Social Security payment status through official websites you type in yourself. Be wary of texts or emails about benefits. In Poland, Lithuania or Slovakia, carry some cash for fuel. Patch Cisco, SAP, Windows and Drupal systems if you run them.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 141340,
-    "output": 6159,
+    "input": 82743,
+    "output": 6575,
     "searches": 6,
-    "cost_usd": 0.4043
+    "cost_usd": 0.2912
   },
   "source_health": [
+    {
+      "name": "Google Cloud incidents",
+      "ok": true
+    },
+    {
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
+      "name": "CISA advisories (RSS)",
+      "ok": true
+    },
     {
       "name": "AWS Health (RSS)",
       "ok": true
@@ -242,24 +242,12 @@
       "ok": true
     },
     {
-      "name": "Cloudflare status",
-      "ok": true
-    },
-    {
-      "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
       "name": "Azure status (RSS)",
-      "ok": true
-    },
-    {
-      "name": "CISA advisories (RSS)",
       "ok": true
     }
   ],
-  "alert_held": {
-    "at": "2026-12-18T05:02:01.360Z",
+  "alert_sent": {
+    "at": "2026-12-18T11:07:45.979Z",
     "reason": "new confirmed event at orange"
   }
 }
