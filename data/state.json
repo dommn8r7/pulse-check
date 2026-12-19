@@ -105,7 +105,8 @@
     "market-price-check-2026-12-18",
     "faa-delays-2026-12-18",
     "csg-forte-payment-vendor-2026-12-17",
-    "market-price-check-2026-12-19"
+    "market-price-check-2026-12-19",
+    "cisa-kev-2026-12-18"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -122,7 +123,7 @@
     "2026-12-16": 0.8042,
     "2026-12-17": 1.4771,
     "2026-12-18": 1.2597,
-    "2026-12-19": 0.8295
+    "2026-12-19": 1.1117
   },
   "consecutive_failures": 0,
   "failure_alerted": false
