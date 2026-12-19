@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T21:51:22.287Z",
+  "generated_at": "2026-12-19T01:10:51.190Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Cyberattacks on US state unemployment systems now reach nearly 40 states, and some federal agencies were also hit. Poland's Orlen is recovering from a separate attack. No official source links them. Stocks and Bitcoin show no crash.",
+  "summary": "Cyberattacks on US state unemployment systems still reach nearly 40 states, and at least seven portals were still offline Friday. Payment company CSG Forte is also dealing with a security incident that stalls bill pay. No official source links these events. Stocks and Bitcoin show no crash.",
   "events": [
     {
       "id": "us-state-unemployment-attacks-2026-12-04",
@@ -10,21 +10,45 @@
       "title": "Cyberattacks on state unemployment systems reach nearly 40 states",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "A federal official told the WSJ nearly 40 state systems were hit. CT, KS, MD, ME and MS sites were still down Thursday. About 22,000 CT claims are stuck. The Social Security Administration paused its links to state systems.",
-      "stated_cause": "Experts say the attacks look AI-assisted and coordinated. Nobody has been named. Counts differ: 17 states in earlier reports, nearly 40 in the latest.",
+      "impact": "At least seven state portals were still offline Dec 18. Connecticut says data on 66,399 filers was exposed. The Social Security Administration paused some links to state systems. Officials say no benefit funds were stolen.",
+      "stated_cause": "Experts call it AI-linked and coordinated. The Labor Department says a criminal probe is underway. Nobody has been named. Counts differ: 17 states in earlier reports, nearly 40 in the latest.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Yahoo News (Scripps)",
-          "url": "https://www.yahoo.com/news/us/articles/unemployment-websites-still-down-cyberattacks-173000559.html"
+          "name": "Beinsure",
+          "url": "https://beinsure.com/news/us-jobless-claims-hit-57-year-low-as-cyberattacks-target-nearly-40-state-insurance-systems"
         },
         {
-          "name": "Hindustan Times via News Minimalist",
-          "url": "https://www.newsminimalist.com/articles/cyberattacks-hit-nearly-40-state-unemployment-systems-cb617401"
+          "name": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/17/jobless-claims-remain-uncertain-cyberattacks-17-state-unemployment/"
         },
         {
-          "name": "NewsBytes",
-          "url": "https://www.newsbytesapp.com/news/world/cyberattacks-disrupt-state-unemployment-systems-in-nearly-40-states/tldr"
+          "name": "Stateline",
+          "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/"
+        }
+      ]
+    },
+    {
+      "id": "csg-forte-payment-vendor-2026-12-17",
+      "category": "payments",
+      "title": "Payment vendor CSG Forte security incident disrupts bill pay",
+      "started_at": "2026-12-17T18:00:00Z",
+      "status": "ongoing",
+      "impact": "Online and in-person card payments are down at some town and county offices (Riverhead, Southold, Buncombe). Reports also cite ISP billing and property-management payments. No restore time given. Status page still shows work ongoing Dec 18.",
+      "stated_cause": "CSG Forte says it is responding to a security incident with outside cyber firms. It has not said what kind of incident or whether data was exposed. Some local outlets call it an apparent cyberattack.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Suffolk Times",
+          "url": "https://suffolktimes.timesreview.com/2026/12/southold-online-tax-and-recreation-payments-down-after-cyber-incident/"
+        },
+        {
+          "name": "WLOS",
+          "url": "https://wlos.com/news/local/buncombe-county-electronic-payment-outage-security-incident-forte-affected-departments"
+        },
+        {
+          "name": "RiverheadLOCAL",
+          "url": "https://riverheadlocal.com/2026/12/18/outage-at-payment-processor-disrupts-credit-card-payments-at-some-riverhead-town-departments/"
         }
       ]
     },
@@ -35,64 +59,44 @@
       "started_at": "2026-12-14T00:00:00Z",
       "status": "ongoing",
       "impact": "The State Department took some systems offline Dec 17. Justice officials confirmed they were hit. Reports name NASA and Energy too. An official told ABC no data appears to have been accessed and there was no major disruption.",
-      "stated_cause": "Not confirmed. The State Department did not confirm a hack. It said it patched a Microsoft web-server flaw (NemesIIS) aggressively. One firm says 80+ government agencies were targeted through that flaw.",
+      "stated_cause": "The State Department did not confirm a hack. It says it patched a Microsoft web-server flaw (NemesIIS) aggressively. Politico reported 80+ agencies were targeted through a Microsoft flaw.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Star-Advertiser (Reuters)",
-          "url": "https://www.staradvertiser.com/2026/12/17/breaking-news/state-dept-takes-systems-offline-after-potential-security-incident/"
+          "name": "Reuters via Yahoo",
+          "url": "https://www.yahoo.com/news/articles/exclusive-us-state-department-takes-173215575.html"
         },
         {
-          "name": "Quartz (ABC News)",
-          "url": "https://qz.com/state-department-systems-offline-data-breach-concerns-121726"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113"
         },
         {
-          "name": "LBC",
-          "url": "https://www.lbc.co.uk/article/us-state-department-moves-services-offline-secutity-breach-5HjdpdT_2/"
+          "name": "The Hill via Yahoo",
+          "url": "https://www.yahoo.com/news/us/articles/state-dept-takes-systems-offline-003723986.html"
         }
       ]
     },
     {
       "id": "orlen-gas-trading-cyberattack-2026-12-17",
       "category": "power",
-      "title": "Poland's Orlen hit by cyberattack; Tauron also hit",
+      "title": "Poland's Orlen hit by ransomware; Tauron has a separate breach",
       "started_at": "2026-12-17T10:00:00Z",
       "status": "ongoing",
-      "impact": "Orlen halted gas trading on the Polish exchange and cut its Plock refinery off from IT. Some card payments failed. Lithuanian stations closed. Fuel shipments resumed Thursday evening. Tauron was also hit.",
-      "stated_cause": "Orlen says the attack likely came from the East. Poland's digital minister called it ransomware. Orlen sees Russia as most likely, and Russia denies such claims. No formal naming. No evidence links Orlen and Tauron.",
+      "impact": "Orlen card payments failed at stations in several countries, and gas trading on the Polish exchange was suspended. Refineries kept running. Fuel sales resumed and systems are being restored. Tauron says customer data may have been stolen.",
+      "stated_cause": "Poland's digital minister says ransomware hit Orlen. Orlen says it likely came from the East and suspects Russia, but no formal naming. Officials say there is no evidence linking Orlen and Tauron.",
       "confirmed": true,
       "sources": [
         {
+          "name": "The Record",
+          "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+        },
+        {
           "name": "BleepingComputer",
-          "url": "https://bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales"
+          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
         },
         {
-          "name": "CE Energy News (Reuters)",
-          "url": "https://ceenergynews.com/oil-gas/major-cyberattacks-hit-orlen-and-tauron/"
-        },
-        {
-          "name": "LB.ua",
-          "url": "https://en.lb.ua/news/2026/12/18/55134_major_cyberattack_disrupts_orlen.html"
-        }
-      ]
-    },
-    {
-      "id": "csg-forte-payment-vendor-2026-12-17",
-      "category": "payments",
-      "title": "Payment vendor CSG Forte reports security incident; bill pay disrupted",
-      "started_at": "2026-12-17T18:00:00Z",
-      "status": "ongoing",
-      "impact": "Online bill pay, ISP billing, some retail terminals and property-management payments are stalled. Buildium says ACH and card payments are down. No recovery time has been given. Major carriers had not commented as of Friday morning.",
-      "stated_cause": "CSG Forte says it is responding to a security incident. Details are unknown. I found this in one syndicated report only, so it is not confirmed.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "My Valley News",
-          "url": "https://myvalleynews.com/blog/2026/12/18/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/"
-        },
-        {
-          "name": "Village News",
-          "url": "https://www.villagenews.com/story/2026/12/10/news/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/83438.html"
+          "name": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/"
         }
       ]
     },
@@ -102,21 +106,17 @@
       "title": "Tanker attacks near the Strait of Hormuz continue",
       "started_at": "2026-12-16T00:00:00Z",
       "status": "ongoing",
-      "impact": "Reports say Iran hit at least eight tankers in one day. Seven crew are missing from the tanker Lilac off Djibouti. Brent oil is near 89 dollars, up about 3% in 24 hours. Strait traffic is a tiny fraction of normal.",
-      "stated_cause": "Iran's Guards say ships used unauthorised routes. Reuters could not verify the Guards' claim of four burning tankers. Djibouti says the Lilac fire cause is unknown, while India says it was attacked.",
+      "impact": "Not rechecked this run. Last reports said Iran hit several tankers and strait traffic was far below normal. Oil was near 89 dollars a barrel, up about 3% in a day. A Dec 18 stock report said the strikes were lifting oil.",
+      "stated_cause": "Iran's Guards said ships used unauthorised routes. Reuters could not verify some of the Guards' claims. Other causes in dispute.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "Straits Daily Brief",
-          "url": "https://straits.live/briefs/2026-12-18"
-        },
         {
           "name": "Iran International (Reuters)",
           "url": "https://www.iranintl.com/en/202612174575"
         },
         {
-          "name": "Sunday Guardian (Reuters)",
-          "url": "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370/"
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-climbs-369-points-s-p-500-and-nasdaq-edge-up-as-chip"
         }
       ]
     },
@@ -126,8 +126,8 @@
       "title": "CISA adds more exploited flaws (Mitel, Acronis) to its list",
       "started_at": "2026-12-15T00:00:00Z",
       "status": "ongoing",
-      "impact": "CISA added 10 flaws on Dec 18, in Mitel MiCollab and Acronis Backup, after 22 on Dec 16. This is routine list upkeep, not an emergency order. Federal agencies must fix these by set deadlines.",
-      "stated_cause": "Attackers are using software flaws. The State Department cited the Microsoft web-server flaw when describing its patching. No source ties the new Mitel or Acronis flaws to the other incidents.",
+      "impact": "CISA added 10 flaws on Dec 18, in Mitel MiCollab and Acronis Backup, after 22 on Dec 16. This is routine list upkeep, not an emergency order. Federal agencies must fix them by set deadlines.",
+      "stated_cause": "Attackers are using software flaws. No source ties the Mitel or Acronis flaws to the other incidents.",
       "confirmed": true,
       "sources": [
         {
@@ -143,24 +143,28 @@
     {
       "id": "market-price-check-2026-12-18",
       "category": "markets",
-      "title": "No market crash: stocks up for third day, Bitcoin near 44,400 to 45,700",
+      "title": "No market crash: stocks up three days, Bitcoin near 44,000 to 45,700",
       "started_at": "2026-12-16T22:00:00Z",
       "status": "resolved",
-      "impact": "US stocks extended gains for a third day. Bitcoin was about 44,400 to 45,700, down roughly 1 to 3% in 24 hours. About 486 million dollars of crypto bets were liquidated. No trading halts seen. The 10-year yield is near 5%.",
-      "stated_cause": "Reports cite ETF outflows, a strong dollar and high yields for Bitcoin. Bitcoin is about 64% below its Oct 2025 peak. Its 2026 low was 40,833 on Dec 5. No source ties prices to the outages.",
+      "impact": "Dec 18 close: S&P 500 up 1.5% to about 7,301, Dow up 1.3% to about 49,645, Nasdaq up 1.8% to about 24,855. Bitcoin was about 44,200 to 45,700, down roughly 1 to 2.4% in a day. No halts seen.",
+      "stated_cause": "Reports cite a tech rebound for stocks. For Bitcoin they cite ETF outflows and extreme fear. Bitcoin is about 64% below its Oct 2025 high. CNBC says cyberattacks are one worry for investors.",
       "confirmed": true,
       "sources": [
         {
           "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
         },
         {
-          "name": "Crypto Times",
-          "url": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-today-btc-drops-below-45k-amid-extreme-fear-in-the-crypto-market/"
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-at-close-as-s-p-500-dow-and-nasdaq-post-solid-gains/"
         },
         {
           "name": "Coinbase",
           "url": "https://www.coinbase.com/price/bitcoin"
+        },
+        {
+          "name": "Coinglass",
+          "url": "https://www.coinglass.com/currencies/BTC"
         }
       ]
     },
@@ -170,7 +174,7 @@
       "title": "Cloudflare listed as degraded; slower page loads",
       "started_at": "2026-12-17T17:15:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's status page still shows reduced performance for Sites and Services, last changed Dec 18 at 17:12 UTC. No widespread internet outage found.",
+      "impact": "Cloudflare's status page still shows reduced performance for Sites and Services, last changed Dec 18 at 17:12 UTC. Page was updated at 01:04 UTC Dec 19. No widespread internet outage found.",
       "stated_cause": "Unknown. Cloudflare has not given a cause in what I saw.",
       "confirmed": true,
       "sources": [
@@ -186,8 +190,8 @@
       "title": "FAA shows only routine delays; no ground stops",
       "started_at": "2026-12-18T17:37:00Z",
       "status": "ongoing",
-      "impact": "At 21:50 UTC the FAA feed lists ground delay programs at Dallas-Fort Worth, Aspen and Vancouver, and departure delays at Miami. No ground stops. No air-traffic system fault is reported.",
-      "stated_cause": "Airport volume and other routine reasons listed by the FAA.",
+      "impact": "At 01:09 UTC the FAA feed lists ground delay programs at Dallas-Fort Worth and Vancouver, listed as other reasons. No ground stops. Listed airport closures are old scheduled notices. No air-traffic system fault is reported.",
+      "stated_cause": "Routine reasons listed by the FAA.",
       "confirmed": true,
       "sources": [
         {
@@ -195,50 +199,38 @@
           "url": "http://www.fly.faa.gov/AirportStatus.dtd"
         }
       ]
-    },
-    {
-      "id": "m365-outage-2026-12-17",
-      "category": "cloud",
-      "title": "Microsoft 365 sign-in problems",
-      "started_at": "2026-12-17T08:58:00Z",
-      "status": "resolved",
-      "impact": "Users saw repeated login prompts and error 503 in Teams and OneDrive. Microsoft says it is fixed. The Azure status feed shows no incidents now.",
-      "stated_cause": "Microsoft has not given a cause. No source reports a cyberattack, and Microsoft has not said whether one was ruled out.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/technology/tech-news/microsoft-365-outage-hits-india-again-users-report-login-failures-126121700765_1.html"
-        },
-        {
-          "name": "Daily Pioneer",
-          "url": "https://dailypioneer.com/india/microsoft-restores-365-services-after-login-outage"
-        }
-      ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "The state unemployment attacks have no named culprit, and experts only say they look AI-assisted and coordinated. The federal hacks may involve a Microsoft web-server flaw, but officials have not tied it to the state attacks. Orlen is called ransomware from the East, and Poland says it is not linked to Tauron. No official source reports a link between any of these.",
-    "would_change_my_mind": "An official statement naming the same attacker or the same flaw for the state, federal and Polish attacks, or several more big systems failing at the same moment."
+    "reasoning": "The unemployment attacks have no named culprit, but officials call them criminal and experts say they look coordinated. The federal hacks point to a Microsoft flaw, though State has not confirmed a hack. Orlen blames the East, and CSG Forte has given no cause. No official source links them.",
+    "would_change_my_mind": "An official statement blaming the same company or attacker, or proof that CSG Forte, the state systems and the agencies all used the same hacked product, would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "The main stories were already flagged last run. Counts grew, but no new official link or new sector has been confirmed."
+    "reason": "No new escalation or official link between incidents since the last run. CSG Forte is now confirmed by several sources, but its impact is still local."
   },
-  "prep_note": "If you rely on state unemployment benefits, use only your state's official site or phone line and watch for scam texts. Keep some cash and a backup way to pay bills, since bill-pay vendors are having trouble. Screenshot any payment errors and do not resubmit. Use official news for updates.",
+  "prep_note": "Check state unemployment claims by typing the official website address yourself, and watch for fake sites. If a bill or town payment fails, try again later and keep proof of the attempt. Keep some cash or a backup card. Watch your accounts for odd activity.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 79843,
-    "output": 6365,
+    "input": 80853,
+    "output": 5990,
     "searches": 6,
-    "cost_usd": 0.2833
+    "cost_usd": 0.2816
   },
   "source_health": [
     {
       "name": "Azure status (RSS)",
+      "ok": true
+    },
+    {
+      "name": "FAA NAS status",
+      "ok": true
+    },
+    {
+      "name": "Cloudflare status",
       "ok": true
     },
     {
@@ -252,14 +244,10 @@
     {
       "name": "AWS Health (RSS)",
       "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
-    },
-    {
-      "name": "FAA NAS status",
-      "ok": true
     }
-  ]
+  ],
+  "alert_sent": {
+    "at": "2026-12-19T01:10:10.079Z",
+    "reason": "new confirmed event at orange"
+  }
 }
