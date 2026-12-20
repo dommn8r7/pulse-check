@@ -1,45 +1,41 @@
 {
-  "generated_at": "2026-12-19T21:59:58.864Z",
+  "generated_at": "2026-12-20T00:45:37.669Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "US state unemployment systems and government websites are still dealing with cyberattacks, and payment firm CSG Forte is still disrupted. No official source links them. Markets show no crash: Bitcoin is up about 3 to 5 percent today.",
+  "summary": "Government and payment systems are still being hit by cyberattacks, and no official source links them. At least four states still have unemployment sites offline. Card payments through CSG Forte are still down for many towns and landlords. Markets are calm: Bitcoin is up about 4 percent.",
   "events": [
     {
       "id": "us-state-unemployment-attacks-2026-12-04",
       "category": "other",
-      "title": "Cyberattacks on state unemployment systems, up to nearly 40 states",
+      "title": "Cyberattacks on state unemployment systems",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "Maryland has been down since Dec 8. A workaround pays current claimants, but new claims are not open. Connecticut says 66,399 filers had data exposed and expects to reopen Dec 22. Five to seven states were still offline or limited as of Dec 17-18.",
-      "stated_cause": "Officials and press call the attacks AI-driven. Nobody is named. The count differs: 17 states at first, nearly 40 per a federal official quoted by the Wall Street Journal. The Labor Department has opened a criminal probe.",
+      "impact": "Axios says Connecticut, Maryland, Mississippi and Maine are still offline. Six states' jobless-claims numbers were estimates, so the national count is less reliable. Maryland opened a workaround for current claimants only.",
+      "stated_cause": "Officials and press call the attacks AI-assisted. Nobody is named. Counts differ: at least 17 states per AP, nearly 40 per a WSJ-cited federal official. The Labor Department has a criminal probe.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "Axios",
+          "url": "https://axios.com/2026/12/19/cyberattack-jobless-claims-data"
+        },
         {
           "name": "Maryland Matters",
           "url": "https://marylandmatters.org/2026/12/18/maryland-launches-workaround-for-unemployment-claims-amid-cyberattack-outage/"
         },
         {
-          "name": "Men's Journal (citing WSJ)",
-          "url": "https://www.mensjournal.com/news/unemployment-websites-still-down-cyberattacks-now-hit-nearly-40-states"
-        },
-        {
-          "name": "BreachNews",
-          "url": "https://breachnews.com/breaches/connecticut-reemployct-data-breach-66399-filers-state-unemployment-cyberattacks/"
-        },
-        {
-          "name": "StateScoop",
-          "url": "https://statescoop.com/two-more-states-report-unemployment-system-cyberattacks-as-others-ramp-up-defenses-amid-barrage/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html"
         }
       ]
     },
     {
       "id": "us-federal-agencies-hacked-2026-12-14",
       "category": "cisa",
-      "title": "Microsoft flaw NemesIIS used against government sites; Justice Dept confirms breach",
+      "title": "Microsoft web-server flaw NemesIIS used against many sites; Justice Dept confirms breach",
       "started_at": "2026-12-09T00:00:00Z",
       "status": "ongoing",
-      "impact": "Reports say about 80 US government groups were hit, including NASA and Energy. The Justice Department confirmed a breach of an old emergency alert system and took it offline. It says no major service was disrupted. State took some systems offline as a precaution.",
-      "stated_cause": "Attackers used a Microsoft web-server flaw, patched Dec 8. Microsoft says it saw a worm using it. Security firms say AI tools were used. No government has named who is behind it. State's link to the flaw is unconfirmed.",
+      "impact": "The Justice Department confirmed a breach of an old alert system and took it offline. It reported no major service disruption. Reuters-cited data lists about 80 US government victims. One security firm counted 3,395 servers hit worldwide.",
+      "stated_cause": "Attackers used a Microsoft flaw patched Dec 8. Microsoft says it saw a worm using it. Security firms say AI tools were used. The DOJ has not confirmed how it was breached or whether data was taken.",
       "confirmed": true,
       "sources": [
         {
@@ -51,8 +47,8 @@
           "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
         },
         {
-          "name": "Cybersecurity Dive",
-          "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/"
+          "name": "SC World",
+          "url": "https://www.scworld.com/news/justice-department-confirms-cyberattack-amid-nemesiis-exploit-wave"
         }
       ]
     },
@@ -62,8 +58,8 @@
       "title": "Payment company CSG Forte security incident still disrupting payments",
       "started_at": "2026-12-17T09:25:00Z",
       "status": "ongoing",
-      "impact": "Card, bank-transfer and bill-pay services are degraded. Towns and counties in several states cannot take online payments, and some internet-provider billing is hit. No restore time was given as of Friday afternoon.",
-      "stated_cause": "CSG Forte says it is responding to a security incident with outside cyber firms. It has not said what kind, or whether data was exposed. It will restore service in phases.",
+      "impact": "Card and e-check payments are still down for counties, towns, landlords and some internet-provider billing. Rentvine tells users to expect no card or bank payments through the weekend. No restore time has been given.",
+      "stated_cause": "CSG Forte says it had a security incident and is restoring service. It has not said what kind, or whether data was taken.",
       "confirmed": true,
       "sources": [
         {
@@ -71,12 +67,16 @@
           "url": "https://dysruptionhub.com/csg-forte-cyber-government-payments/"
         },
         {
-          "name": "RiverheadLOCAL",
-          "url": "https://riverheadlocal.com/2026/12/18/outage-at-payment-processor-disrupts-credit-card-payments-at-some-riverhead-town-departments/"
+          "name": "Rentvine status",
+          "url": "https://status.rentvine.com/"
         },
         {
-          "name": "WLOS",
-          "url": "https://wlos.com/news/local/buncombe-county-electronic-payment-outage-security-incident-forte-affected-departments"
+          "name": "KY3",
+          "url": "https://www.ky3.com/2026/12/18/nationwide-payment-outage-disrupts-tax-payments-christian-county/"
+        },
+        {
+          "name": "Mecklenburg County",
+          "url": "https://news.mecknc.gov/news/update-electronic-payment-outage-continues-affect-some-mecklenburg-county-services"
         }
       ]
     },
@@ -86,21 +86,21 @@
       "title": "Tanker attacks near Strait of Hormuz continue",
       "started_at": "2026-12-16T00:00:00Z",
       "status": "ongoing",
-      "impact": "At least eight tankers were reported hit in 24 hours around Dec 17-18, a war-time record. On Saturday Iran said two more tankers hit mines. The strait is effectively closed. Brent settled near 90 dollars on Friday per my last check.",
-      "stated_cause": "Iran's Revolutionary Guards say they target ships using routes they have not approved. The US keeps a naval blockade on Iranian oil. Some Iranian claims have not been independently verified.",
+      "impact": "At least eight tankers were reported hit in 24 hours around Dec 17. Trackers say the strait is effectively closed to commercial ships. Brent settled at about 90 dollars on Friday, up about 5 percent for the week.",
+      "stated_cause": "Iran's Revolutionary Guards say they are enforcing control of the strait. The US keeps a blockade on Iranian oil. Some claims are not independently verified.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
-        },
-        {
-          "name": "The Intelligent (citing Reuters)",
-          "url": "https://theintelligent.us/international/2026/iran-launches-record-wave-strikes-oil-tankers-near-strait-hormuz"
-        },
-        {
           "name": "Straits.live tracker",
           "url": "https://straits.live/"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com/news/energy/oil-prices-jump-as-wti-crude-settles-at-8151-a-barrel-on-tanker-attacks-near-the-strait-of-hormuz"
+        },
+        {
+          "name": "GazeWire",
+          "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/oil-prices-surge-5-weekly-on-strait-of-hormuz-tanker-attacks"
         }
       ]
     },
@@ -110,8 +110,8 @@
       "title": "Poland's Orlen hit by cyberattack; key services restored; Tauron has a separate breach",
       "started_at": "2026-12-17T10:00:00Z",
       "status": "ongoing",
-      "impact": "Fuel station card payments failed in Poland, Czechia and Lithuania, and gas trading was halted. On Dec 18 Poland said card payments and fuel supply were restored, though some problems may last. I found no newer update today.",
-      "stated_cause": "Poland's minister said ransomware was used. Orlen suspects Russia, but officials say no one is conclusively identified. Officials see no evidence linking Orlen and Tauron.",
+      "impact": "Fuel card payments failed in Poland, Czechia and Lithuania and gas trading halted. Poland said Dec 18 that payments and fuel supply were restored, though some problems may last. I found no newer update in this scan.",
+      "stated_cause": "Poland's minister said ransomware was used. Orlen suspects Russia, but officials say no one is conclusively identified. Officials see no link between Orlen and Tauron.",
       "confirmed": true,
       "sources": [
         {
@@ -134,8 +134,8 @@
       "title": "No market crash: Bitcoin up about 3 to 5 percent in a day",
       "started_at": "2026-12-16T22:00:00Z",
       "status": "resolved",
-      "impact": "Bitcoin is about 47,000 to 47,300 dollars across Coinbase, Kraken, CoinGecko and Coinglass, up 3 to 5 percent in 24 hours. It is down about 24 to 26 percent over 30 days. US stocks are closed for the weekend.",
-      "stated_cause": "Reports cite a rebound after days of selling and fund outflows, including a drop below 43,000 on Dec 16. Price sites differ slightly because they update at different times.",
+      "impact": "Bitcoin is about 47,000 to 47,300 dollars on Coinbase, Kraken, Coinglass, CoinGecko and Binance, up about 3 to 5 percent in 24 hours. It is down about 25 percent over 30 days. US stocks are closed for the weekend.",
+      "stated_cause": "Reports cite a rebound after a drop below 43,000 on Dec 16 tied to fund outflows and rate worries. Sites differ slightly because they update at different times.",
       "confirmed": true,
       "sources": [
         {
@@ -162,7 +162,7 @@
       "title": "Cloudflare lists reduced performance for Sites and Services",
       "started_at": "2026-12-17T17:15:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's status feed, updated 21:26 UTC Dec 19, still shows reduced performance for Sites and Services, last changed 15:48 UTC. I found no reports of a widespread internet outage.",
+      "impact": "Cloudflare's status feed (updated 00:35 UTC Dec 20) still lists reduced performance for Sites and Services, last changed 15:48 UTC Dec 19. I found no reports of a widespread internet outage.",
       "stated_cause": "Unknown. Cloudflare has not given a cause in what I saw.",
       "confirmed": true,
       "sources": [
@@ -175,10 +175,10 @@
     {
       "id": "faa-delays-2026-12-18",
       "category": "aviation",
-      "title": "FAA shows routine volume delays only",
+      "title": "FAA shows routine volume delay only",
       "started_at": "2026-12-18T17:37:00Z",
       "status": "ongoing",
-      "impact": "At 21:58 UTC the FAA feed lists a ground delay at Aspen and an airspace flow program over the Caribbean, both for traffic volume. Airport closures listed are routine notices for private planes or military aircraft types.",
+      "impact": "At 00:44 UTC the FAA feed lists one departure delay at Fort Lauderdale of 31 to 45 minutes. Listed airport closures are routine notices for private or military aircraft.",
       "stated_cause": "Traffic volume, per the FAA listing. No air-traffic system fault reported.",
       "confirmed": true,
       "sources": [
@@ -207,20 +207,20 @@
     {
       "id": "consumer-outage-tracker-reports-2026-12-19",
       "category": "telecom",
-      "title": "Outage-tracker sites list scattered carrier and app problems",
+      "title": "Outage-tracker sites show only scattered small carrier reports",
       "started_at": "2026-12-19T02:20:00Z",
       "status": "ongoing",
-      "impact": "Tracker sites list reports for AT&T, Xfinity, Frontier, Optus, X and Twilio carrier issues. Report counts are small, and I found no wire-service or carrier confirmation. Steam had a short outage Friday that cleared.",
-      "stated_cause": "Unknown. No carrier or company has given a cause in what I saw.",
+      "impact": "Tracker sites show a few local reports for Spectrum, AT&T and Xfinity. Two trackers say national networks look normal and no bank outages were reported in 24 hours. No wire or carrier confirmation.",
+      "stated_cause": "Unknown. No carrier has given a cause in what I saw.",
       "confirmed": false,
       "sources": [
         {
-          "name": "IsDownNow outage news",
-          "url": "https://isdownnow.com/category/outage-news/"
+          "name": "OutageUSA",
+          "url": "https://outageusa.com/internet-outages.html"
         },
         {
-          "name": "IsInternetUp",
-          "url": "https://www.isinternetup.com/outages"
+          "name": "IsDownUS banking",
+          "url": "https://isdownus.com/banking"
         }
       ]
     }
@@ -228,33 +228,29 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "The unemployment attacks and the government break-ins both involve AI tools and happened in the same weeks, but no official source ties them to the same flaw or group. CSG Forte only says it had a security incident. Orlen's attack is blamed on ransomware, with Russia suspected but not proven.",
-    "would_change_my_mind": "An official statement naming the same flaw, company or attacker behind the state, government and payment incidents would make me think they are connected."
+    "reasoning": "The state unemployment attacks and the NemesIIS hacks are both called AI-assisted by press and experts, but no official source says they are the same attacker or the same flaw. CSG Forte says only that it had a security incident. Orlen's ransomware and the Hormuz attacks have separate stated causes.",
+    "would_change_my_mind": "An official statement blaming the same attacker or flaw for the unemployment, payment and government incidents, or several big systems failing at once, would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Level is unchanged and nothing new officially links the incidents."
+    "reason": "Nothing new or worse in the last few hours. The cyber incidents are ongoing, and no official source links them."
   },
-  "prep_note": "If you rely on unemployment benefits, check your state labor site and keep records of your claims. If a local office cannot take card payments, use cash, check or phone options and keep receipts. Watch bank and card statements for odd changes. Be careful with texts or emails about benefits or payments.",
+  "prep_note": "Have a backup way to pay bills this weekend, such as cash, a check or another card. Landlords and towns using CSG Forte may not take cards. If you need unemployment benefits, call your state office or use its posted workaround. Watch official state and company pages for updates.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 81443,
-    "output": 6583,
+    "input": 83474,
+    "output": 5765,
     "searches": 6,
-    "cost_usd": 0.2887
+    "cost_usd": 0.2846
   },
   "source_health": [
     {
+      "name": "AWS Health (RSS)",
+      "ok": true
+    },
+    {
       "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
-    },
-    {
-      "name": "CISA advisories (RSS)",
       "ok": true
     },
     {
@@ -262,11 +258,15 @@
       "ok": true
     },
     {
+      "name": "CISA advisories (RSS)",
+      "ok": true
+    },
+    {
       "name": "Azure status (RSS)",
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "Cloudflare status",
       "ok": true
     }
   ]
