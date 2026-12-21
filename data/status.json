@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-21T01:06:24.708Z",
+  "generated_at": "2026-12-21T07:10:52.692Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "CSG Forte's payment outage is in its fifth day. CSG says it believes an AI-assisted cyberattack caused it. Many towns, landlords and bill-pay users are still affected. No official source links it to other recent attacks. Bitcoin is steady near 46,700 dollars, so there is no market crash.",
+  "summary": "The CSG Forte payment outage is still not fully fixed, but CSG says services are coming back in stages. Nearly 40 state unemployment systems were hit by attacks, and some are still offline. New today: UK maritime officials report two more ships hit by projectiles near Hormuz. Bitcoin is steady.",
   "events": [
     {
       "id": "csg-forte-payment-vendor-2026-12-17",
       "category": "payments",
-      "title": "CSG Forte payment outage continues; CSG says it was a cyberattack",
-      "started_at": "2026-12-17T09:25:00Z",
+      "title": "CSG Forte payments slowly returning after cyberattack",
+      "started_at": "2026-12-17T06:25:00Z",
       "status": "ongoing",
-      "impact": "Card, bank and online bill payments are still down for many towns, counties, landlords and some cable bill pay. A status tracker showed 26 of 30 parts degraded on Dec 20. No restore date.",
-      "stated_cause": "CSG says it believes an AI-assisted cyberattack caused this, and says it is working with the FBI. I did not see an FBI statement. Whether data was taken is unknown.",
+      "impact": "Card, bank and bill payments were down for many towns, landlords and cable or satellite TV bill pay. At 05:05 UTC Dec 21 the status page still showed 26 of 30 parts degraded. Buildium says rent payments resume no earlier than Dec 21.",
+      "stated_cause": "CSG says it believes a sophisticated AI-assisted cyberattack caused it, and says it is working with the FBI. Whether data was taken is unknown. CSG says services began returning in stages Dec 20.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "ForeThreat",
+          "url": "https://forethreat.com/news/csg-forte-security-outage-dec-2026/"
+        },
         {
           "name": "HOL",
           "url": "https://hol.org/blog/csg-forte-cyberattack-outage"
         },
         {
-          "name": "IsItAHack",
-          "url": "https://isitahack.com/incidents/2026-12-csg-forte-payments-security-incident.html"
-        },
-        {
-          "name": "PulsAPI status tracker",
-          "url": "https://www.pulsapi.com/services/csg-forte"
+          "name": "Village News",
+          "url": "https://www.villagenews.com/story/2026/12/17/news/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/83438.html"
         },
         {
           "name": "CSG Forte status history",
@@ -35,11 +35,11 @@
     {
       "id": "us-state-unemployment-attacks-2026-12-04",
       "category": "other",
-      "title": "Cyberattacks on state unemployment systems still being felt",
+      "title": "State unemployment systems still hit by attacks",
       "started_at": "2026-12-04T00:00:00Z",
       "status": "ongoing",
-      "impact": "A federal official told the WSJ close to 40 states were hit. As of Dec 18, Connecticut, Kansas, Maryland, Maine and Mississippi sites were still offline. Social Security paused links to state systems.",
-      "stated_cause": "The Labor Dept inspector general says AI-assisted attacks are being investigated. No attacker is named. Some states say they saw no attack, and some other states were doing planned upgrades.",
+      "impact": "A federal official told the WSJ close to 40 states were hit. Connecticut, Kansas, Maryland, Maine and Mississippi sites were still offline in the latest report. Social Security paused links to state systems. I found no newer update today.",
+      "stated_cause": "The Labor Dept inspector general is investigating AI-assisted attacks. No attacker is named. Some states say they saw no attack, so reports differ by state.",
       "confirmed": true,
       "sources": [
         {
@@ -51,19 +51,43 @@
           "url": "https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/"
         },
         {
-          "name": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states"
+          "name": "Crowdfund Insider",
+          "url": "https://crowdfundinsider.com/2026/12/330222-more-states-including-connecticut-and-mississippi-shut-down-unemployment-websites-as-cyberattacks-spread-nationwide"
+        }
+      ]
+    },
+    {
+      "id": "hormuz-ship-strikes-2026-12-17",
+      "category": "geopolitical",
+      "title": "UK maritime agency reports two more ships hit near Hormuz",
+      "started_at": "2026-12-16T00:00:00Z",
+      "status": "ongoing",
+      "impact": "UKMTO says a tanker and a bulk carrier were hit by projectiles late Dec 20, and both caught fire. The tanker fire was put out. No injuries or spills reported. Ship traffic through the strait is very low.",
+      "stated_cause": "UKMTO says the projectiles are unidentified. Iran's Guards separately say tankers hit mines on unauthorized routes. The two accounts are not confirmed to be the same events.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Express Tribune (UKMTO)",
+          "url": "https://tribune.com.pk/story/2646648/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency-1"
+        },
+        {
+          "name": "Khaama (citing Reuters)",
+          "url": "https://khaama.com/bulk-carrier-hit-projectile-strait-of-hormuz"
+        },
+        {
+          "name": "Hans India (IRGC claim)",
+          "url": "https://www.thehansindia.com/news/international/irans-irgc-says-two-violating-tankers-explode-after-hitting-mines-in-hormuz-strait-1154043"
         }
       ]
     },
     {
       "id": "orlen-gas-trading-cyberattack-2026-12-17",
       "category": "power",
-      "title": "Poland's Orlen hit by cyberattack; systems returning in steps",
+      "title": "Poland's Orlen cyberattack: fuel depots restored",
       "started_at": "2026-12-17T10:00:00Z",
       "status": "ongoing",
-      "impact": "Fuel sales were hit in Poland, Czechia, Slovakia and Lithuania, and gas trading was halted. Refineries kept running. Another Polish energy firm, Tauron, was also hit the same day. No new update found today.",
-      "stated_cause": "Poland's digital minister said ransomware was used. Orlen says the attack likely came from the east, and its energy minister pointed to Russia. No group is formally named. How attackers got in is unknown.",
+      "impact": "Fuel sales were hit in Poland, Czechia, Slovakia and Lithuania, and gas trading was halted. Orlen said Dec 18 it restored all fuel depots. Refineries kept running. No newer update found.",
+      "stated_cause": "Poland's digital minister said ransomware was used. Orlen says the attack likely came from the east, and its energy minister pointed to Russia. No group is formally named. How they got in is unknown.",
       "confirmed": true,
       "sources": [
         {
@@ -75,42 +99,34 @@
           "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/"
         },
         {
-          "name": "OilPrice.com",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Cyber-Attack-Hits-Orlens-Operations-in-Three-European-Countries.html"
+          "name": "ForeThreat",
+          "url": "https://forethreat.com/news/orlen-cyberattack-disrupts-fuel-payments-gas-trading-dec-2026/"
         }
       ]
     },
     {
-      "id": "hormuz-ship-strikes-2026-12-17",
-      "category": "geopolitical",
-      "title": "More tanker explosions reported near Strait of Hormuz",
-      "started_at": "2026-12-16T00:00:00Z",
+      "id": "advancedmd-outage-2026-12-18",
+      "category": "other",
+      "title": "AdvancedMD healthcare software offline after unauthorized activity",
+      "started_at": "2026-12-18T00:00:00Z",
       "status": "ongoing",
-      "impact": "Iran's Guards say four tankers have caught fire since early Saturday Dec 19, including two more late Dec 20. A tracker shows almost no ships crossing the strait.",
-      "stated_cause": "Iran says the ships hit mines on unauthorized routes. The claims come from Iranian state media and are not independently verified. Ship names and injuries were not given.",
+      "impact": "All 40 status parts showed a major outage as of Dec 21 05:00 UTC. The firm targets midday Dec 21 for phased restoration. Users must reset passwords. Clinics need backup plans.",
+      "stated_cause": "AdvancedMD says it went offline on purpose after unauthorized activity. It says it does not currently believe patient data was involved. Reported by one tracker site only.",
       "confirmed": false,
       "sources": [
         {
-          "name": "Bernama-Anadolu via The Star",
-          "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/12/20/the-middle-east-conflict---two-more-oil-tankers-hit-by-explosions-in-the-strait-of-hormuz-says-irgc"
-        },
-        {
-          "name": "TASS",
-          "url": "https://tass.com/world/2238529"
-        },
-        {
-          "name": "Tehran Times",
-          "url": "https://www.tehrantimes.com/news/533362/Two-more-tankers-catch-fire-in-Strait-of-Hormuz"
+          "name": "ForeThreat",
+          "url": "https://forethreat.com/news/advancedmd-security-outage-dec-2026/"
         }
       ]
     },
     {
       "id": "cisa-kev-mitel-acronis-2026-12-18",
       "category": "cisa",
-      "title": "CISA adds 10 actively exploited flaws, mostly Mitel MiCollab and Acronis Backup",
+      "title": "CISA adds 10 actively exploited flaws, mostly Mitel and Acronis",
       "started_at": "2026-12-18T00:00:00Z",
       "status": "ongoing",
-      "impact": "CISA says attackers are using these flaws now. Federal agencies must patch them. Firms using Mitel MiCollab or Acronis Backup should check for fixes.",
+      "impact": "CISA says attackers are using these flaws now. Federal agencies must patch. Firms using Mitel MiCollab or Acronis Backup should check for fixes.",
       "stated_cause": "CISA lists active exploitation. It names no attacker and links it to no other incident. No newer CISA alert in the feed.",
       "confirmed": true,
       "sources": [
@@ -121,13 +137,13 @@
       ]
     },
     {
-      "id": "market-price-check-2026-12-20",
+      "id": "market-price-check-2026-12-21",
       "category": "markets",
       "title": "No market crash: Bitcoin steady near 46,700 dollars",
       "started_at": "2026-12-16T22:00:00Z",
       "status": "resolved",
-      "impact": "Bitcoin is about 46,200 to 47,100 dollars on Coinbase, OKX, Binance, Coinglass and CoinGecko. It is down roughly 2 to 4 percent over 7 days. The 24-hour range was about 45,900 to 47,500. US stocks are closed until Monday.",
-      "stated_cause": "Normal price swings. Sites show 24-hour changes from about -2 to 0 percent because they update at different times.",
+      "impact": "Bitcoin is about 46,200 to 47,100 dollars across Coinbase, OKX, Binance, Coinglass, CoinGecko and CoinMarketCap. It is down about 2 to 4 percent over 7 days. The 24-hour range was about 45,900 to 47,500. US stocks open later today.",
+      "stated_cause": "Normal price swings. Coinglass shows a Fear and Greed reading of 12, meaning investors are nervous, but there is no sudden drop. Sites differ slightly on 24-hour change because they update at different times.",
       "confirmed": true,
       "sources": [
         {
@@ -158,7 +174,7 @@
       "title": "Cloudflare lists reduced performance for Sites and Services",
       "started_at": "2026-12-17T17:15:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's status feed, updated 00:50 UTC Dec 21, still shows reduced performance for one group, last changed Dec 19. I found no reports of a wide internet outage.",
+      "impact": "Cloudflare's status feed, updated 07:05 UTC Dec 21, still shows reduced performance for one group, last changed Dec 19. I found no reports of a wide internet outage.",
       "stated_cause": "Unknown. Cloudflare has given no cause in what I saw.",
       "confirmed": true,
       "sources": [
@@ -169,13 +185,13 @@
       ]
     },
     {
-      "id": "faa-delays-2026-12-18",
+      "id": "faa-status-2026-12-21",
       "category": "aviation",
-      "title": "FAA shows weather delays only",
-      "started_at": "2026-12-21T01:05:00Z",
-      "status": "ongoing",
-      "impact": "At 01:05 UTC the FAA lists a ground stop at Seattle (snow or ice) and a delay program at San Francisco (low clouds). No air-traffic system fault is listed.",
-      "stated_cause": "Weather at both airports. No official source reports a system fault.",
+      "title": "FAA feed shows no delays or ground stops",
+      "started_at": "2026-12-21T07:10:00Z",
+      "status": "resolved",
+      "impact": "At 07:10 UTC the FAA feed lists only routine notices, such as small-plane restrictions at a few airports. No ground stops, delay programs or air-traffic system faults are listed.",
+      "stated_cause": "No fault reported by the FAA.",
       "confirmed": true,
       "sources": [
         {
@@ -183,54 +199,34 @@
           "url": "http://www.fly.faa.gov/AirportStatus.dtd"
         }
       ]
-    },
-    {
-      "id": "nigeria-grid-collapse-2026-12-20",
-      "category": "power",
-      "title": "Nigeria reports another national grid collapse",
-      "started_at": "2026-12-20T00:00:00Z",
-      "status": "ongoing",
-      "impact": "One news site reports long blackouts this week. The Dec 20 collapse comes from a social media post only. I found no new report today.",
-      "stated_cause": "Unknown. Grid collapses in Nigeria are fairly common.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "FIJ",
-          "url": "https://fij.ng/article/national-grid-failure-forces-supermarket-to-cool-goods-with-ice-block/"
-        }
-      ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "CSG says an AI-assisted cyberattack hit its payments. The Labor Dept inspector general also says AI-assisted attacks hit state unemployment sites. Orlen says it was ransomware, likely from the east. No official source links any of these to each other, and no shared company is named.",
-    "would_change_my_mind": "An official statement naming the same attacker or the same company in two of these cases, or several big systems failing at the same moment, would make me think they are connected."
+    "reasoning": "CSG Forte says an AI-assisted attack hit it, and the Labor Dept inspector general also says AI-assisted attacks hit state unemployment sites. Poland says Orlen was hit by ransomware from the east. No official source links any of these to each other. The Hormuz ship strikes have no known tie to the cyber events.",
+    "would_change_my_mind": "An official statement naming the same attacker or the same company in the CSG Forte, unemployment and Orlen incidents would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No new major event since the last run. The main cyber incidents are ongoing and no official link between them has been reported."
+    "reason": "No new confirmed event raises risk beyond what was already known. CSG Forte is slowly recovering."
   },
-  "prep_note": "If your town, landlord or cable bill uses CSG Forte, expect payment delays. Check your bill for late-fee relief and keep another way to pay, such as cash or a check. Watch your bank accounts for odd charges. If you use state unemployment, call or visit in person if the site is down. Keep a little cash and a full gas tank, as a normal habit.",
+  "prep_note": "If you pay bills through a town, landlord or cable company, check for other ways to pay and keep records of late fees. Watch for phishing emails that use the outage. If you claim unemployment benefits, check your state site. Medical offices using AdvancedMD should keep paper backups ready.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 81192,
-    "output": 6388,
+    "input": 79589,
+    "output": 5698,
     "searches": 6,
-    "cost_usd": 0.2863
+    "cost_usd": 0.2762
   },
   "source_health": [
     {
-      "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
-    },
-    {
       "name": "AWS Health (RSS)",
+      "ok": true
+    },
+    {
+      "name": "Google Cloud incidents",
       "ok": true
     },
     {
@@ -238,12 +234,20 @@
       "ok": true
     },
     {
-      "name": "Azure status (RSS)",
+      "name": "FAA NAS status",
       "ok": true
     },
     {
-      "name": "FAA NAS status",
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
+      "name": "Azure status (RSS)",
       "ok": true
     }
-  ]
+  ],
+  "alert_held": {
+    "at": "2026-12-21T07:10:15.615Z",
+    "reason": "new confirmed event at orange"
+  }
 }
