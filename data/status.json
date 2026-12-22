@@ -1,30 +1,58 @@
 {
-  "generated_at": "2026-12-22T00:23:39.119Z",
+  "generated_at": "2026-12-22T07:29:21.404Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Two new cyber incidents were reported. Orlando Health in Florida has a 'cyber event' that took down phones and some systems. A Portuguese bank says an attack knocked its app offline. CSG payments and AdvancedMD health software are still recovering. Stocks and Bitcoin show no crash.",
+  "summary": "Several cyberattacks are still disrupting services. Portugal's largest bank confirmed an attack on its app and website. A Florida hospital network is still restoring systems, and a US payments firm is still recovering. No official source links them. Stocks and Bitcoin show no crash.",
   "events": [
     {
-      "id": "orlando-health-cyber-event-2026-12-21",
-      "category": "other",
-      "title": "Orlando Health reports cyber event; phones and patient systems down",
-      "started_at": "2026-12-21T12:00:00Z",
+      "id": "cgd-portugal-bank-cyberattack-2026-12-19",
+      "category": "banking",
+      "title": "Portugal's largest bank confirms cyberattack; website and app off",
+      "started_at": "2026-12-19T00:00:00Z",
       "status": "ongoing",
-      "impact": "Phone lines, patient portals and several electronic systems are down across its Florida, Alabama and Puerto Rico sites. Appointments are slowed or canceled. Fire rescue says ambulance care is not affected.",
-      "stated_cause": "The hospital calls it a cyber event and says it is working to restore systems. It would not say if it is ransomware. No attacker named. No link to other incidents has been reported.",
+      "impact": "Website and app are suspended for more than 2.6 million digital clients. Cards and ATMs still work. Portugal's cyber agency expects access to return step by step over about two days from Dec 21.",
+      "stated_cause": "The bank says a cyberattack caused it and found no sign client data or accounts were hit. Nobody has been named as the attacker. Now confirmed by the bank itself and several outlets.",
       "confirmed": true,
       "sources": [
         {
-          "name": "WVTM13",
-          "url": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353"
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/europe/portugal-s-largest-bank-suspends-online-services-after-cyberattack/4166203"
         },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib"
+        },
+        {
+          "name": "Jornal Economico",
+          "url": "https://jornaleconomico.sapo.pt/noticias/caixa-alvo-de-ciberataque-servicos-devem-regressar-dentro-de-dois-dias"
+        }
+      ]
+    },
+    {
+      "id": "orlando-health-cyber-event-2026-12-21",
+      "category": "other",
+      "title": "Orlando Health cyber event; phones and patient systems down",
+      "started_at": "2026-12-21T12:00:00Z",
+      "status": "ongoing",
+      "impact": "Phone lines, patient portals and several electronic systems are down. Its Alabama partner Baptist Health is also affected. Fire rescue says ambulance care is not affected. No restore time given.",
+      "stated_cause": "Orlando Health calls it a cyber event and has not said if it is ransomware. No attacker is named. A hacking group's earlier unconfirmed breach claim has no known link to this outage.",
+      "confirmed": true,
+      "sources": [
         {
           "name": "WESH",
           "url": "https://wesh.com/article/orlando-health-cyber-event-system-outage/74757425"
         },
         {
+          "name": "FOX 35 Orlando",
+          "url": "https://www.fox35orlando.com/news/cyber-event-disrupts-orlando-health-electronic-systems-phone-lines"
+        },
+        {
           "name": "Central Florida Public Media",
           "url": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772"
         }
       ]
     },
@@ -34,8 +62,8 @@
       "title": "CSG Forte payments slowly returning after cyberattack",
       "started_at": "2026-12-17T06:25:00Z",
       "status": "ongoing",
-      "impact": "Bill pay, card and bank payments for towns, landlords, utilities and cable firms were hit. CSG says services began returning in stages Dec 20. Its Dec 21 update gave no full-recovery date. Status page still showed 26 of 30 parts degraded.",
-      "stated_cause": "CSG calls it an AI-assisted cyberattack and says it is working with the FBI. Whether data was taken is unknown. No attacker is officially named.",
+      "impact": "Bill pay, card and bank payments for towns, landlords, utilities and cable firms were hit. Services are returning in stages since Dec 20. The Dec 21 update gave no full-recovery date. 26 of 30 status parts were still degraded.",
+      "stated_cause": "CSG calls it an AI-assisted cyberattack and says it is working with the FBI. It has not said whether data was taken. No attacker is officially named.",
       "confirmed": true,
       "sources": [
         {
@@ -44,11 +72,7 @@
         },
         {
           "name": "Nacionale",
-          "url": "https://www.nacionale.com/en/articles/how-long-will-csg-outage-last-bill-payments-cyberattack"
-        },
-        {
-          "name": "HOL",
-          "url": "https://hol.org/blog/csg-forte-cyberattack-outage"
+          "url": "https://www.nacionale.com/en/articles/what-is-csg-outage-cyberattack-bill-payments-comcast-dish-spectrum-forte"
         },
         {
           "name": "PulsAPI (CSG Forte status)",
@@ -59,13 +83,17 @@
     {
       "id": "advancedmd-outage-2026-12-18",
       "category": "other",
-      "title": "AdvancedMD healthcare software offline, partial restart planned Dec 21",
+      "title": "AdvancedMD health software restart delayed",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "Health records, billing and patient portals for about 14,000 practices were down. A phased restart was targeted for midday Dec 21, with e-prescribing and some links left off. I found no confirmation the restart began.",
-      "stated_cause": "AdvancedMD says it went offline on purpose after finding unauthorized activity. It has not said how it happened or whether passwords or patient data were taken.",
+      "impact": "Health records, billing and patient portals for about 14,000 practices are offline. A planned partial restart on Dec 21 was reportedly delayed. No new date. Users will need new passwords after it returns.",
+      "stated_cause": "AdvancedMD says it went offline on purpose after finding unauthorized activity. It says early findings suggest patient data was not involved, but the review is not finished.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "eSecurity Planet",
+          "url": "https://www.esecurityplanet.com/threats/news-advancedmd-restart-patient-records/"
+        },
         {
           "name": "HOL",
           "url": "https://hol.org/blog/advancedmd-outage-security-concern"
@@ -73,26 +101,42 @@
         {
           "name": "ForeThreat",
           "url": "https://forethreat.com/news/advancedmd-security-outage-dec-2026/"
-        },
-        {
-          "name": "TMCnet",
-          "url": "https://insight.tmcnet.com/insight/ehr-outage-advancedmd-targets-december-21-for-partial-recovery-f4ba3e"
         }
       ]
     },
     {
-      "id": "cgd-portugal-bank-cyberattack-2026-12-19",
-      "category": "banking",
-      "title": "Portugal's largest bank says cyberattack hit its website and app",
-      "started_at": "2026-12-19T00:00:00Z",
+      "id": "spain-dgt-cyberattack-2026-12-21",
+      "category": "other",
+      "title": "Spain's traffic agency limits online services after cyber incident",
+      "started_at": "2026-12-21T00:00:00Z",
       "status": "ongoing",
-      "impact": "Website and Caixadirecta app down about three days for more than 2.6 million digital clients. The bank also paused digital channels on purpose. No restore date given.",
-      "stated_cause": "The bank says a cyberattack caused it and found no sign that client data or accounts were compromised. No attacker named. I saw only one report of this, so it is unconfirmed.",
+      "impact": "Several online services of the DGT, Spain's traffic authority, are limited for the coming days. Details on which services are affected are unknown.",
+      "stated_cause": "The agency says a cybersecurity incident caused it. No attacker named. No official link to other incidents.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "MLQ.ai (citing Xataka)",
+          "url": "https://mlq.ai/news/cyberattacks-hit-portugals-state-bank-cgd-and-spains-traffic-agency/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib"
+        }
+      ]
+    },
+    {
+      "id": "duke-cmu-cyberattacks-2026-12-21",
+      "category": "other",
+      "title": "Duke and Carnegie Mellon report online service disruptions",
+      "started_at": "2026-12-21T00:00:00Z",
+      "status": "ongoing",
+      "impact": "NBC reports cyberattacks disrupted online services at both universities. I did not see details on what is down or for how long.",
+      "stated_cause": "Reported as cyberattacks. Cause and attacker are unknown. Only one report seen, so unconfirmed.",
       "confirmed": false,
       "sources": [
         {
-          "name": "Crypto Briefing (citing ECO)",
-          "url": "https://cryptobriefing.com/caixa-geral-de-depositos-cyberattack-outage/"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772"
         }
       ]
     },
@@ -102,14 +146,10 @@
       "title": "More ships hit by projectiles in Strait of Hormuz",
       "started_at": "2026-12-16T00:00:00Z",
       "status": "ongoing",
-      "impact": "UKMTO reported a bulk carrier and a tanker hit Dec 20 and set on fire. The tanker fire was put out. No casualties reported. Traffic is about 80 percent below pre-war levels. Brent is near 91 dollars.",
-      "stated_cause": "UKMTO says the projectiles are unknown. Iran's Guards say tankers hit mines, which no official body has confirmed. Nobody has formally claimed these hits.",
+      "impact": "UKMTO reported a bulk carrier and a tanker hit Dec 20 and set on fire. No casualties reported. Traffic is far below pre-war levels. I could not re-check for newer reports this run.",
+      "stated_cause": "UKMTO says the projectiles are unknown. Iran's Guards say tankers hit mines, which no official body has confirmed. Nobody has claimed these hits.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "Prothom Alo (Reuters photo)",
-          "url": "https://en.prothomalo.com/international/middle-east/bfz509ryqo"
-        },
         {
           "name": "ABC News",
           "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
@@ -121,48 +161,12 @@
       ]
     },
     {
-      "id": "orlen-gas-trading-cyberattack-2026-12-17",
-      "category": "power",
-      "title": "Poland's Orlen cyberattack: fuel depots restored",
-      "started_at": "2026-12-17T10:00:00Z",
-      "status": "ongoing",
-      "impact": "Fuel sales were hit in Poland, Czechia, Slovakia and Lithuania, and gas trading was halted. Orlen said Dec 18 it restored all fuel depots. No newer update found.",
-      "stated_cause": "Poland's digital minister said ransomware was used. The energy minister pointed to Russia. No group is formally named.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Reuters via Euronext",
-          "url": "https://live.euronext.com/en/financial-news/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations"
-        },
-        {
-          "name": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "cisa-kev-mitel-acronis-2026-12-18",
-      "category": "cisa",
-      "title": "CISA adds 10 actively exploited flaws, mostly Mitel and Acronis",
-      "started_at": "2026-12-18T00:00:00Z",
-      "status": "ongoing",
-      "impact": "CISA says attackers are using these flaws now. Federal agencies must patch. Firms using Mitel MiCollab or Acronis Backup should check for fixes.",
-      "stated_cause": "CISA lists active exploitation. It names no attacker and links it to no other incident. No newer alert in the feed.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-        }
-      ]
-    },
-    {
       "id": "cloudflare-degraded-2026-12-08",
       "category": "cloud",
       "title": "Cloudflare lists reduced performance for Sites and Services",
       "started_at": "2026-12-17T17:15:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's status feed (updated 00:15 UTC Dec 22) still lists reduced performance for one group, last changed 07:52 UTC Dec 21. I found no reports of a wide internet outage.",
+      "impact": "Cloudflare's status feed (updated 07:00 UTC Dec 22) still lists reduced performance for one group, last changed Dec 21. I found no reports of a wide internet outage.",
       "stated_cause": "Unknown. Cloudflare has given no cause in what I saw.",
       "confirmed": true,
       "sources": [
@@ -175,24 +179,20 @@
     {
       "id": "market-price-check-2026-12-21",
       "category": "markets",
-      "title": "No market crash: US stocks up, Bitcoin down about 3 to 4 percent",
+      "title": "No market crash: Bitcoin down about 3 to 4 percent, US stocks up",
       "started_at": "2026-12-21T00:00:00Z",
       "status": "resolved",
-      "impact": "S&P 500 closed up 0.66 percent at 7,349, a fourth straight gain. Bitcoin is about 44,800 to 45,100 dollars, down 3 to 4 percent in 24 hours on most sites. That is a normal-sized dip, not a crash. Fear and Greed reads 13.",
-      "stated_cause": "Normal price swings. Coinglass notes mostly long-position sell-offs. Sites differ a bit because they update at different times. The 10-year Treasury yield is about 5 percent.",
+      "impact": "Bitcoin is about 44,800 to 45,000 dollars, down roughly 3 to 4.5 percent in 24 hours across sites. That is a normal-sized dip. US stocks closed up Dec 21 (S&P 500 up 0.66 percent); I did not get a new stock quote this run. Fear and Greed reads 13.",
+      "stated_cause": "Normal price swings. Coinglass notes mostly long-position sell-offs. Sites differ a bit because they update at different times.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "CEO Economy (NYSE close)",
-          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
-        },
         {
           "name": "Coinglass",
           "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/price/bitcoin"
+          "name": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/"
         },
         {
           "name": "CoinGecko",
@@ -201,17 +201,21 @@
         {
           "name": "Binance",
           "url": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "name": "CEO Economy (NYSE close)",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
         }
       ]
     },
     {
       "id": "faa-status-2026-12-21",
       "category": "aviation",
-      "title": "FAA feed shows only weather delays",
-      "started_at": "2026-12-22T00:22:00Z",
+      "title": "FAA feed shows no ground stops or system faults",
+      "started_at": "2026-12-22T07:28:00Z",
       "status": "resolved",
-      "impact": "At 00:22 UTC the FAA feed lists snow or ice ground delays at Seattle and Calgary. Other listed closures are routine long-running notices. No ground stops or air-traffic system faults are listed.",
-      "stated_cause": "Snow or ice. No system fault reported by the FAA.",
+      "impact": "At 07:28 UTC the FAA feed lists only airport closure notices, such as Santa Ana overnight hours and general-aviation limits at several airports. No delays or ground stops are listed.",
+      "stated_cause": "Routine notices. No system fault reported by the FAA.",
       "confirmed": true,
       "sources": [
         {
@@ -222,31 +226,35 @@
     }
   ],
   "connection_assessment": {
-    "verdict": "possibly_related",
+    "verdict": "unknown",
     "confidence": "low",
-    "reasoning": "CSG says an AI-assisted cyberattack hit it. AdvancedMD says unauthorized activity made it go offline. Orlando Health and the Portuguese bank only say cyber event or attack, with no cause given. No official source links any of these to each other.",
-    "would_change_my_mind": "An official statement blaming the same attacker or the same company, or several big systems failing at the same moment, would make me think they are connected."
+    "reasoning": "The bank, hospital, payments and software incidents are each blamed on a cyberattack or unauthorized activity, but no source names a shared company or attacker. CSG calls its attack AI-assisted; others have not said how they were hit. No official source links them.",
+    "would_change_my_mind": "An official statement blaming the same attacker or the same vendor, or several more big systems failing at the same moment, would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "New hospital and bank incidents were reported, but no official link between incidents and no market or aviation impact."
+    "reason": "Level is unchanged. The new items are confirmations and smaller incidents. No official link between incidents has been reported."
   },
-  "prep_note": "Check that you can pay key bills another way, such as a bank transfer or mail, while CSG recovers. If you use a Florida Orlando Health clinic or an AdvancedMD practice, call ahead and expect delays. Refill key prescriptions early. Be wary of emails or texts about the outages, since scammers use them.",
+  "prep_note": "If you use Portugal's CGD, keep a card or cash handy, since cards and ATMs still work. If you use Orlando Health or an AdvancedMD clinic, call ahead and bring a medication list. If a bill will not pay online, check your provider's notice and use phone or mail. Be careful with emails about these outages.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 84101,
-    "output": 5693,
+    "input": 83976,
+    "output": 6775,
     "searches": 6,
-    "cost_usd": 0.2851
+    "cost_usd": 0.2957
   },
   "source_health": [
     {
-      "name": "FAA NAS status",
+      "name": "Google Cloud incidents",
       "ok": true
     },
     {
-      "name": "Google Cloud incidents",
+      "name": "AWS Health (RSS)",
+      "ok": true
+    },
+    {
+      "name": "Cloudflare status",
       "ok": true
     },
     {
@@ -258,16 +266,12 @@
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
-      "ok": true
-    },
-    {
-      "name": "Cloudflare status",
+      "name": "FAA NAS status",
       "ok": true
     }
   ],
-  "alert_sent": {
-    "at": "2026-12-22T00:23:02.490Z",
+  "alert_held": {
+    "at": "2026-12-22T07:28:36.361Z",
     "reason": "new confirmed event at orange"
   }
 }
