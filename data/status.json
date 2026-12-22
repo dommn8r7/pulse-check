@@ -1,51 +1,71 @@
 {
-  "generated_at": "2026-12-21T17:50:10.401Z",
+  "generated_at": "2026-12-22T00:23:39.119Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Two big cyber incidents are slowly recovering. CSG Forte payments are returning in stages, and AdvancedMD plans a partial restart today. Two more ships were hit near Hormuz. Bitcoin and US stocks show no crash.",
+  "summary": "Two new cyber incidents were reported. Orlando Health in Florida has a 'cyber event' that took down phones and some systems. A Portuguese bank says an attack knocked its app offline. CSG payments and AdvancedMD health software are still recovering. Stocks and Bitcoin show no crash.",
   "events": [
+    {
+      "id": "orlando-health-cyber-event-2026-12-21",
+      "category": "other",
+      "title": "Orlando Health reports cyber event; phones and patient systems down",
+      "started_at": "2026-12-21T12:00:00Z",
+      "status": "ongoing",
+      "impact": "Phone lines, patient portals and several electronic systems are down across its Florida, Alabama and Puerto Rico sites. Appointments are slowed or canceled. Fire rescue says ambulance care is not affected.",
+      "stated_cause": "The hospital calls it a cyber event and says it is working to restore systems. It would not say if it is ransomware. No attacker named. No link to other incidents has been reported.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "WVTM13",
+          "url": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353"
+        },
+        {
+          "name": "WESH",
+          "url": "https://wesh.com/article/orlando-health-cyber-event-system-outage/74757425"
+        },
+        {
+          "name": "Central Florida Public Media",
+          "url": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event"
+        }
+      ]
+    },
     {
       "id": "csg-forte-payment-vendor-2026-12-17",
       "category": "payments",
       "title": "CSG Forte payments slowly returning after cyberattack",
       "started_at": "2026-12-17T06:25:00Z",
       "status": "ongoing",
-      "impact": "Card, bank and bill payments were down for towns, landlords and ISPs. Today most Forte status parts were still listed as degraded. CSG says services began returning in stages Dec 20 and timing varies by customer.",
-      "stated_cause": "CSG calls it a cyberattack, described as AI-assisted, and says it is working with the FBI. Whether data was taken is unknown. No attacker is named.",
+      "impact": "Bill pay, card and bank payments for towns, landlords, utilities and cable firms were hit. CSG says services began returning in stages Dec 20. Its Dec 21 update gave no full-recovery date. Status page still showed 26 of 30 parts degraded.",
+      "stated_cause": "CSG calls it an AI-assisted cyberattack and says it is working with the FBI. Whether data was taken is unknown. No attacker is officially named.",
       "confirmed": true,
       "sources": [
         {
+          "name": "A Digital Boom",
+          "url": "https://adigitalboom.com/news/csg-outage-cyberattack/"
+        },
+        {
           "name": "Nacionale",
-          "url": "https://www.nacionale.com/en/articles/what-is-csg-outage-cyberattack-bill-payments-comcast-dish-spectrum-forte"
+          "url": "https://www.nacionale.com/en/articles/how-long-will-csg-outage-last-bill-payments-cyberattack"
         },
         {
           "name": "HOL",
           "url": "https://hol.org/blog/csg-forte-cyberattack-outage"
         },
         {
-          "name": "ForeThreat",
-          "url": "https://forethreat.com/news/csg-forte-security-outage-dec-2026/"
-        },
-        {
-          "name": "CSG Forte status history",
-          "url": "https://status.forte.net/history.rss"
+          "name": "PulsAPI (CSG Forte status)",
+          "url": "https://www.pulsapi.com/services/csg-forte"
         }
       ]
     },
     {
       "id": "advancedmd-outage-2026-12-18",
       "category": "other",
-      "title": "AdvancedMD healthcare software offline, partial restart planned today",
+      "title": "AdvancedMD healthcare software offline, partial restart planned Dec 21",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "Health records, e-prescribing and patient portals were down for about 14,000 practices. The company aims to start a phased restart around midday Dec 21. All users must set new passwords.",
-      "stated_cause": "AdvancedMD says it went offline on purpose after unauthorized activity. It has not said how it happened or whether credentials or patient data were taken.",
+      "impact": "Health records, billing and patient portals for about 14,000 practices were down. A phased restart was targeted for midday Dec 21, with e-prescribing and some links left off. I found no confirmation the restart began.",
+      "stated_cause": "AdvancedMD says it went offline on purpose after finding unauthorized activity. It has not said how it happened or whether passwords or patient data were taken.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "SC World (citing TechCrunch)",
-          "url": "https://www.scworld.com/brief/advancedmd-experiences-widespread-system-outage-amid-rising-cyberattacks"
-        },
         {
           "name": "HOL",
           "url": "https://hol.org/blog/advancedmd-outage-security-concern"
@@ -53,54 +73,50 @@
         {
           "name": "ForeThreat",
           "url": "https://forethreat.com/news/advancedmd-security-outage-dec-2026/"
+        },
+        {
+          "name": "TMCnet",
+          "url": "https://insight.tmcnet.com/insight/ehr-outage-advancedmd-targets-december-21-for-partial-recovery-f4ba3e"
         }
       ]
     },
     {
-      "id": "us-state-unemployment-attacks-2026-12-04",
-      "category": "other",
-      "title": "State unemployment systems hit by attacks, some still offline",
-      "started_at": "2026-12-04T00:00:00Z",
+      "id": "cgd-portugal-bank-cyberattack-2026-12-19",
+      "category": "banking",
+      "title": "Portugal's largest bank says cyberattack hit its website and app",
+      "started_at": "2026-12-19T00:00:00Z",
       "status": "ongoing",
-      "impact": "A federal official told the WSJ close to 40 states were hit. As of Dec 18, Connecticut, Kansas, Maryland, Maine and Mississippi were still offline. Social Security cut links to state systems. I found no newer update today.",
-      "stated_cause": "The Labor Dept inspector general is investigating AI-assisted attacks. No attacker is named. AP says it is unclear if all outages are related. California and Michigan say they blocked the attacks.",
-      "confirmed": true,
+      "impact": "Website and Caixadirecta app down about three days for more than 2.6 million digital clients. The bank also paused digital channels on purpose. No restore date given.",
+      "stated_cause": "The bank says a cyberattack caused it and found no sign that client data or accounts were compromised. No attacker named. I saw only one report of this, so it is unconfirmed.",
+      "confirmed": false,
       "sources": [
         {
-          "name": "Men's Journal (citing WSJ)",
-          "url": "https://www.mensjournal.com/news/unemployment-websites-still-down-cyberattacks-now-hit-nearly-40-states"
-        },
-        {
-          "name": "ABC7 (AP)",
-          "url": "https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/"
-        },
-        {
-          "name": "Crowdfund Insider",
-          "url": "https://crowdfundinsider.com/2026/12/330222-more-states-including-connecticut-and-mississippi-shut-down-unemployment-websites-as-cyberattacks-spread-nationwide"
+          "name": "Crypto Briefing (citing ECO)",
+          "url": "https://cryptobriefing.com/caixa-geral-de-depositos-cyberattack-outage/"
         }
       ]
     },
     {
       "id": "hormuz-ship-strikes-2026-12-17",
       "category": "geopolitical",
-      "title": "Two more ships hit by projectiles in Strait of Hormuz",
+      "title": "More ships hit by projectiles in Strait of Hormuz",
       "started_at": "2026-12-16T00:00:00Z",
       "status": "ongoing",
-      "impact": "UKMTO says a bulk carrier and a tanker were hit late Dec 20 and caught fire. The tanker fire was put out. No casualties or spills reported. Oil prices rose last week on tanker attacks.",
-      "stated_cause": "UKMTO says the projectiles are unknown and nobody has claimed it. Iran's Guards separately say tankers hit mines on unauthorized routes. Some unverified social posts blame Iranian missiles.",
+      "impact": "UKMTO reported a bulk carrier and a tanker hit Dec 20 and set on fire. The tanker fire was put out. No casualties reported. Traffic is about 80 percent below pre-war levels. Brent is near 91 dollars.",
+      "stated_cause": "UKMTO says the projectiles are unknown. Iran's Guards say tankers hit mines, which no official body has confirmed. Nobody has formally claimed these hits.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Reuters via Regional Media News",
-          "url": "https://www.regionalmedianews.com/world/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/"
-        },
-        {
-          "name": "Business Recorder",
-          "url": "https://www.brecorder.com/news/40454585/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says"
+          "name": "Prothom Alo (Reuters photo)",
+          "url": "https://en.prothomalo.com/international/middle-east/bfz509ryqo"
         },
         {
           "name": "ABC News",
           "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+        },
+        {
+          "name": "Straits Daily Brief",
+          "url": "https://straits.live/briefs/2026-12-22"
         }
       ]
     },
@@ -111,7 +127,7 @@
       "started_at": "2026-12-17T10:00:00Z",
       "status": "ongoing",
       "impact": "Fuel sales were hit in Poland, Czechia, Slovakia and Lithuania, and gas trading was halted. Orlen said Dec 18 it restored all fuel depots. No newer update found.",
-      "stated_cause": "Poland's digital minister said ransomware was used. Officials point east, and the energy minister pointed to Russia. No group is formally named.",
+      "stated_cause": "Poland's digital minister said ransomware was used. The energy minister pointed to Russia. No group is formally named.",
       "confirmed": true,
       "sources": [
         {
@@ -131,7 +147,7 @@
       "started_at": "2026-12-18T00:00:00Z",
       "status": "ongoing",
       "impact": "CISA says attackers are using these flaws now. Federal agencies must patch. Firms using Mitel MiCollab or Acronis Backup should check for fixes.",
-      "stated_cause": "CISA lists active exploitation. It names no attacker and links it to no other incident. No newer CISA alert in the feed.",
+      "stated_cause": "CISA lists active exploitation. It names no attacker and links it to no other incident. No newer alert in the feed.",
       "confirmed": true,
       "sources": [
         {
@@ -141,44 +157,12 @@
       ]
     },
     {
-      "id": "market-price-check-2026-12-21",
-      "category": "markets",
-      "title": "No market crash: Bitcoin near 45,000 to 46,700, US stocks up",
-      "started_at": "2026-12-21T00:00:00Z",
-      "status": "resolved",
-      "impact": "Bitcoin is about 45,000 to 46,750 dollars. Coinbase, OKX, Coinglass and CoinGecko show moves of 0 to -2 percent in 24 hours. Binance shows -4.5 percent. S&P 500 is up about 0.3 to 0.5 percent midday.",
-      "stated_cause": "Normal price swings. Sites differ because they update at different times. Fear and Greed reads 12, so investors are nervous, but no sudden drop. Stocks rose last week.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/price/bitcoin"
-        },
-        {
-          "name": "OKX",
-          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
-        },
-        {
-          "name": "Binance",
-          "url": "https://www.binance.com/en/price/bitcoin"
-        },
-        {
-          "name": "Coinglass",
-          "url": "https://www.coinglass.com/currencies/BTC"
-        },
-        {
-          "name": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
-        }
-      ]
-    },
-    {
       "id": "cloudflare-degraded-2026-12-08",
       "category": "cloud",
       "title": "Cloudflare lists reduced performance for Sites and Services",
       "started_at": "2026-12-17T17:15:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's status feed (updated 17:31 UTC Dec 21) still lists reduced performance for one group, last changed 07:52 UTC today. I found no reports of a wide internet outage.",
+      "impact": "Cloudflare's status feed (updated 00:15 UTC Dec 22) still lists reduced performance for one group, last changed 07:52 UTC Dec 21. I found no reports of a wide internet outage.",
       "stated_cause": "Unknown. Cloudflare has given no cause in what I saw.",
       "confirmed": true,
       "sources": [
@@ -189,13 +173,45 @@
       ]
     },
     {
+      "id": "market-price-check-2026-12-21",
+      "category": "markets",
+      "title": "No market crash: US stocks up, Bitcoin down about 3 to 4 percent",
+      "started_at": "2026-12-21T00:00:00Z",
+      "status": "resolved",
+      "impact": "S&P 500 closed up 0.66 percent at 7,349, a fourth straight gain. Bitcoin is about 44,800 to 45,100 dollars, down 3 to 4 percent in 24 hours on most sites. That is a normal-sized dip, not a crash. Fear and Greed reads 13.",
+      "stated_cause": "Normal price swings. Coinglass notes mostly long-position sell-offs. Sites differ a bit because they update at different times. The 10-year Treasury yield is about 5 percent.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CEO Economy (NYSE close)",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
+        },
+        {
+          "name": "Coinglass",
+          "url": "https://www.coinglass.com/currencies/BTC"
+        },
+        {
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
+        },
+        {
+          "name": "CoinGecko",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "name": "Binance",
+          "url": "https://www.binance.com/en/price/bitcoin"
+        }
+      ]
+    },
+    {
       "id": "faa-status-2026-12-21",
       "category": "aviation",
-      "title": "FAA feed shows only routine delays",
-      "started_at": "2026-12-21T17:49:00Z",
+      "title": "FAA feed shows only weather delays",
+      "started_at": "2026-12-22T00:22:00Z",
       "status": "resolved",
-      "impact": "At 17:49 UTC the FAA feed lists small delays at Aspen (wind), Riverside (volume) and Fort Lauderdale. No ground stops or air-traffic system faults are listed.",
-      "stated_cause": "Wind and traffic volume. No system fault reported by the FAA.",
+      "impact": "At 00:22 UTC the FAA feed lists snow or ice ground delays at Seattle and Calgary. Other listed closures are routine long-running notices. No ground stops or air-traffic system faults are listed.",
+      "stated_cause": "Snow or ice. No system fault reported by the FAA.",
       "confirmed": true,
       "sources": [
         {
@@ -208,37 +224,33 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "CSG Forte says an AI-assisted cyberattack hit it. Labor officials say AI-assisted attacks hit state unemployment sites. AdvancedMD cites unauthorized activity, and Orlen cites ransomware. No official source links these, and the cyber cases have different targets and named causes. The Hormuz ship strikes have no known tie to them.",
-    "would_change_my_mind": "An official statement blaming the same attacker or the same software or vendor for the payment, health, state and Orlen incidents would make me think they are connected."
+    "reasoning": "CSG says an AI-assisted cyberattack hit it. AdvancedMD says unauthorized activity made it go offline. Orlando Health and the Portuguese bank only say cyber event or attack, with no cause given. No official source links any of these to each other.",
+    "would_change_my_mind": "An official statement blaming the same attacker or the same company, or several big systems failing at the same moment, would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No new confirmed escalation. Recovery is under way at CSG Forte and AdvancedMD, and markets are calm."
+    "reason": "New hospital and bank incidents were reported, but no official link between incidents and no market or aviation impact."
   },
-  "prep_note": "If you use CSG Forte or AdvancedMD, check their status pages and keep a backup way to take payments or records. Expect AdvancedMD to need new passwords. Keep some cash and paper copies of key bills this week. Check your state's unemployment site before filing. Patch Mitel and Acronis if you run them.",
+  "prep_note": "Check that you can pay key bills another way, such as a bank transfer or mail, while CSG recovers. If you use a Florida Orlando Health clinic or an AdvancedMD practice, call ahead and expect delays. Refill key prescriptions early. Be wary of emails or texts about the outages, since scammers use them.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 81912,
-    "output": 5216,
+    "input": 84101,
+    "output": 5693,
     "searches": 6,
-    "cost_usd": 0.276
+    "cost_usd": 0.2851
   },
   "source_health": [
+    {
+      "name": "FAA NAS status",
+      "ok": true
+    },
     {
       "name": "Google Cloud incidents",
       "ok": true
     },
     {
-      "name": "Cloudflare status",
-      "ok": true
-    },
-    {
-      "name": "AWS Health (RSS)",
-      "ok": true
-    },
-    {
-      "name": "FAA NAS status",
+      "name": "CISA advisories (RSS)",
       "ok": true
     },
     {
@@ -246,12 +258,16 @@
       "ok": true
     },
     {
-      "name": "CISA advisories (RSS)",
+      "name": "AWS Health (RSS)",
+      "ok": true
+    },
+    {
+      "name": "Cloudflare status",
       "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-21T17:49:36.595Z",
+    "at": "2026-12-22T00:23:02.490Z",
     "reason": "new confirmed event at orange"
   }
 }
