@@ -112,7 +112,11 @@
     "advancedmd-outage-2026-12-18",
     "market-price-check-2026-12-21",
     "faa-status-2026-12-21",
-    "orlando-health-cyber-event-2026-12-21"
+    "orlando-health-cyber-event-2026-12-21",
+    "cgd-portugal-bank-cyberattack-2026-12-19",
+    "wyoming-state-web-servers-2026-12-20",
+    "duke-cmu-cyberattacks-2026-12-21",
+    "market-price-check-2026-12-22"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -129,7 +133,7 @@
     "2026-12-19": 1.4004,
     "2026-12-20": 1.4083,
     "2026-12-21": 0.8385,
-    "2026-12-22": 0.5808
+    "2026-12-22": 0.8913
   },
   "consecutive_failures": 0,
   "failure_alerted": false
