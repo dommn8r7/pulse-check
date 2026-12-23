@@ -122,7 +122,8 @@
     "xbox-outage-2026-12-22",
     "market-price-check-2026-12-23",
     "faa-status-2026-12-23",
-    "cisa-kev-2026-12-22"
+    "cisa-kev-2026-12-22",
+    "ivanti-itsm-cloud-shutdown-2026-12-21"
   ],
   "last_alert_rank": -1,
   "spend": {
@@ -139,7 +140,7 @@
     "2026-12-20": 1.4083,
     "2026-12-21": 0.8385,
     "2026-12-22": 1.1795,
-    "2026-12-23": 0.5869
+    "2026-12-23": 1.0099
   },
   "consecutive_failures": 0,
   "failure_alerted": false
