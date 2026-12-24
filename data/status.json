@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T21:53:59.922Z",
+  "generated_at": "2026-12-24T02:24:34.070Z",
   "level": "yellow",
   "level_changed_from_last_run": false,
-  "summary": "Ivanti's cloud help-desk service is still offline after an attack that exposed customer logins, and it now tells all customers to treat shared passwords as stolen. Hospitals, a payments firm and a state government are also recovering from cyberattacks. No official source links them. Markets and flights look normal.",
+  "summary": "Ivanti's cloud help-desk service is still offline after an attack, with no restore date. Orlando Health and payment firm CSG Forte are also still recovering from cyberattacks. No official source links them. Markets and flights look normal.",
   "events": [
     {
       "id": "ivanti-itsm-cloud-shutdown-2026-12-21",
@@ -10,21 +10,21 @@
       "title": "Ivanti cloud help-desk still offline; customers told to change shared passwords",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All Ivanti ITSM cloud environments are suspended with no restore date. Ivanti says hundreds of customers saw attempted logins using the stored credentials. One customer is known to have had ticket data taken.",
-      "stated_cause": "Ivanti says automated AI-powered tools, including one called ARTEX, misused normal product features. Microsoft tracks it as Storm-3429. No person, group or country is named.",
+      "impact": "One tracker shows 13 of 15 Ivanti ITSM cloud environments in major outage. No restore date. Arctic Wolf says attackers tried to get into 42 customer environments. Ivanti says stolen logins were used at a limited number.",
+      "stated_cause": "Ivanti says automated AI tools misused normal product features and it does not believe a zero-day flaw was used. Microsoft tracks it as Storm-3429. No person or country is named.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+        },
         {
           "name": "TechTarget",
           "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
         },
         {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+          "name": "MSSP Alert",
+          "url": "https://www.msspalert.com/brief/ivanti-suspends-cloud-services-following-ai-enabled-security-breach"
         }
       ]
     },
@@ -34,17 +34,17 @@
       "title": "Orlando Health cyber event: systems still down",
       "started_at": "2026-12-21T00:00:00Z",
       "status": "ongoing",
-      "impact": "Phones, MyChart and records are down and staff use paper charts. Some surgeries were delayed and some visits moved to January. Imaging centers need paper orders. EMS and 911 are not affected. No restore date.",
-      "stated_cause": "Orlando Health says only 'cyber event'. Staff chats seen by WFTV call it a cyberattack, but the system has not. It has not said if data was taken. A hacker group's older claim has no confirmed link.",
+      "impact": "Phones, MyChart and records are affected. Staff use paper charts. Some surgeries and visits were delayed, some into January. Its Alabama sister system Baptist Health is also affected. EMS is not affected. No restore date.",
+      "stated_cause": "Orlando Health says only 'cyber event'. Staff chats call it a cyberattack. It has not said if data was taken or if ransomware was used. A hacker group listed it about a month ago; no link is confirmed.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Healthcare IT News",
-          "url": "https://www.healthcareitnews.com/news/cybersecurity-roundup-advancedmd-wellsky-and-orlando-health-deal-attacks"
+          "name": "HIPAA Journal",
+          "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
         },
         {
-          "name": "WFTV",
-          "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
+          "name": "Healthcare IT News",
+          "url": "https://www.healthcareitnews.com/news/cybersecurity-roundup-advancedmd-wellsky-and-orlando-health-deal-attacks"
         },
         {
           "name": "Medical Daily",
@@ -58,21 +58,41 @@
       "title": "CSG Forte bill-pay still recovering after cyberattack",
       "started_at": "2026-12-17T06:25:00Z",
       "status": "ongoing",
-      "impact": "Bill and card payments for cable firms, utilities and towns were hit. Services have been returning in stages. Some towns still ask people to pay in person. DISH says late fees will be waived.",
-      "stated_cause": "CSG calls it a sophisticated, AI-assisted cyberattack. It has not said how attackers got in. No attacker is officially named.",
+      "impact": "Bill and card payments for cable firms, utilities, towns and landlords were hit. Services are returning in stages with no full-recovery date. Some firms waive late fees; Buildium fees restart Dec 24.",
+      "stated_cause": "CSG calls it a sophisticated, AI-assisted cyberattack and says it is working with the FBI. It has not said how attackers got in or whether data was taken. No attacker named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Nacionale",
-          "url": "https://www.nacionale.com/en/articles/what-is-csg-outage-cyberattack-bill-payments-comcast-dish-spectrum-forte"
-        },
-        {
-          "name": "Ozarks First",
-          "url": "https://ozarksfirst.com/news/ozarks-property-tax-outage"
+          "name": "CU Today",
+          "url": "https://www.cutoday.info/Fresh-Today/FBI-Investigating-Suspected-AI-Assisted-Cyberattack-On-Major-Payments-Provider"
         },
         {
           "name": "Village News",
           "url": "https://www.villagenews.com/story/2026/12/17/news/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/83438.html"
+        },
+        {
+          "name": "A Digital Boom",
+          "url": "https://adigitalboom.com/news/csg-outage-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "australia-holiday-service-shutdowns-2026-12-23",
+      "category": "cisa",
+      "title": "Australian agencies take online services offline as holiday precaution",
+      "started_at": "2026-12-23T09:00:00Z",
+      "status": "ongoing",
+      "impact": "Services of the financial regulator (ASIC), employment ministry, treasury and tax office are offline until about Jan 4. This is planned, not a breakdown.",
+      "stated_cause": "A warning from Australia's Signals Directorate that thin holiday staffing raises risk. It reports incident reports up 70 percent on last year. No single attack is named.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers"
+        },
+        {
+          "name": "Manila Times (AFP)",
+          "url": "https://www.manilatimes.net/2026/12/24/world/asia-oceania/australian-government-services-go-dark-on-holiday-cyberattack-fears/2497137"
         }
       ]
     },
@@ -82,7 +102,7 @@
       "title": "AdvancedMD health software mostly offline",
       "started_at": "2026-12-17T14:08:00Z",
       "status": "ongoing",
-      "impact": "Many practice management and patient portal services are still listed as a major outage as of Tuesday. Some features began returning Dec 22. Users must reset passwords.",
+      "impact": "Many practice management and patient portal services were listed as a major outage. Some features began returning Dec 22. Users must reset passwords. No newer update found this run.",
       "stated_cause": "AdvancedMD says it found unauthorized activity and took systems offline as a precaution. It has not said if data was taken.",
       "confirmed": true,
       "sources": [
@@ -102,8 +122,8 @@
       "title": "Wyoming state websites offline after unauthorized activity",
       "started_at": "2026-12-20T00:00:00Z",
       "status": "ongoing",
-      "impact": "Some state sites, including the governor's, were taken down. Several environmental reporting portals are down or limited as of Monday.",
-      "stated_cause": "The governor's office cites unauthorized activity and says there is no sign personal data was taken. Investigation is ongoing. No attacker named.",
+      "impact": "Some state sites, including the governor's, were taken down. Some environmental reporting portals were down or limited as of Monday. No newer update found this run.",
+      "stated_cause": "The governor's office cites unauthorized activity and says there is no sign personal data was taken. Investigation ongoing. No attacker named.",
       "confirmed": true,
       "sources": [
         {
@@ -122,7 +142,7 @@
       "title": "Portugal's largest bank restoring app and site after cyberattack",
       "started_at": "2026-12-20T00:00:00Z",
       "status": "ongoing",
-      "impact": "No new update found this run. Full digital service was expected back this week. Cards and ATMs kept working.",
+      "impact": "No new update found this run. Full digital service was expected back by Wednesday. Cards and ATMs kept working. Current status is unknown.",
       "stated_cause": "The bank says a cyberattack hit it. It and Portugal's cyber agency see no sign client data was affected. No attacker named.",
       "confirmed": true,
       "sources": [
@@ -142,8 +162,8 @@
       "title": "Polish energy group Orlen reports cyberattack",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "One roundup says refinery IT links were cut and some petrol station card payments were disrupted. The refinery reportedly kept running. A live map also says Poland raised its cyber alert level. I could not verify this.",
-      "stated_cause": "Described as a cyberattack. No attacker named. Sources seen are a roundup and a map aggregator, not official statements.",
+      "impact": "One roundup says refinery IT links were cut and some petrol station card payments were disrupted. The refinery reportedly kept running. I could not verify this. No new report found.",
+      "stated_cause": "Described as a cyberattack. No attacker named. Sources are a roundup and a map aggregator, not official statements.",
       "confirmed": false,
       "sources": [
         {
@@ -162,8 +182,8 @@
       "title": "Canadian Blood Services reports unauthorized network access",
       "started_at": "2026-12-23T00:00:00Z",
       "status": "ongoing",
-      "impact": "Online booking for blood donations is offline. No details found on other services.",
-      "stated_cause": "The group confirmed unauthorized access to its network. Nothing more is known. Only one industry briefing found, no new update.",
+      "impact": "Online booking for blood donations is offline. No details found on other services. No new update found this run.",
+      "stated_cause": "The group confirmed unauthorized access to its network. Nothing more is known. Only one industry briefing found.",
       "confirmed": false,
       "sources": [
         {
@@ -173,36 +193,36 @@
       ]
     },
     {
-      "id": "market-price-check-2026-12-23",
+      "id": "market-price-check-2026-12-24",
       "category": "markets",
-      "title": "No market crash: Bitcoin up near 47,000 to 48,000, US stocks higher",
+      "title": "No market crash: US stocks rose Dec 23, Bitcoin steady near 47,000",
       "started_at": "2026-12-22T00:00:00Z",
       "status": "resolved",
-      "impact": "Bitcoin is up about 4 to 7 percent in 24 hours, near 47,000 to 48,400 dollars. Yahoo Finance shows the Dow up 0.6, S&P 500 up 0.8 and Nasdaq up 1.1 percent on Dec 23. Dec 22 was lower on a chip selloff. No halts found.",
-      "stated_cause": "Normal price swings. Chip stocks fell on export limits and a hot inflation report. Some outlets link the Bitcoin jump to crypto security research news. Not verified.",
+      "impact": "Dec 23 close: Dow up 0.65 percent to 50,106, S&P 500 up 0.82 percent, Nasdaq up 1.14 percent. Bitcoin is near 47,000 dollars; 24-hour change shows from minus 3.5 to plus 4 percent depending on the site. No halts found.",
+      "stated_cause": "Normal swings. Chip stocks fell Dec 22 on a chip export bill, then rebounded as oil fell. No exchange problem reported.",
       "confirmed": true,
       "sources": [
         {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
+        },
+        {
+          "name": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/"
+        },
+        {
           "name": "CoinGecko",
           "url": "https://www.coingecko.com/en/coins/bitcoin"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
         }
       ]
     },
     {
-      "id": "faa-status-2026-12-23",
+      "id": "faa-status-2026-12-24",
       "category": "aviation",
       "title": "FAA feed shows weather and volume delays, no system failure",
       "started_at": "2026-12-23T16:27:00Z",
       "status": "ongoing",
-      "impact": "At 21:52 UTC the FAA feed lists ground delay programs at Minneapolis (snow or ice) and JFK (wind). Atlanta has low-cloud delays and Phoenix and Fort Myers have volume delays. No ground stops are listed.",
+      "impact": "At 02:23 UTC the FAA feed lists ground delay programs at Minneapolis (snow or ice) and JFK (wind). Newark, Tampa, Aspen, Fort Lauderdale and Chicago O'Hare have shorter delays. No ground stops are listed.",
       "stated_cause": "Weather and holiday traffic. No air-traffic system outage listed.",
       "confirmed": true,
       "sources": [
@@ -218,29 +238,17 @@
       "title": "Cloudflare lists reduced performance for Sites and Services",
       "started_at": "2026-12-21T07:52:00Z",
       "status": "ongoing",
-      "impact": "Cloudflare's status feed still shows reduced performance for one group, last changed 07:30 UTC today. I found no reports of a wide internet outage.",
-      "stated_cause": "Unknown. Cloudflare gave no cause in the feed.",
+      "impact": "Cloudflare's status feed shows reduced performance for one group, changed 02:15 UTC today. I found no wide internet outage reports. One outlet quotes Cloudflare on a 25-minute outage today; I could not verify it.",
+      "stated_cause": "Unknown. The feed gives no cause. The outlet says Cloudflare said it was not a cyberattack; single source, unverified.",
       "confirmed": true,
       "sources": [
         {
           "name": "Cloudflare Status",
           "url": "https://www.cloudflarestatus.com"
-        }
-      ]
-    },
-    {
-      "id": "cisa-kev-2026-12-23",
-      "category": "cisa",
-      "title": "CISA adds four exploited flaws to its watch list",
-      "started_at": "2026-12-23T12:00:00Z",
-      "status": "resolved",
-      "impact": "CISA added two Movable Type flaws and two Quantum CatDV flaws, citing active exploitation. This is a routine update. No emergency directive seen.",
-      "stated_cause": "Software flaws being exploited. CISA does not link them to any outage listed here.",
-      "confirmed": true,
-      "sources": [
+        },
         {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+          "name": "PANews",
+          "url": "https://panews.io/articles/01a2a596-e6a6-70fc-af2a-09d108d15444"
         }
       ]
     }
@@ -248,33 +256,25 @@
   "connection_assessment": {
     "verdict": "unknown",
     "confidence": "low",
-    "reasoning": "Ivanti says AI-powered tools stole stored logins. CSG also calls its attack AI-assisted. Orlando Health, AdvancedMD and Wyoming give no cause beyond unauthorized activity. No official source links any of them, and no shared company has been named.",
-    "would_change_my_mind": "An official statement blaming one attacker or one shared company, or several big systems like banks, airlines and cloud services failing at the same moment."
+    "reasoning": "Ivanti and CSG both blame AI-assisted attacks, but they use different systems and no official source links them. Orlando Health, AdvancedMD, Wyoming and the Portuguese bank give no cause beyond cyber event or unauthorized activity. Australia's shutdowns are a planned precaution.",
+    "would_change_my_mind": "An official statement naming the same attacker or the same company in several of these incidents, or several large systems failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Several separate cyber incidents are ongoing, but no official link or new widespread failure."
+    "reason": "No new confirmed event shows a link between incidents or a widespread failure."
   },
-  "prep_note": "If you use Ivanti cloud help desk, change any passwords shared with it now. If you use Orlando Health, check official channels before visits and bring paper copies of medication lists. Keep a backup way to pay bills, and watch for scam emails about these outages.",
+  "prep_note": "If your company uses Ivanti ITSM cloud, change any passwords or keys shared with it and check for odd logins. Pay bills early and keep receipts if your biller uses CSG Forte. Patients of Orlando Health should check its official site and bring paper orders. Have a backup plan for holiday travel.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 84745,
-    "output": 6904,
+    "input": 83210,
+    "output": 7237,
     "searches": 6,
-    "cost_usd": 0.2985
+    "cost_usd": 0.2988
   },
   "source_health": [
     {
       "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
-    },
-    {
-      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
@@ -286,12 +286,20 @@
       "ok": true
     },
     {
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
       "name": "Azure status (RSS)",
+      "ok": true
+    },
+    {
+      "name": "AWS Health (RSS)",
       "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-23T21:53:12.884Z",
+    "at": "2026-12-24T02:23:46.046Z",
     "reason": "new confirmed critical-sector event"
   }
 }
