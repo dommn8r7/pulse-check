@@ -1,98 +1,78 @@
 {
-  "generated_at": "2026-12-25T10:13:43.875Z",
-  "level": "yellow",
-  "level_changed_from_last_run": false,
-  "summary": "Orlando Health now says its outage was a cyberattack, and recovery is still under way. More than 100 Rajasthan, India government websites were taken offline after an attack on Dec 24. No official source links these cases. Markets look normal.",
+  "generated_at": "2026-12-25T17:38:24.890Z",
+  "level": "orange",
+  "level_changed_from_last_run": true,
+  "summary": "Orlando Health now officially names an AI hacking tool called Artex. Ivanti named the same tool in its own cloud outage. A shared tool does not prove one attacker. Rajasthan's 121 government sites are still down, with no tool named. Markets look normal.",
   "events": [
     {
       "id": "orlando-health-cyber-event-2026-12-21",
       "category": "other",
-      "title": "Orlando Health confirms cyberattack; recovery continues",
-      "started_at": "2026-12-21T00:00:00Z",
+      "title": "Orlando Health says it is defending against Artex AI tool; recovery continues",
+      "started_at": "2026-12-20T23:00:00Z",
       "status": "ongoing",
-      "impact": "Phones, records and patient portal were hit for about five days. Some visits were delayed or cancelled. Patients need paper imaging orders. No restore date has been given.",
-      "stated_cause": "On Dec 24 the hospital confirmed a cyberattack and said it took some systems offline on purpose. One outlet says an AI-powered tool was used; the hospital has given no details. Data theft is not confirmed.",
+      "impact": "Phones, records and scheduling have been hit for about five days across Florida, Alabama and Puerto Rico. MyChart is partly back, but booking, bill pay and refills are not. No full restore date.",
+      "stated_cause": "The hospital says it is defending against Artex, an AI-enabled hacking tool, and took systems offline on purpose. Lawsuits allege data theft. The hospital has not confirmed that.",
       "confirmed": true,
       "sources": [
         {
-          "name": "ClickOrlando",
-          "url": "https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/"
+          "name": "Orlando Health updates",
+          "url": "https://www.orlandohealth.com/updates"
         },
         {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/us/articles/orlando-health-confirms-cyberattack-nurse-044129834.html"
+          "name": "WESH",
+          "url": "https://www.wesh.com/article/orlando-health-data-breach-ai-hacking-tool-lawsuits/74792304"
         },
         {
-          "name": "WFTV",
-          "url": "https://www.wftv.com/news/local/orlando-health-patients-turned-away-appointments-cyber-event-enters-third-day/APNVFDWGJZC4NAA2ZNBOSUON4Y/"
-        }
-      ]
-    },
-    {
-      "id": "rajasthan-govt-websites-cyberattack-2026-12-24",
-      "category": "other",
-      "title": "Over 100 Rajasthan, India government websites hit by cyberattack",
-      "started_at": "2026-12-24T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Sites of 58 departments, 41 district offices and 28 boards were down. Property registration and e-filing stopped. Police and e-Mitra sites kept working.",
-      "stated_cause": "The state IT department says it took sites offline as a precaution and that quick action prevented data loss. How attackers got in and who they are is unknown.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Telangana Today",
-          "url": "https://telanganatoday.com/cyberattack-disrupts-rajasthan-government-portals"
-        },
-        {
-          "name": "Punjab Kesari (IANS)",
-          "url": "https://english.punjabkesari.com/india/rajasthan-cyberattack-over-100-govt-websites-taken-offline-data-secured"
+          "name": "Bay News 9",
+          "url": "https://baynews9.com/fl/tampa/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack"
         }
       ]
     },
     {
       "id": "ivanti-itsm-cloud-shutdown-2026-12-21",
       "category": "cloud",
-      "title": "Ivanti cloud help-desk still offline",
+      "title": "Ivanti cloud help-desk still offline; Artex named",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All commercial Ivanti ITSM cloud sites remain suspended with no restore date. A customer says Ivanti told it a rebuild is needed. Customers should change shared passwords now.",
-      "stated_cause": "Ivanti says automated AI tools abused normal product features and it does not believe a zero-day was used. Attackers reached a database of shared logins. Microsoft tracks it as Storm-3429.",
+      "impact": "All commercial Ivanti ITSM cloud sites remain suspended with no restore date. Hundreds of customers report attempts to use stolen logins. Customers are told to change shared passwords.",
+      "stated_cause": "Ivanti says attackers used AI tools including ARTEX to abuse normal product features and reached a database of shared logins. It does not believe a zero-day was used.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+        },
         {
           "name": "CyberScoop",
           "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
         },
         {
-          "name": "TechTarget",
-          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+          "name": "CSO Online",
+          "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
         }
       ]
     },
     {
-      "id": "us-state-unemployment-ai-attacks-2026-12-04",
+      "id": "rajasthan-govt-websites-cyberattack-2026-12-24",
       "category": "other",
-      "title": "AI-linked attacks on state unemployment systems: still being investigated",
-      "started_at": "2026-12-04T00:00:00Z",
+      "title": "121 Rajasthan, India government websites down for a second day",
+      "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "Nearly 40 state systems were hit or probed, per a federal official quoted by the Wall Street Journal. Maryland and Kansas declared emergencies. Kansas resumed payments Dec 22. No new outage count found today.",
-      "stated_cause": "Officials in several states point to AI-enabled activity. Nobody has named who is behind it. The Labor Department inspector general is investigating.",
+      "impact": "Sites of 58 departments, 41 districts and 28 boards are down. About 7,500 property registrations are stalled and revenue lost is near 40 crore rupees. Sites return in phases after security checks.",
+      "stated_cause": "Reports say the state found a ransomware threat and shut sites as a precaution. A minister calls it a major conspiracy and says no data was stolen. No attacker or tool named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "RedState (citing WSJ and Dept of Labor)",
-          "url": "https://redstate.com/ben-smith/2026/12/23/theres-a-catch-to-those-historically-low-jobless-claims-and-it-may-involve-ai-n2210818"
+          "name": "Punjab Kesari (IANS)",
+          "url": "https://english.punjabkesari.com/india/cyberattack-121-websites-of-raj-govt-remain-down-for-second-day"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+          "name": "The Hans India",
+          "url": "https://www.thehansindia.com/news/national/rajasthan-cyberattack-121-websites-of-state-govt-down-for-second-day-minister-terms-hacking-major-conspiracy-1155736"
         },
         {
-          "name": "StateScoop",
-          "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/national/cyberattack-keeps-121-rajasthan-sites-offline"
         }
       ]
     },
@@ -103,27 +83,27 @@
       "started_at": "2026-12-23T09:00:00Z",
       "status": "ongoing",
       "impact": "The business regulator ASIC and other agencies switched off online services until about Jan 4. Home Affairs took some non-core forms and portals offline after a cyber incident.",
-      "stated_cause": "The shutdowns are a precaution because of thin holiday staffing. Home Affairs gave no cause for its incident. Nobody has been named.",
+      "stated_cause": "The shutdowns are a precaution because of thin holiday staffing. Home Affairs gave no cause for its incident. No attacker named. No new update found today.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Cyber Bites (Edwin Kwan)",
-          "url": "https://edwinkwan.substack.com/p/cyber-bites-25th-december-2026"
-        },
-        {
           "name": "BleepingComputer",
           "url": "https://bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers"
+        },
+        {
+          "name": "Cyber Bites (Edwin Kwan)",
+          "url": "https://edwinkwan.substack.com/p/cyber-bites-25th-december-2026"
         }
       ]
     },
     {
       "id": "dicker-data-microsoft-csp-breach-2026-12-19",
       "category": "cloud",
-      "title": "Australian IT distributor Dicker Data says attackers reached 62 Microsoft tenancies",
+      "title": "Australian IT distributor Dicker Data reports access to 62 Microsoft tenancies",
       "started_at": "2026-12-19T00:00:00Z",
       "status": "ongoing",
-      "impact": "An outside party got into its Microsoft partner management tools on Dec 19 and 20. It targeted 62 customer tenancies run by 53 partners. Partners are told to check for new accounts and changed passwords.",
-      "stated_cause": "Dicker Data disclosed unauthorized access. How it happened and who did it is unknown. I found only one source for this, so details are unverified.",
+      "impact": "An outside party reached its Microsoft partner tools on Dec 19 and 20 and targeted 62 customer tenancies run by 53 partners. Partners are told to check for new accounts and changed passwords.",
+      "stated_cause": "Unauthorized access was disclosed. How it happened and who did it is unknown. Only one source found, so details are unverified.",
       "confirmed": false,
       "sources": [
         {
@@ -138,7 +118,7 @@
       "title": "CSG Forte bill-pay recovery continues",
       "started_at": "2026-12-17T06:25:00Z",
       "status": "ongoing",
-      "impact": "Card and bank payments for bill-pay customers were hit for about a week. On Dec 24 CSG said service was back for several products. More customers are expected back through the holiday weekend. No newer update found.",
+      "impact": "Card and bank payments for bill-pay customers were hit for about a week. On Dec 24 CSG said service was back for several products, with more expected through the holiday weekend. No newer update found.",
       "stated_cause": "CSG calls it a security incident and hired outside cyber firms. How attackers got in is unknown. No attacker named.",
       "confirmed": true,
       "sources": [
@@ -158,7 +138,7 @@
       "title": "Bank of India reportedly suspends online transfers after suspected cyberattack",
       "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "An incident tracker says online transfers were suspended and some customer logins may be at risk. I could not find a bank statement or a news report.",
+      "impact": "An incident tracker says online transfers were suspended. I found no bank statement or news report, so this is only a lead.",
       "stated_cause": "Described only as a suspected cyberattack. Nothing confirmed.",
       "confirmed": false,
       "sources": [
@@ -174,7 +154,7 @@
       "title": "No market crash: Bitcoin about 49,260 and up on the day",
       "started_at": "2026-12-25T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin is up about 4.6 percent in 24 hours, with a range of 46,880 to 49,950. US stock markets are closed Dec 25 and closed higher on Dec 24 per an earlier report. No halts found.",
+      "impact": "Bitcoin is up about 4.6 percent in 24 hours, in a range of 46,880 to 49,950. US stock markets are closed Dec 25. No halts or exchange problems found.",
       "stated_cause": "Data shows short sellers closing out bets in thin holiday trading. No exchange problem reported.",
       "confirmed": true,
       "sources": [
@@ -187,8 +167,8 @@
           "url": "https://www.coingecko.com/en/coins/bitcoin"
         },
         {
-          "name": "TechFlow",
-          "url": "https://www.techflowpost.com/en-US/article/36397/us-stocks-dec-25-christmas-eve-rally-anthropic-record-strategy-up-7"
+          "name": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/"
         }
       ]
     },
@@ -198,7 +178,7 @@
       "title": "Christmas Eve storm outages across the US Northeast and Midwest",
       "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "About 246,000 customers were without power nationwide at midday Dec 24. New Jersey declared a statewide emergency. Crews are working through Christmas.",
+      "impact": "About 246,000 customers were without power at midday Dec 24, and New Jersey declared an emergency. No newer count found today. Crews are working through Christmas.",
       "stated_cause": "Wind, rain and snow. No source links these outages to a cyber event.",
       "confirmed": true,
       "sources": [
@@ -216,10 +196,10 @@
       "id": "faa-status-2026-12-25",
       "category": "aviation",
       "title": "FAA feed shows no ground stops or air-traffic system outages",
-      "started_at": "2026-12-25T10:12:00Z",
+      "started_at": "2026-12-25T17:37:00Z",
       "status": "ongoing",
-      "impact": "At 10:12 UTC the FAA feed lists only routine airport closures from notices. It lists no ground stops or delay programs.",
-      "stated_cause": "No air-traffic computer problem listed.",
+      "impact": "At 17:37 UTC the FAA feed shows one routine delay: Miami departures 16 to 30 minutes from busy traffic. It lists no ground stops and only routine airport closures.",
+      "stated_cause": "Heavy demand at Miami. No air-traffic computer problem listed.",
       "confirmed": true,
       "sources": [
         {
@@ -250,31 +230,31 @@
     }
   ],
   "connection_assessment": {
-    "verdict": "unknown",
-    "confidence": "low",
-    "reasoning": "Orlando Health, Ivanti and the state unemployment cases all involve AI tools by some reports, but nobody has named a shared tool, company or attacker. Rajasthan, Dicker Data and the Australian incidents have no stated cause. The US power outages are blamed on weather. No official source links any of these.",
-    "would_change_my_mind": "An official statement blaming the same attacker or tool, or several large systems in different sectors failing at the same time."
+    "verdict": "possibly_related",
+    "confidence": "medium",
+    "reasoning": "Orlando Health and Ivanti both name the Artex AI tool as the cause. Rajasthan says it found a ransomware threat and names no tool. The FBI and CISA say Artex is open source and used by many groups, so no official source links these to one attacker.",
+    "would_change_my_mind": "An official statement that one group or company is behind the Orlando Health, Ivanti and other attacks, or big systems in unrelated sectors failing at the same moment."
   },
   "alert": {
-    "send": false,
-    "headline": "",
-    "reason": "No confirmed sign of a linked attack or a widespread failure. Markets, flights and power show normal or weather-related conditions."
+    "send": true,
+    "headline": "Hospital chain and IT vendor both name the same AI hacking tool",
+    "reason": "Orlando Health officially named Artex, the tool Ivanti also named. Both are confirmed and still disrupted. The link is the tool only; no single attacker is named."
   },
-  "prep_note": "If you use Ivanti cloud help-desk, change the passwords you shared with it now. If you are an Orlando Health patient, call ahead and bring paper orders. Keep a backup way to pay bills this weekend. In storm areas, charge phones and check your utility's outage page.",
+  "prep_note": "Nothing to do for most people. If you use Orlando Health, expect delays and bring paper records. Be wary of calls or texts claiming to be the hospital. IT teams using Ivanti ITSM cloud should change shared passwords and check Microsoft sign-in logs.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 83625,
-    "output": 6609,
+    "input": 142591,
+    "output": 6839,
     "searches": 6,
-    "cost_usd": 0.2933
+    "cost_usd": 0.4136
   },
   "source_health": [
     {
-      "name": "Google Cloud incidents",
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "Google Cloud incidents",
       "ok": true
     },
     {
@@ -286,7 +266,7 @@
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "Cloudflare status",
       "ok": true
     },
     {
@@ -294,8 +274,8 @@
       "ok": true
     }
   ],
-  "alert_held": {
-    "at": "2026-12-25T10:12:59.671Z",
-    "reason": "new confirmed critical-sector event"
+  "alert_sent": {
+    "at": "2026-12-25T17:37:37.328Z",
+    "reason": "level ORANGE"
   }
 }
