@@ -138,7 +138,9 @@
     "faa-status-2026-12-25",
     "rajasthan-govt-websites-cyberattack-2026-12-24",
     "australia-holiday-shutdowns-home-affairs-2026-12-23",
-    "us-christmas-eve-storm-power-outages-2026-12-24"
+    "us-christmas-eve-storm-power-outages-2026-12-24",
+    "us-state-unemployment-cyberattacks-2026-12-04",
+    "cisa-kev-additions-2026-12-23"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -155,7 +157,7 @@
     "2026-12-22": 1.1795,
     "2026-12-23": 1.3084,
     "2026-12-24": 1.1959,
-    "2026-12-25": 1.1094
+    "2026-12-25": 1.5143
   },
   "consecutive_failures": 0,
   "failure_alerted": false

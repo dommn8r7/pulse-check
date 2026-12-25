@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T17:38:24.890Z",
+  "generated_at": "2026-12-25T22:44:28.597Z",
   "level": "orange",
-  "level_changed_from_last_run": true,
-  "summary": "Orlando Health now officially names an AI hacking tool called Artex. Ivanti named the same tool in its own cloud outage. A shared tool does not prove one attacker. Rajasthan's 121 government sites are still down, with no tool named. Markets look normal.",
+  "level_changed_from_last_run": false,
+  "summary": "Orlando Health and Ivanti both say an AI hacking tool called Artex hit them, and both are still recovering. US state unemployment systems are also still disrupted. No official says one attacker is behind it all. Markets look normal.",
   "events": [
     {
       "id": "orlando-health-cyber-event-2026-12-21",
       "category": "other",
-      "title": "Orlando Health says it is defending against Artex AI tool; recovery continues",
+      "title": "Orlando Health still containing Artex attack; no restore date",
       "started_at": "2026-12-20T23:00:00Z",
       "status": "ongoing",
-      "impact": "Phones, records and scheduling have been hit for about five days across Florida, Alabama and Puerto Rico. MyChart is partly back, but booking, bill pay and refills are not. No full restore date.",
-      "stated_cause": "The hospital says it is defending against Artex, an AI-enabled hacking tool, and took systems offline on purpose. Lawsuits allege data theft. The hospital has not confirmed that.",
+      "impact": "Hospitals in Florida, Alabama and Puerto Rico have had system outages for about five days. ERs are open. MyChart is partly back. Booking, bill pay and refills are not. Restore could take days to weeks.",
+      "stated_cause": "Orlando Health says it is defending against Artex, an AI hacking tool. Its Dec 25 update says containing the threat must come before restoring systems. Data theft is alleged in lawsuits, not confirmed.",
       "confirmed": true,
       "sources": [
         {
@@ -19,12 +19,12 @@
           "url": "https://www.orlandohealth.com/updates"
         },
         {
-          "name": "WESH",
-          "url": "https://www.wesh.com/article/orlando-health-data-breach-ai-hacking-tool-lawsuits/74792304"
+          "name": "Trussville Tribune",
+          "url": "https://www.trussvilletribune.com/2026/12/25/orlando-health-says-containing-artex-hacking-tool-must-come-before-hospital-systems-are-restored/"
         },
         {
-          "name": "Bay News 9",
-          "url": "https://baynews9.com/fl/tampa/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack"
+          "name": "WESH",
+          "url": "https://www.wesh.com/article/security-expert-talks-ai-threat-orlando-health-defends-cyberattack/74794513"
         }
       ]
     },
@@ -34,14 +34,10 @@
       "title": "Ivanti cloud help-desk still offline; Artex named",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All commercial Ivanti ITSM cloud sites remain suspended with no restore date. Hundreds of customers report attempts to use stolen logins. Customers are told to change shared passwords.",
-      "stated_cause": "Ivanti says attackers used AI tools including ARTEX to abuse normal product features and reached a database of shared logins. It does not believe a zero-day was used.",
+      "impact": "All Ivanti ITSM cloud sites remain suspended with no restore date. Customers are told to treat shared logins as stolen and change them. Backup systems cannot be used.",
+      "stated_cause": "Ivanti says an automated attack using AI tools, including at least ARTEX, abused normal features and reached a database of shared logins. It does not believe a zero-day was used. Microsoft tracks it as Storm-3429.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-        },
         {
           "name": "CyberScoop",
           "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
@@ -49,6 +45,34 @@
         {
           "name": "CSO Online",
           "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms"
+        }
+      ]
+    },
+    {
+      "id": "us-state-unemployment-cyberattacks-2026-12-04",
+      "category": "other",
+      "title": "US state unemployment systems still disrupted; Social Security link cut",
+      "started_at": "2026-12-04T00:00:00Z",
+      "status": "ongoing",
+      "impact": "An AP source said at least 17 states were hit. Maryland still could not take new claims on Dec 23. Mississippi reported a coordinated attack. SSA says it is working to restore its state connections.",
+      "stated_cause": "Experts believe AI tools were used. No official source names the tool or the attacker. Some states have restored service, including New Jersey and Wisconsin.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks"
+        },
+        {
+          "name": "Yahoo News (CyberGuy)",
+          "url": "https://www.yahoo.com/news/us/articles/social-security-cuts-state-access-163124541.html"
+        },
+        {
+          "name": "SecurityWeek (AP)",
+          "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
         }
       ]
     },
@@ -58,8 +82,8 @@
       "title": "121 Rajasthan, India government websites down for a second day",
       "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "Sites of 58 departments, 41 districts and 28 boards are down. About 7,500 property registrations are stalled and revenue lost is near 40 crore rupees. Sites return in phases after security checks.",
-      "stated_cause": "Reports say the state found a ransomware threat and shut sites as a precaution. A minister calls it a major conspiracy and says no data was stolen. No attacker or tool named.",
+      "impact": "Sites of 58 departments, 41 districts and 28 boards are down. About 7,500 property registrations are stalled and about 40 crore rupees of revenue is affected. Sites return in phases after security checks.",
+      "stated_cause": "The state found a ransomware threat and shut sites as a precaution. A minister says an attack attempt failed and calls it a major conspiracy. No data stolen, officials say. No attacker or tool named. Counts differ by outlet.",
       "confirmed": true,
       "sources": [
         {
@@ -71,8 +95,28 @@
           "url": "https://www.thehansindia.com/news/national/rajasthan-cyberattack-121-websites-of-state-govt-down-for-second-day-minister-terms-hacking-major-conspiracy-1155736"
         },
         {
-          "name": "NationPress",
-          "url": "https://www.nationpress.com/national/cyberattack-keeps-121-rajasthan-sites-offline"
+          "name": "Digit (PTI)",
+          "url": "https://www.digit.in/news/general/rajasthan-govt-takes-down-over-100-websites-after-suspected-ransomware-attack-all-you-need-to-know.html"
+        }
+      ]
+    },
+    {
+      "id": "csg-forte-payment-vendor-2026-12-17",
+      "category": "payments",
+      "title": "CSG bill-pay outage easing but not over",
+      "started_at": "2026-12-17T06:25:00Z",
+      "status": "ongoing",
+      "impact": "Card and bank payments for bill-pay customers were hit for about a week. DISH says its billing is fixed, but only phone agents can take payments. Rentvine payments are back since Dec 22.",
+      "stated_cause": "CSG calls it a security incident and hired outside cyber firms. How attackers got in is unknown. No attacker named.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "A Digital Boom",
+          "url": "https://adigitalboom.com/news/csg-outage-cyberattack/"
+        },
+        {
+          "name": "PYMNTS",
+          "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/"
         }
       ]
     },
@@ -113,26 +157,6 @@
       ]
     },
     {
-      "id": "csg-forte-payment-vendor-2026-12-17",
-      "category": "payments",
-      "title": "CSG Forte bill-pay recovery continues",
-      "started_at": "2026-12-17T06:25:00Z",
-      "status": "ongoing",
-      "impact": "Card and bank payments for bill-pay customers were hit for about a week. On Dec 24 CSG said service was back for several products, with more expected through the holiday weekend. No newer update found.",
-      "stated_cause": "CSG calls it a security incident and hired outside cyber firms. How attackers got in is unknown. No attacker named.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "PYMNTS",
-          "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/"
-        },
-        {
-          "name": "HOL",
-          "url": "https://hol.org/blog/csg-forte-cyberattack-outage"
-        }
-      ]
-    },
-    {
       "id": "bank-of-india-suspected-cyberattack-2026-12-24",
       "category": "banking",
       "title": "Bank of India reportedly suspends online transfers after suspected cyberattack",
@@ -151,17 +175,13 @@
     {
       "id": "market-price-check-2026-12-25",
       "category": "markets",
-      "title": "No market crash: Bitcoin about 49,260 and up on the day",
+      "title": "No market crash: Bitcoin about 49,300 and up on the day",
       "started_at": "2026-12-25T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin is up about 4.6 percent in 24 hours, in a range of 46,880 to 49,950. US stock markets are closed Dec 25. No halts or exchange problems found.",
-      "stated_cause": "Data shows short sellers closing out bets in thin holiday trading. No exchange problem reported.",
+      "impact": "Bitcoin is about 49,300, up roughly 2 to 5 percent in 24 hours depending on the site. Its 24-hour range is about 46,960 to 49,870. US stock markets are closed Dec 25. No halts or exchange problems found.",
+      "stated_cause": "Price sites cite ETF inflows and buying. No exchange problem reported.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "CoinGlass",
-          "url": "https://www.coinglass.com/currencies/BTC"
-        },
         {
           "name": "CoinGecko",
           "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -169,6 +189,10 @@
         {
           "name": "CoinMarketCap",
           "url": "https://coinmarketcap.com/currencies/bitcoin/"
+        },
+        {
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
         }
       ]
     },
@@ -196,10 +220,10 @@
       "id": "faa-status-2026-12-25",
       "category": "aviation",
       "title": "FAA feed shows no ground stops or air-traffic system outages",
-      "started_at": "2026-12-25T17:37:00Z",
+      "started_at": "2026-12-25T22:42:00Z",
       "status": "ongoing",
-      "impact": "At 17:37 UTC the FAA feed shows one routine delay: Miami departures 16 to 30 minutes from busy traffic. It lists no ground stops and only routine airport closures.",
-      "stated_cause": "Heavy demand at Miami. No air-traffic computer problem listed.",
+      "impact": "At 22:42 UTC the FAA feed lists no ground stops and no delays. It shows only long-running airport closures to some private flights.",
+      "stated_cause": "Nothing unusual. No air-traffic computer problem listed.",
       "confirmed": true,
       "sources": [
         {
@@ -209,52 +233,48 @@
       ]
     },
     {
-      "id": "portugal-cgd-bank-cyberattack-2026-12-24",
-      "category": "banking",
-      "title": "Portugal's Caixa Geral de Depositos restored online banking",
-      "started_at": "2026-12-20T00:00:00Z",
-      "status": "resolved",
-      "impact": "App and online banking were off about four days for 2.6 million digital customers. They were back on Dec 24. Cards and ATMs worked throughout.",
-      "stated_cause": "The bank says it found a cyberattack on Dec 20 and has no evidence customer data was taken. No attacker named.",
+      "id": "cisa-kev-additions-2026-12-23",
+      "category": "cisa",
+      "title": "CISA adds four actively exploited flaws to its catalog",
+      "started_at": "2026-12-23T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Two Six Apart Movable Type flaws and two Quantum CatDV Server flaws were added. This is routine. No emergency directive seen.",
+      "stated_cause": "CISA says it has evidence of active exploitation. Attackers are not named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Madeira Island News (Lusa)",
-          "url": "https://www.madeiraislandnews.com/2026/12/online-services-at-caixa-geral-de-depositos-are-back-online-four-days-after-a-cyberattack.html"
-        },
-        {
-          "name": "Portugal Resident",
-          "url": "https://www.portugalresident.com/caixa-geral-de-depositos-cyberattack-online-banking-christmas-eve/"
+          "name": "CISA alert",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
       ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
-    "confidence": "medium",
-    "reasoning": "Orlando Health and Ivanti both name the Artex AI tool as the cause. Rajasthan says it found a ransomware threat and names no tool. The FBI and CISA say Artex is open source and used by many groups, so no official source links these to one attacker.",
-    "would_change_my_mind": "An official statement that one group or company is behind the Orlando Health, Ivanti and other attacks, or big systems in unrelated sectors failing at the same moment."
+    "confidence": "low",
+    "reasoning": "Orlando Health and Ivanti each name the Artex AI tool as the cause. The FBI warned in November that criminals used Artex worldwide. A shared tool does not prove one attacker. For the state unemployment attacks, experts only say AI was likely used. Rajasthan, CSG and the Australian items have no named tool.",
+    "would_change_my_mind": "An official statement tying several of these to the same attacker or company, or more big systems failing at the same moment, would make me think they are connected."
   },
   "alert": {
-    "send": true,
-    "headline": "Hospital chain and IT vendor both name the same AI hacking tool",
-    "reason": "Orlando Health officially named Artex, the tool Ivanti also named. Both are confirmed and still disrupted. The link is the tool only; no single attacker is named."
+    "send": false,
+    "headline": "",
+    "reason": "No change since the last run. Recovery continues and nothing new points to one attacker."
   },
-  "prep_note": "Nothing to do for most people. If you use Orlando Health, expect delays and bring paper records. Be wary of calls or texts claiming to be the hospital. IT teams using Ivanti ITSM cloud should change shared passwords and check Microsoft sign-in logs.",
+  "prep_note": "If you use Ivanti ITSM, change any logins shared with it now. Orlando Health patients should use the phone or the website for updates and watch for scam calls. People waiting on state unemployment pay should check their state portal. Keep paper copies of key bills and records.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 142591,
-    "output": 6839,
+    "input": 140773,
+    "output": 6335,
     "searches": 6,
-    "cost_usd": 0.4136
+    "cost_usd": 0.4049
   },
   "source_health": [
     {
-      "name": "AWS Health (RSS)",
+      "name": "Google Cloud incidents",
       "ok": true
     },
     {
-      "name": "Google Cloud incidents",
+      "name": "Cloudflare status",
       "ok": true
     },
     {
@@ -266,7 +286,7 @@
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
@@ -275,7 +295,7 @@
     }
   ],
   "alert_sent": {
-    "at": "2026-12-25T17:37:37.328Z",
-    "reason": "level ORANGE"
+    "at": "2026-12-25T22:43:46.109Z",
+    "reason": "new confirmed event at orange"
   }
 }
