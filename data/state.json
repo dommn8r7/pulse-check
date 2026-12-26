@@ -142,7 +142,8 @@
     "us-state-unemployment-cyberattacks-2026-12-04",
     "cisa-kev-additions-2026-12-23",
     "market-price-check-2026-12-26",
-    "faa-status-2026-12-26"
+    "faa-status-2026-12-26",
+    "cloud-telecom-status-check-2026-12-26"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -159,7 +160,7 @@
     "2026-12-23": 1.3084,
     "2026-12-24": 1.1959,
     "2026-12-25": 1.5143,
-    "2026-12-26": 0.5912
+    "2026-12-26": 0.8846
   },
   "consecutive_failures": 0,
   "failure_alerted": false
