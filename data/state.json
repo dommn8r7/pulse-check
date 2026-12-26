@@ -143,9 +143,11 @@
     "cisa-kev-additions-2026-12-23",
     "market-price-check-2026-12-26",
     "faa-status-2026-12-26",
-    "cloud-telecom-status-check-2026-12-26"
+    "cloud-telecom-status-check-2026-12-26",
+    "cloud-status-check-2026-12-26",
+    "us-west-storm-power-outages-2026-12-26"
   ],
-  "last_alert_rank": 2,
+  "last_alert_rank": -1,
   "spend": {
     "2026-12-13": 0.284,
     "2026-12-14": 0.6619,
@@ -160,7 +162,7 @@
     "2026-12-23": 1.3084,
     "2026-12-24": 1.1959,
     "2026-12-25": 1.5143,
-    "2026-12-26": 0.8846
+    "2026-12-26": 1.1758
   },
   "consecutive_failures": 0,
   "failure_alerted": false
