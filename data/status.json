@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-26T20:46:14.129Z",
+  "generated_at": "2026-12-27T00:34:09.228Z",
   "level": "yellow",
-  "level_changed_from_last_run": true,
-  "summary": "Orlando Health now says its cyberattack is contained, and Rajasthan has restored over 60 percent of its government services. Ivanti's cloud help-desk is still offline with no restore date. Markets look calm, with Bitcoin near 49,400 and no sign of a crash.",
+  "level_changed_from_last_run": false,
+  "summary": "Orlando Health says its AI-tool attack is contained, but its systems are still not fully back. Ivanti's cloud help-desk is still offline with no restore date. Bitcoin is steady near 49,400, and I found no market halts or flight ground stops.",
   "events": [
     {
       "id": "orlando-health-cyber-event-2026-12-21",
       "category": "other",
-      "title": "Orlando Health says Artex attack is contained; restore plan next",
+      "title": "Orlando Health says attack contained; restore waits on a clean-bill check",
       "started_at": "2026-12-20T23:00:00Z",
       "status": "ongoing",
-      "impact": "Systems have been offline since Dec 20, and staff are using paper. Some MyChart features and cafeteria card readers are back. No full restore date has been given.",
-      "stated_cause": "Orlando Health blames Artex, an AI hacking tool. It says it believes the attack is contained. It has not said how attackers got in or whether data was taken. Lawsuits cite a group called Vortex.",
+      "impact": "Systems have been offline since Dec 20. Some MyChart features are back. All Florida emergency rooms are open. No full restore date has been given.",
+      "stated_cause": "Orlando Health names Artex, an AI-enabled hacking tool. It has not said how attackers got in. Restore planning with Epic waits on an outside consultant signing off that systems are clean.",
       "confirmed": true,
       "sources": [
         {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+          "name": "WESH",
+          "url": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422"
         },
         {
-          "name": "WFTV",
-          "url": "https://www.wftv.com/news/local/orlando-health-says-cyberattack-is-contained-begins-planning-system-restoration/PQJJ54ZRPBGVLFUNTTWK7VEEXY/"
+          "name": "FOX 35 Orlando",
+          "url": "https://www.fox35orlando.com/news/orlando-health-restores-some-patient-portal-services-after-cyberattack"
         },
         {
-          "name": "The Next Web",
-          "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+          "name": "ClickOrlando",
+          "url": "https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/"
         }
       ]
     },
@@ -34,8 +34,8 @@
       "title": "Ivanti cloud help-desk still offline; no restore date",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All Ivanti ITSM cloud sites have been suspended since Dec 21. Customers are told to treat passwords shared with Ivanti as stolen. Ivanti says backup systems cannot be used. Hundreds of customers reported attempted break-ins.",
-      "stated_cause": "Ivanti says AI tools, including at least ARTEX, abused normal features and reached a login database. It does not believe a zero-day flaw was used. Microsoft tracks follow-on activity as Storm-3429.",
+      "impact": "All Ivanti ITSM cloud sites have been suspended since Dec 21. Customers are told to treat shared passwords as stolen. Ivanti says its backup systems cannot be used. Hundreds of customers reported attempted break-ins.",
+      "stated_cause": "Ivanti says attackers used AI tools, including ARTEX, to abuse normal features and reach a login database. Microsoft tracks follow-on activity as Storm-3429. No restore date has been given.",
       "confirmed": true,
       "sources": [
         {
@@ -47,19 +47,19 @@
           "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
         },
         {
-          "name": "Rescana",
-          "url": "https://www.rescana.com/post/ivanti-cloud-itsm-storm-3429-artex-entra-id-credential-abuse-rotate-secrets-now"
+          "name": "TechTarget",
+          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
         }
       ]
     },
     {
       "id": "rajasthan-govt-websites-cyberattack-2026-12-24",
       "category": "other",
-      "title": "Rajasthan, India: over 60 percent of government services restored",
+      "title": "Rajasthan, India: government sites coming back in phases",
       "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "More than 100 state sites went offline Dec 24. Over 300 services are back, including e-Mitra and Jan Aadhaar. Cooperative bank services for farmers were hit. Remaining sites are being checked. No full restore date.",
-      "stated_cause": "The state cites a suspected ransomware attempt and fears about Microsoft-based platforms worldwide. A minister says it was foiled and no data was stolen. Logs went to India's CERT-In. No attacker named. Site counts differ by outlet.",
+      "impact": "More than 100 state sites were down for a third day on Saturday. Over 300 of about 700 services are back, including e-Mitra and Jan Aadhaar. Cooperative bank services for farmers were hit. No full restore date.",
+      "stated_cause": "The state cites a suspected ransomware attempt and fears about Microsoft-based platforms worldwide. Officials say it was foiled and no data was lost. No attacker has been named.",
       "confirmed": true,
       "sources": [
         {
@@ -67,47 +67,111 @@
           "url": "https://www.tribuneindia.com/news/rajasthan/officials-say-rajasthan-govts-digital-services-restored-after-precautionary-shutdown"
         },
         {
-          "name": "Hindustan Times via Kiosk",
-          "url": "https://kiosknews.app/article/898e97bb5c740660"
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/rajasthan-cyberattack-enters-3rd-day-over-100-govt-websites-down-30-lakh-farmers-face-trouble-10341410"
         },
         {
-          "name": "The Week",
-          "url": "https://www.theweek.in/news/sci-tech/2026/12/26/rajasthan-government-websites-offline-microsoft.html"
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/national/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat"
         }
       ]
     },
     {
-      "id": "us-state-unemployment-cyberattacks-2026-12-04",
-      "category": "other",
-      "title": "Kansas unemployment system still limited after AI attack",
-      "started_at": "2026-12-07T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Kansas declared a disaster Dec 21. Data on claims from July 2018 to Dec 9, 2026 may have been accessed. New claims still cannot be filed. Existing claimants can file missed weekly forms by an alternate route.",
-      "stated_cause": "Kansas says an AI agent got into a system run by an outside company. No official source names the tool or attacker. Kansas Reflector says 33 states were hit; other outlets give lower counts.",
+      "id": "coinbase-deposit-bug-theft-2026-12-25",
+      "category": "payments",
+      "title": "Coinbase says attackers used a deposit bug to take company money",
+      "started_at": "2026-12-25T00:00:00Z",
+      "status": "resolved",
+      "impact": "Coinbase calls the loss a small amount of its own corporate cash. It says customer funds were not affected. It says the bug is patched.",
+      "stated_cause": "Coinbase says attackers abused a bug in its deposit processing. It says there was no access to its systems or accounts. Nobody has been named.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Kansas Governor",
-          "url": "https://www.governor.ks.gov/Home/Components/News/News/1192/56"
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/"
         },
         {
-          "name": "Kansas Reflector",
-          "url": "https://kansasreflector.com/2026/12/21/officials-offer-way-to-file-weekly-kansas-unemployment-claims-after-cyberattack/"
-        },
-        {
-          "name": "KSNT",
-          "url": "https://www.ksnt.com/news/kansas/kansas-gov-issues-state-of-disaster-emergency-after-cyberattack-hits-unemployment-insurance-system/"
+          "name": "Cyberdelegate live tracker",
+          "url": "https://www.cyberdelegate.com/live/"
         }
       ]
     },
     {
-      "id": "market-price-check-2026-12-26",
-      "category": "markets",
-      "title": "No crypto crash: Bitcoin about 49,400, steady on the day",
+      "id": "rogers-cyber-incident-2026-12-26",
+      "category": "telecom",
+      "title": "Rogers (Canadian carrier) says customer data may have been accessed",
       "started_at": "2026-12-26T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin trades near 48,950 to 49,470 across sites. 24-hour moves range from down 1.3 to up 2.3 percent. It is up about 5 percent on the week. US stocks are closed for the weekend. I found no exchange halts.",
-      "stated_cause": "Normal trading. One tracker shows an Extreme Fear sentiment reading, but prices are stable. No exchange problem found.",
+      "impact": "Rogers warns that customer contact details may have been exposed. I saw no sign of a network outage. Scale is unknown.",
+      "stated_cause": "Rogers reports a cybersecurity incident. How it happened and who did it are unknown. I only saw this through a news aggregator, so details are thin.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "The Perimeter hacked-today feed",
+          "url": "https://theperimetersite.com/hacked-today"
+        }
+      ]
+    },
+    {
+      "id": "blackboard-suspected-attack-2026-12-27",
+      "category": "cloud",
+      "title": "Blackboard education platform reported offline in suspected attack",
+      "started_at": "2026-12-27T00:00:00Z",
+      "status": "ongoing",
+      "impact": "A single aggregator item says the global school platform was taken offline and schools were disrupted. I could not verify this with the company, a status page or a wire service.",
+      "stated_cause": "Unknown. The item says suspected cyberattack. Not verified.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "The Perimeter hacked-today feed",
+          "url": "https://theperimetersite.com/hacked-today"
+        }
+      ]
+    },
+    {
+      "id": "fbi-ncic-suspected-attack-claim-2026-12-26",
+      "category": "other",
+      "title": "Unverified claim: FBI probing suspected attack on crime database",
+      "started_at": "2026-12-26T00:00:00Z",
+      "status": "ongoing",
+      "impact": "One low-quality outlet says the FBI is probing a suspected attack on its National Crime Information Center. I found no FBI statement or wire report. Treat as a lead only.",
+      "stated_cause": "Unknown. No official source seen.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "Slay News",
+          "url": "https://slaynews.com/ex-nsa-hacker-sounds-alarm-witnessing-ai-cyberattack-swarm-take-major-system-down-minutes"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-power-cuts-2026-12-26",
+      "category": "power",
+      "title": "Ukraine: all-day power cuts planned Dec 27 after Russian strike",
+      "started_at": "2026-12-26T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Hourly power cuts will hit most regions on Dec 27, with limits on industry. A strike on an energy site cut power to Dnipro and nearby areas.",
+      "stated_cause": "Ukrenergo and DTEK link the outages to Russian attacks on energy sites. This is a long-running war pattern, not a new type of event.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2026/12/26/56376_power_cuts_27_december_ukrenergo.html"
+        },
+        {
+          "name": "UNN",
+          "url": "https://unn.ua/en/news/on-december-27-power-outage-schedules-will-be-in-effect-in-ukraine-how-long-they-will-last-and-who-they-will-affect"
+        }
+      ]
+    },
+    {
+      "id": "market-price-check-2026-12-27",
+      "category": "markets",
+      "title": "No crypto crash: Bitcoin about 49,400, steady",
+      "started_at": "2026-12-26T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Bitcoin trades near 48,900 to 49,800 across sites. 24-hour moves range from down 1.3 to up 2.3 percent. It is up about 5 percent on the week. US stocks are closed for the weekend and reopen Monday. I found no exchange halts.",
+      "stated_cause": "Normal trading. One tracker shows an Extreme Fear reading, but prices are stable.",
       "confirmed": true,
       "sources": [
         {
@@ -119,23 +183,23 @@
           "url": "https://www.coingecko.com/en/coins/bitcoin"
         },
         {
-          "name": "OKX",
-          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
+          "name": "Coinglass",
+          "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
-          "name": "Binance",
-          "url": "https://www.binance.com/en/price/bitcoin"
+          "name": "OKX",
+          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
         }
       ]
     },
     {
-      "id": "faa-status-2026-12-26",
+      "id": "faa-status-2026-12-27",
       "category": "aviation",
-      "title": "FAA feed shows volume delays only, no ground stops",
-      "started_at": "2026-12-26T20:44:00Z",
+      "title": "FAA feed shows one SFO delay program, no ground stops",
+      "started_at": "2026-12-27T00:32:00Z",
       "status": "ongoing",
-      "impact": "At 20:44 UTC the FAA feed lists ground delay programs at mostly resort airports plus SFO. Reasons are volume, except SFO, listed as other. The part of the feed I saw lists no ground stops.",
-      "stated_cause": "FAA lists airport and airspace volume. SFO reason is only given as other. Nothing points to a system failure.",
+      "impact": "At 00:32 UTC the feed lists a ground delay program at SFO, averaging about 1.5 hours. FLL and TPA have small volume delays. No ground stops are listed. Airport closures listed are routine notices.",
+      "stated_cause": "SFO reason is listed only as other. FLL and TPA are listed as volume. Nothing points to a system failure.",
       "confirmed": true,
       "sources": [
         {
@@ -145,13 +209,13 @@
       ]
     },
     {
-      "id": "cloud-status-check-2026-12-26",
+      "id": "cloud-status-check-2026-12-27",
       "category": "cloud",
       "title": "Cloud status pages show no big outages",
-      "started_at": "2026-12-26T20:45:00Z",
+      "started_at": "2026-12-27T00:30:00Z",
       "status": "ongoing",
-      "impact": "Azure lists no incidents. Cloudflare shows one group as degraded, last changed Dec 24. AWS shows only old items about Middle East regions damaged since March. Outage trackers show normal reports for Outlook and Amazon.",
-      "stated_cause": "No new cause given. Nothing links these pages to the cyber incidents above.",
+      "impact": "Azure lists no incidents. Cloudflare shows its sites-and-services group as degraded, updated Dec 26 at 22:28 UTC, with no details seen. AWS shows only old Middle East region items. Outlook reports are normal.",
+      "stated_cause": "No cause given for the Cloudflare status. Nothing links these pages to the cyber incidents above.",
       "confirmed": true,
       "sources": [
         {
@@ -165,6 +229,10 @@
         {
           "name": "Azure Status",
           "url": "https://azure.status.microsoft/en-us/status/"
+        },
+        {
+          "name": "Outage.com Outlook",
+          "url": "https://www.outage.com/outlook"
         }
       ]
     },
@@ -174,7 +242,7 @@
       "title": "CISA adds four actively exploited flaws to its catalog",
       "started_at": "2026-12-23T00:00:00Z",
       "status": "ongoing",
-      "impact": "Two Six Apart Movable Type flaws and two Quantum CatDV Server flaws were added. This is routine. No emergency directive in the feed.",
+      "impact": "Two Six Apart Movable Type flaws and two Quantum CatDV Server flaws were added. This is routine. No emergency directive appears in the feed. No newer CISA alert since Dec 23.",
       "stated_cause": "CISA says it has evidence of active exploitation. Attackers are not named.",
       "confirmed": true,
       "sources": [
@@ -183,50 +251,26 @@
           "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
       ]
-    },
-    {
-      "id": "us-west-storm-power-outages-2026-12-26",
-      "category": "power",
-      "title": "Winter storm power cuts in Pacific Northwest and Maine",
-      "started_at": "2026-12-25T00:00:00Z",
-      "status": "ongoing",
-      "impact": "About 153,000 US customers had no power on Saturday morning. Washington and Maine had the most. Greater Victoria, Canada also had over 9,000 customers out.",
-      "stated_cause": "Wind, fallen trees and coastal flooding. High wind warnings were issued by the National Weather Service. Nothing points to a cyber cause.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Electric Choice outage map",
-          "url": "https://www.electricchoice.com/outages/"
-        },
-        {
-          "name": "Nacionale (PSE alerts)",
-          "url": "https://www.nacionale.com/en/articles/will-power-go-out-again-saturday-east-winds-king-county-pse-warns-multi-day-outages"
-        },
-        {
-          "name": "Victoria News",
-          "url": "https://vicnews.com/2026/12/26/thousands-without-power-across-greater-victoria-on-boxing-day"
-        }
-      ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Orlando Health and Ivanti both say the AI tool Artex was used. Ivanti's follow-on break-ins reached Microsoft 365 systems. Rajasthan cites fears about Microsoft-based platforms but names no tool. Kansas names no tool. No official source says one attacker is behind all of them. Markets, flights and power cuts look unrelated.",
-    "would_change_my_mind": "An official statement tying the hospital, Ivanti, state and Rajasthan incidents to one attacker or one company, or several big systems failing at once."
+    "reasoning": "Orlando Health and Ivanti both name the same AI hacking tool, ARTEX, but no official source says one attack caused the other. Rajasthan blames a suspected ransomware attempt and no attacker is named. Coinbase blames a deposit bug. Power cuts in Ukraine come from strikes.",
+    "would_change_my_mind": "An official statement tying Orlando Health, Ivanti or Rajasthan to the same attacker or the same company, or several big systems failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Main incidents are being contained or restored. No new spread, no market stress and no aviation failures found."
+    "reason": "No new confirmed widespread failure. Reported attacks are being contained or restored, and markets, flights and cloud pages look normal."
   },
-  "prep_note": "If you use Ivanti ITSM cloud, change any passwords or keys you shared with it and have a backup way to take help requests. Orlando Health patients should bring paper orders and ignore calls or texts asking for personal details. Kansas claimants should watch their mail and consider a credit freeze.",
+  "prep_note": "If you use Ivanti cloud help-desk tools, change any passwords or keys shared with it now. Orlando Health patients should expect delays and check its updates page. Keep paper copies of key records. Be careful with texts asking you to reset passwords.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 84423,
-    "output": 6234,
+    "input": 80190,
+    "output": 6209,
     "searches": 6,
-    "cost_usd": 0.2912
+    "cost_usd": 0.2825
   },
   "source_health": [
     {
@@ -234,7 +278,15 @@
       "ok": true
     },
     {
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
       "name": "FAA NAS status",
+      "ok": true
+    },
+    {
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
@@ -242,20 +294,12 @@
       "ok": true
     },
     {
-      "name": "Cloudflare status",
-      "ok": true
-    },
-    {
       "name": "Azure status (RSS)",
-      "ok": true
-    },
-    {
-      "name": "AWS Health (RSS)",
       "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-26T20:45:30.336Z",
+    "at": "2026-12-27T00:33:26.024Z",
     "reason": "new confirmed critical-sector event"
   }
 }
