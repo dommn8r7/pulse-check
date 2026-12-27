@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-27T00:34:09.228Z",
-  "level": "yellow",
-  "level_changed_from_last_run": false,
-  "summary": "Orlando Health says its AI-tool attack is contained, but its systems are still not fully back. Ivanti's cloud help-desk is still offline with no restore date. Bitcoin is steady near 49,400, and I found no market halts or flight ground stops.",
+  "generated_at": "2026-12-27T07:00:50.014Z",
+  "level": "orange",
+  "level_changed_from_last_run": true,
+  "summary": "Blackboard, a school learning platform, has been offline worldwide since Dec 26, and schools say it will stay down until at least Sunday. Ivanti and Orlando Health both say they were hit by the same AI hacking tool, ARTEX. Bitcoin is steady near 49,300, and no flight ground stops are listed.",
   "events": [
     {
-      "id": "orlando-health-cyber-event-2026-12-21",
-      "category": "other",
-      "title": "Orlando Health says attack contained; restore waits on a clean-bill check",
-      "started_at": "2026-12-20T23:00:00Z",
+      "id": "blackboard-lms-global-outage-2026-12-26",
+      "category": "cloud",
+      "title": "Blackboard learning platform offline worldwide after a security incident",
+      "started_at": "2026-12-26T09:47:00Z",
       "status": "ongoing",
-      "impact": "Systems have been offline since Dec 20. Some MyChart features are back. All Florida emergency rooms are open. No full restore date has been given.",
-      "stated_cause": "Orlando Health names Artex, an AI-enabled hacking tool. It has not said how attackers got in. Restore planning with Epic waits on an outside consultant signing off that systems are clean.",
+      "impact": "Blackboard turned off its LMS worldwide. Schools in the US, Belgium and Hong Kong lost course access. Over 980 schools in 70 countries use it. It says an isolated subset of customers was hit. Restore expected no sooner than Sunday.",
+      "stated_cause": "Blackboard calls it a security incident and has not said what happened. It has not used the words cyberattack or breach. Its status page lists a major global outage. No restore time given.",
       "confirmed": true,
       "sources": [
         {
-          "name": "WESH",
-          "url": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422"
+          "name": "BreachNews",
+          "url": "https://breachnews.com/cyber-attacks/blackboard-lms-offline-worldwide-security-incident/"
         },
         {
-          "name": "FOX 35 Orlando",
-          "url": "https://www.fox35orlando.com/news/orlando-health-restores-some-patient-portal-services-after-cyberattack"
+          "name": "WJAR / CCRI notice",
+          "url": "https://turnto10.com/news/local/ccri-says-blackboard-learn-down-due-to-security-incident"
         },
         {
-          "name": "ClickOrlando",
-          "url": "https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/"
+          "name": "ShiftDelete",
+          "url": "https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident"
         }
       ]
     },
@@ -34,8 +34,8 @@
       "title": "Ivanti cloud help-desk still offline; no restore date",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All Ivanti ITSM cloud sites have been suspended since Dec 21. Customers are told to treat shared passwords as stolen. Ivanti says its backup systems cannot be used. Hundreds of customers reported attempted break-ins.",
-      "stated_cause": "Ivanti says attackers used AI tools, including ARTEX, to abuse normal features and reach a login database. Microsoft tracks follow-on activity as Storm-3429. No restore date has been given.",
+      "impact": "All Ivanti ITSM cloud sites have been suspended since Dec 21. Customers must treat shared passwords as stolen. Ivanti says it cannot switch to backup systems. Hundreds of customers reported attempted break-ins.",
+      "stated_cause": "Ivanti says attackers used automated AI tools, including ARTEX, to abuse normal features and reach a login database. Microsoft tracks follow-on activity as Storm-3429. No restore date.",
       "confirmed": true,
       "sources": [
         {
@@ -53,22 +53,66 @@
       ]
     },
     {
+      "id": "orlando-health-cyber-event-2026-12-21",
+      "category": "other",
+      "title": "Orlando Health says attack contained; systems not fully back",
+      "started_at": "2026-12-20T23:00:00Z",
+      "status": "ongoing",
+      "impact": "Systems offline since Dec 20. Some MyChart features are back. Patients are told to keep appointments unless contacted. Three class-action suits filed. No full restore date.",
+      "stated_cause": "Orlando Health names Artex, an AI-enabled hacking tool it says affects groups worldwide. It has not said how attackers got in or whether data was taken.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        },
+        {
+          "name": "WESH",
+          "url": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422"
+        },
+        {
+          "name": "ClickOrlando",
+          "url": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/"
+        }
+      ]
+    },
+    {
+      "id": "rogers-cyber-incident-2026-12-26",
+      "category": "telecom",
+      "title": "Rogers says a third party got into an internal customer system",
+      "started_at": "2026-12-20T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Names, addresses, emails, phone numbers and account numbers of some internet and TV customers in Ontario, New Brunswick and Newfoundland may be exposed. Rogers says cards, birth dates and passwords were not. No network outage seen.",
+      "stated_cause": "Rogers found the access on Dec 20 through monitoring and told police. It has not said who did it or how. No tool or group has been named.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Global News",
+          "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+        },
+        {
+          "name": "CTV News",
+          "url": "https://www.ctvnews.ca/canada/article/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/"
+        },
+        {
+          "name": "CP24",
+          "url": "https://www.cp24.com/news/canada/2026/12/27/what-to-know-after-rogers-reports-recent-cybersecurity-incident/"
+        }
+      ]
+    },
+    {
       "id": "rajasthan-govt-websites-cyberattack-2026-12-24",
       "category": "other",
       "title": "Rajasthan, India: government sites coming back in phases",
       "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "More than 100 state sites were down for a third day on Saturday. Over 300 of about 700 services are back, including e-Mitra and Jan Aadhaar. Cooperative bank services for farmers were hit. No full restore date.",
-      "stated_cause": "The state cites a suspected ransomware attempt and fears about Microsoft-based platforms worldwide. Officials say it was foiled and no data was lost. No attacker has been named.",
+      "impact": "As of the last check, over 100 state sites were down and over 300 of about 700 services were back. I did not get a newer update this run.",
+      "stated_cause": "The state cites a suspected ransomware attempt and says it was foiled with no data lost. No attacker named. Details are from the prior run.",
       "confirmed": true,
       "sources": [
         {
           "name": "The Tribune",
           "url": "https://www.tribuneindia.com/news/rajasthan/officials-say-rajasthan-govts-digital-services-restored-after-precautionary-shutdown"
-        },
-        {
-          "name": "Daily Jagran",
-          "url": "https://www.thedailyjagran.com/india/news/rajasthan-cyberattack-enters-3rd-day-over-100-govt-websites-down-30-lakh-farmers-face-trouble-10341410"
         },
         {
           "name": "Outlook India",
@@ -77,101 +121,33 @@
       ]
     },
     {
-      "id": "coinbase-deposit-bug-theft-2026-12-25",
-      "category": "payments",
-      "title": "Coinbase says attackers used a deposit bug to take company money",
-      "started_at": "2026-12-25T00:00:00Z",
-      "status": "resolved",
-      "impact": "Coinbase calls the loss a small amount of its own corporate cash. It says customer funds were not affected. It says the bug is patched.",
-      "stated_cause": "Coinbase says attackers abused a bug in its deposit processing. It says there was no access to its systems or accounts. Nobody has been named.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/"
-        },
-        {
-          "name": "Cyberdelegate live tracker",
-          "url": "https://www.cyberdelegate.com/live/"
-        }
-      ]
-    },
-    {
-      "id": "rogers-cyber-incident-2026-12-26",
-      "category": "telecom",
-      "title": "Rogers (Canadian carrier) says customer data may have been accessed",
-      "started_at": "2026-12-26T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Rogers warns that customer contact details may have been exposed. I saw no sign of a network outage. Scale is unknown.",
-      "stated_cause": "Rogers reports a cybersecurity incident. How it happened and who did it are unknown. I only saw this through a news aggregator, so details are thin.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "The Perimeter hacked-today feed",
-          "url": "https://theperimetersite.com/hacked-today"
-        }
-      ]
-    },
-    {
-      "id": "blackboard-suspected-attack-2026-12-27",
-      "category": "cloud",
-      "title": "Blackboard education platform reported offline in suspected attack",
-      "started_at": "2026-12-27T00:00:00Z",
-      "status": "ongoing",
-      "impact": "A single aggregator item says the global school platform was taken offline and schools were disrupted. I could not verify this with the company, a status page or a wire service.",
-      "stated_cause": "Unknown. The item says suspected cyberattack. Not verified.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "The Perimeter hacked-today feed",
-          "url": "https://theperimetersite.com/hacked-today"
-        }
-      ]
-    },
-    {
-      "id": "fbi-ncic-suspected-attack-claim-2026-12-26",
-      "category": "other",
-      "title": "Unverified claim: FBI probing suspected attack on crime database",
-      "started_at": "2026-12-26T00:00:00Z",
-      "status": "ongoing",
-      "impact": "One low-quality outlet says the FBI is probing a suspected attack on its National Crime Information Center. I found no FBI statement or wire report. Treat as a lead only.",
-      "stated_cause": "Unknown. No official source seen.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Slay News",
-          "url": "https://slaynews.com/ex-nsa-hacker-sounds-alarm-witnessing-ai-cyberattack-swarm-take-major-system-down-minutes"
-        }
-      ]
-    },
-    {
       "id": "ukraine-power-cuts-2026-12-26",
       "category": "power",
-      "title": "Ukraine: all-day power cuts planned Dec 27 after Russian strike",
+      "title": "Ukraine: all-day power cuts across most regions on Dec 27",
       "started_at": "2026-12-26T00:00:00Z",
       "status": "ongoing",
-      "impact": "Hourly power cuts will hit most regions on Dec 27, with limits on industry. A strike on an energy site cut power to Dnipro and nearby areas.",
-      "stated_cause": "Ukrenergo and DTEK link the outages to Russian attacks on energy sites. This is a long-running war pattern, not a new type of event.",
+      "impact": "Hourly outage schedules run around the clock for all users in most regions. A Russian strike left Dnipro and nearby areas without power. Over 50,000 homes lost power in Zaporizhzhia.",
+      "stated_cause": "Ukrenergo and Ukrainian media link the outages to Russian attacks on energy sites. This is a long-running war pattern.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-economy/4199233-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html"
+        },
         {
           "name": "LB.ua",
           "url": "https://en.lb.ua/news/2026/12/26/56376_power_cuts_27_december_ukrenergo.html"
-        },
-        {
-          "name": "UNN",
-          "url": "https://unn.ua/en/news/on-december-27-power-outage-schedules-will-be-in-effect-in-ukraine-how-long-they-will-last-and-who-they-will-affect"
         }
       ]
     },
     {
       "id": "market-price-check-2026-12-27",
       "category": "markets",
-      "title": "No crypto crash: Bitcoin about 49,400, steady",
+      "title": "No crypto crash: Bitcoin about 49,300, steady",
       "started_at": "2026-12-26T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin trades near 48,900 to 49,800 across sites. 24-hour moves range from down 1.3 to up 2.3 percent. It is up about 5 percent on the week. US stocks are closed for the weekend and reopen Monday. I found no exchange halts.",
-      "stated_cause": "Normal trading. One tracker shows an Extreme Fear reading, but prices are stable.",
+      "impact": "Bitcoin trades near 48,900 to 50,000 across sites. 24-hour moves run from down 1.4 to up 0.6 percent. It is up about 5 to 6 percent on the week. US stocks are closed for the weekend. I found no exchange halts.",
+      "stated_cause": "Normal trading. Down about 61 percent from the Oct 2025 high, but no sudden move this week.",
       "confirmed": true,
       "sources": [
         {
@@ -187,19 +163,19 @@
           "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
-          "name": "OKX",
-          "url": "https://www.okx.com/en-us/price/bitcoin-btc"
+          "name": "Binance",
+          "url": "https://www.binance.com/en/price/bitcoin"
         }
       ]
     },
     {
       "id": "faa-status-2026-12-27",
       "category": "aviation",
-      "title": "FAA feed shows one SFO delay program, no ground stops",
-      "started_at": "2026-12-27T00:32:00Z",
+      "title": "FAA feed shows no delays or ground stops",
+      "started_at": "2026-12-27T06:59:00Z",
       "status": "ongoing",
-      "impact": "At 00:32 UTC the feed lists a ground delay program at SFO, averaging about 1.5 hours. FLL and TPA have small volume delays. No ground stops are listed. Airport closures listed are routine notices.",
-      "stated_cause": "SFO reason is listed only as other. FLL and TPA are listed as volume. Nothing points to a system failure.",
+      "impact": "At 06:59 UTC the feed lists only airport closure notices. These are routine, such as limits on private jets at LAX, SAN and LAS and military aircraft at HNL. No ground stops or delay programs.",
+      "stated_cause": "None needed. Nothing points to a system failure.",
       "confirmed": true,
       "sources": [
         {
@@ -211,11 +187,11 @@
     {
       "id": "cloud-status-check-2026-12-27",
       "category": "cloud",
-      "title": "Cloud status pages show no big outages",
-      "started_at": "2026-12-27T00:30:00Z",
+      "title": "Big cloud status pages show no new outages",
+      "started_at": "2026-12-27T06:00:00Z",
       "status": "ongoing",
-      "impact": "Azure lists no incidents. Cloudflare shows its sites-and-services group as degraded, updated Dec 26 at 22:28 UTC, with no details seen. AWS shows only old Middle East region items. Outlook reports are normal.",
-      "stated_cause": "No cause given for the Cloudflare status. Nothing links these pages to the cyber incidents above.",
+      "impact": "Azure lists no incidents. Cloudflare shows its sites-and-services group as degraded, last changed Dec 26 at 22:28 UTC, with no details seen. AWS shows only old Middle East items. Google Cloud shows only an October incident.",
+      "stated_cause": "No cause given for the Cloudflare status. Nothing on these pages links them to the cyber incidents above.",
       "confirmed": true,
       "sources": [
         {
@@ -229,10 +205,6 @@
         {
           "name": "Azure Status",
           "url": "https://azure.status.microsoft/en-us/status/"
-        },
-        {
-          "name": "Outage.com Outlook",
-          "url": "https://www.outage.com/outlook"
         }
       ]
     },
@@ -242,7 +214,7 @@
       "title": "CISA adds four actively exploited flaws to its catalog",
       "started_at": "2026-12-23T00:00:00Z",
       "status": "ongoing",
-      "impact": "Two Six Apart Movable Type flaws and two Quantum CatDV Server flaws were added. This is routine. No emergency directive appears in the feed. No newer CISA alert since Dec 23.",
+      "impact": "Two Six Apart Movable Type flaws and two Quantum CatDV Server flaws were added. This is routine. No emergency directive in the feed and nothing newer since Dec 23.",
       "stated_cause": "CISA says it has evidence of active exploitation. Attackers are not named.",
       "confirmed": true,
       "sources": [
@@ -256,21 +228,21 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Orlando Health and Ivanti both name the same AI hacking tool, ARTEX, but no official source says one attack caused the other. Rajasthan blames a suspected ransomware attempt and no attacker is named. Coinbase blames a deposit bug. Power cuts in Ukraine come from strikes.",
-    "would_change_my_mind": "An official statement tying Orlando Health, Ivanti or Rajasthan to the same attacker or the same company, or several big systems failing at the same moment."
+    "reasoning": "Ivanti and Orlando Health both name the same AI hacking tool, ARTEX. Blackboard says only that it had a security incident and gives no cause. Rogers says a third party got into one internal system. No official source links Blackboard or Rogers to ARTEX.",
+    "would_change_my_mind": "An official statement from Blackboard, Rogers or a government agency naming ARTEX or the same attacker would make me think they are connected."
   },
   "alert": {
-    "send": false,
-    "headline": "",
-    "reason": "No new confirmed widespread failure. Reported attacks are being contained or restored, and markets, flights and cloud pages look normal."
+    "send": true,
+    "headline": "Blackboard offline worldwide; two other attacks name the same AI tool",
+    "reason": "A major school platform is down globally, and two other confirmed attacks name ARTEX. No official link to Blackboard yet, so this is a watch item."
   },
-  "prep_note": "If you use Ivanti cloud help-desk tools, change any passwords or keys shared with it now. Orlando Health patients should expect delays and check its updates page. Keep paper copies of key records. Be careful with texts asking you to reset passwords.",
+  "prep_note": "If you use Blackboard, check your school's help page and do not click password-reset links in emails or texts. If you use Ivanti ITSM cloud, change any shared passwords now. Watch for scam messages that mention these outages. No action needed for banking, flights or crypto.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 80190,
-    "output": 6209,
+    "input": 79840,
+    "output": 5705,
     "searches": 6,
-    "cost_usd": 0.2825
+    "cost_usd": 0.2767
   },
   "source_health": [
     {
@@ -278,7 +250,7 @@
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
@@ -286,20 +258,20 @@
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
-      "ok": true
-    },
-    {
-      "name": "CISA advisories (RSS)",
+      "name": "Cloudflare status",
       "ok": true
     },
     {
       "name": "Azure status (RSS)",
       "ok": true
+    },
+    {
+      "name": "CISA advisories (RSS)",
+      "ok": true
     }
   ],
-  "alert_sent": {
-    "at": "2026-12-27T00:33:26.024Z",
-    "reason": "new confirmed critical-sector event"
+  "alert_held": {
+    "at": "2026-12-27T07:00:12.246Z",
+    "reason": "level ORANGE"
   }
 }
