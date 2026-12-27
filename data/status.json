@@ -1,17 +1,41 @@
 {
-  "generated_at": "2026-12-27T19:37:15.862Z",
+  "generated_at": "2026-12-27T23:41:44.940Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Blackboard and PointClickCare are still recovering from security incidents, and neither company has said what happened. Ivanti and Orlando Health both name the same AI hacking tool, but no official source links all the incidents. New today: Coinbase and Vodafone UK reports. Bitcoin is steady near 49,500.",
+  "summary": "Springer Nature's Nature and SpringerLink sites have been offline since Dec 24 after a security incident, and Blackboard is still down worldwide. Several firms say 'security incident' but give no details. Only Ivanti and Orlando Health name the same AI hacking tool. No official source links them all. Bitcoin is steady near 49,500.",
   "events": [
+    {
+      "id": "springer-nature-cyber-outage-2026-12-24",
+      "category": "other",
+      "title": "Springer Nature journal sites offline since Dec 24 after cyber incident",
+      "started_at": "2026-12-24T11:05:00Z",
+      "status": "ongoing",
+      "impact": "Nature, SpringerLink, BioMed Central and the SNAPP paper-submission system are unavailable. Researchers cannot read papers or submit work. No restore date has been given.",
+      "stated_cause": "Springer Nature says it is investigating a cybersecurity incident with outside experts and shut some systems as a precaution. It says it sees no evidence customer data was affected. How it started is unknown.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/"
+        },
+        {
+          "name": "Daily News Egypt",
+          "url": "https://africa.dailynewsegypt.com/springer-nature-outage/"
+        },
+        {
+          "name": "CASRAI",
+          "url": "https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026"
+        }
+      ]
+    },
     {
       "id": "blackboard-lms-global-outage-2026-12-26",
       "category": "cloud",
       "title": "Blackboard learning platform still offline worldwide after a security incident",
       "started_at": "2026-12-26T09:47:00Z",
       "status": "ongoing",
-      "impact": "Blackboard turned off its LMS worldwide and it had been down about 35 hours at the last status update. Some customers must change settings before access returns. Earliest restore was set for late Sunday US time. Exams in Belgium are at risk.",
-      "stated_cause": "Blackboard says it took the system offline as a precaution and has made progress fixing the security issue. It has not said what happened or whether data was taken. It believes a limited group of customers was affected.",
+      "impact": "Blackboard LMS has been off for well over 35 hours. The status page says return will take 24 to 36 hours once it begins, and some customers must change settings first. Belgian university exams are at risk.",
+      "stated_cause": "Blackboard says it took the system offline as a precaution during a security incident. It has not said what happened or whether data was taken. It thinks an isolated group of customers is affected.",
       "confirmed": true,
       "sources": [
         {
@@ -19,32 +43,32 @@
           "url": "https://status.blackboard.com/"
         },
         {
-          "name": "Belga News Agency",
-          "url": "https://www.belganewsagency.eu/press-releases/40085/exams-at-several-belgian-universities-jeopardised-as-digital-platform-remains-offline/"
+          "name": "Heyday News",
+          "url": "https://heyday.news/articles/blackboard-outage-ku-leuven-backup-site-antwerp-exams-f30a2e4e"
         },
         {
-          "name": "Drake University",
-          "url": "https://news.drake.edu/2026/12/26/blackboard-lms-outage-12-26-26/"
+          "name": "Hacked.com",
+          "url": "https://hacked.com/news/blackboard-lms-global-outage-security-incident/"
         }
       ]
     },
     {
       "id": "pointclickcare-ehr-outage-2026-12-25",
       "category": "other",
-      "title": "PointClickCare nursing home records system coming back in phases",
+      "title": "PointClickCare nursing home records mostly back, some parts still returning",
       "started_at": "2026-12-25T10:00:00Z",
       "status": "ongoing",
-      "impact": "US and Canadian nursing homes lost digital records, medicine tracking and pharmacy links. One report says access was back for many customers late Dec 26 US time, with other parts still returning. No full restore time given.",
-      "stated_cause": "The company confirmed on Dec 26 that this is a security incident. It has not said how it happened or whether resident data was reached.",
+      "impact": "US and Canadian nursing homes lost digital records, medicine tracking and pharmacy links on Christmas Day. Access was restored for many customers on Dec 26, with some environments and partner links still returning.",
+      "stated_cause": "PointClickCare confirmed a security incident on Dec 26. It has not said how it happened, who did it, or whether resident data was reached.",
       "confirmed": true,
       "sources": [
         {
-          "name": "The Next Web",
-          "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
+          "name": "PointClickCare status page",
+          "url": "https://status.pointclickcare.com/"
         },
         {
-          "name": "Arageek",
-          "url": "https://www.arageek.com/en/pointclickcare-confirms-security-incident-behind-christmas-outage-at-nursing-homes"
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
         },
         {
           "name": "PlayCISO",
@@ -58,8 +82,8 @@
       "title": "Ivanti cloud help-desk still offline; no restore date",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All Ivanti ITSM cloud sites have been suspended since Dec 21. Customers are told to treat shared passwords as stolen. Hundreds of customers reported attempted break-ins. I found no restore date.",
-      "stated_cause": "Ivanti says attackers used automated AI tools, including ARTEX, to abuse normal features and reach a database of saved logins. Ivanti does not believe a new software flaw was used. Microsoft tracks follow-on activity as Storm-3429.",
+      "impact": "All Ivanti ITSM cloud sites have been suspended since Dec 21. Customers are told to treat shared passwords as stolen. I found no restore date and no newer update this run.",
+      "stated_cause": "Ivanti says attackers used automated AI tools, including ARTEX, to abuse normal features and reach a database of saved logins. It does not believe a new software flaw was used. Microsoft tracks follow-on activity as Storm-3429.",
       "confirmed": true,
       "sources": [
         {
@@ -82,7 +106,7 @@
       "title": "Orlando Health says attack contained; systems not fully back",
       "started_at": "2026-12-20T23:00:00Z",
       "status": "ongoing",
-      "impact": "Systems offline since Dec 20. Staff use paper records. Some MyChart features are back. Restoring may take days to weeks. Three class-action suits filed. No newer update found this run.",
+      "impact": "Systems have been offline since Dec 20. Staff use paper records. Some MyChart features are back. Full restore may take days to weeks. No newer update found this run.",
       "stated_cause": "Orlando Health names Artex, an AI hacking tool, as what it is defending against. It has not said how attackers got in. The tool's exact role is not confirmed.",
       "confirmed": true,
       "sources": [
@@ -101,26 +125,18 @@
       ]
     },
     {
-      "id": "coinbase-christmas-exploit-2026-12-25",
-      "category": "markets",
-      "title": "Coinbase says hackers used a bug to take company cash on Christmas Day",
-      "started_at": "2026-12-25T00:00:00Z",
-      "status": "resolved",
-      "impact": "Coinbase says a small amount of its own cash was taken and customer funds were safe. Blockchain trackers link 80 to 86 million dollars in withdrawals to the event. Coinbase has not confirmed that figure. Bitcoin price did not react.",
-      "stated_cause": "Coinbase says a deposit-processing bug was exploited and has been fixed. Nobody has been named. No official source links this to the other incidents.",
-      "confirmed": true,
+      "id": "caixa-geral-depositos-incident-2026-12",
+      "category": "banking",
+      "title": "Portugal's largest bank reportedly paused online and app banking",
+      "started_at": "2026-12-26T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Caixa Geral de Depositos reportedly suspended its website and mobile app. Cards and ATMs reportedly still work. Current status is unclear.",
+      "stated_cause": "The bank reportedly cited a cybersecurity incident. Only a weekly recap mentions it, so this is unconfirmed. Cause and attacker are unknown.",
+      "confirmed": false,
       "sources": [
         {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-        },
-        {
-          "name": "Fox Business",
-          "url": "https://www.foxbusiness.com/technology/hackers-exploit-coinbase-platform-bug-steal-small-amount-corporate-cash-exchange-says"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-christmas-day-hack-225126772.html"
+          "name": "Cyber Sec Guru weekly recap",
+          "url": "https://thecybersecguru.com/recap/the-cyber-sec-guru-weekly-recap-december-27-2026/"
         }
       ]
     },
@@ -130,29 +146,13 @@
       "title": "Vodafone UK says an outsider reached limited customer data",
       "started_at": "2026-12-22T00:00:00Z",
       "status": "ongoing",
-      "impact": "Vodafone says limited details about some customers were seen, reportedly fewer than 25,000 people. It emailed those customers on Dec 27 and told UK regulators. No network outage reported.",
-      "stated_cause": "An unauthorized third party got into parts of its systems on Dec 22. Vodafone took them offline. How it happened and who did it are unknown. I found only one article, so this is unconfirmed.",
+      "impact": "Reportedly fewer than 25,000 customers had limited details seen. Vodafone emailed them on Dec 27. No network outage reported.",
+      "stated_cause": "An unauthorized third party got into parts of its systems on Dec 22. How and who are unknown. Only one article found, so this is unconfirmed.",
       "confirmed": false,
       "sources": [
         {
           "name": "IJR News",
           "url": "https://ijr.com/discover/tech-2026-12-27-vodafone-confirms-breach-affecting-fewer-25000-customers-bec5d97a"
-        }
-      ]
-    },
-    {
-      "id": "caixa-geral-depositos-incident-2026-12",
-      "category": "banking",
-      "title": "Portugal's largest bank reportedly paused online and app banking",
-      "started_at": "2026-12-26T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Caixa Geral de Depositos reportedly suspended its website and mobile app. Cards and ATMs reportedly still work. Start date and current status are unclear.",
-      "stated_cause": "The bank reportedly cited a cybersecurity incident and said it saw no sign of account or data harm. Only a weekly recap mentions it, so this is unconfirmed.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Cyber Sec Guru weekly recap",
-          "url": "https://thecybersecguru.com/recap/the-cyber-sec-guru-weekly-recap-december-27-2026/"
         }
       ]
     },
@@ -163,7 +163,7 @@
       "started_at": "2026-12-20T00:00:00Z",
       "status": "ongoing",
       "impact": "Names, addresses, emails, phone numbers and account numbers of some internet and TV customers may be exposed. Rogers says cards, birth dates and passwords were not. No network outage seen.",
-      "stated_cause": "Rogers found the access on Dec 20 and told police. It has not said who did it or how. No tool or group named. No new update found this run.",
+      "stated_cause": "Rogers found the access on Dec 20 and told police. It has not said who did it or how. No newer update found this run.",
       "confirmed": true,
       "sources": [
         {
@@ -181,13 +181,33 @@
       ]
     },
     {
+      "id": "coinbase-christmas-exploit-2026-12-25",
+      "category": "markets",
+      "title": "Coinbase says a bug let hackers take company cash on Christmas Day",
+      "started_at": "2026-12-25T00:00:00Z",
+      "status": "resolved",
+      "impact": "Coinbase says a small amount of its own cash was taken and customer funds were safe. Trackers link 80 to 86 million dollars in withdrawals, which Coinbase has not confirmed. Bitcoin price did not react.",
+      "stated_cause": "Coinbase says a deposit-processing bug was exploited and has been fixed. Nobody has been named. No official source links this to the other incidents.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/technology/hackers-exploit-coinbase-platform-bug-steal-small-amount-corporate-cash-exchange-says"
+        }
+      ]
+    },
+    {
       "id": "market-price-check-2026-12-27",
       "category": "markets",
       "title": "No crypto crash: Bitcoin about 49,500, steady",
       "started_at": "2026-12-26T00:00:00Z",
       "status": "ongoing",
       "impact": "Bitcoin trades near 49,200 to 49,900 across sites. 24-hour moves range from down 1.4 to up 1.75 percent. It is up about 6 percent on the week. US stocks are closed for the weekend. I found no exchange halts.",
-      "stated_cause": "Normal trading. Down about 61 percent from the Oct 2025 high, but no sudden move this week.",
+      "stated_cause": "Normal trading. Still about 61 percent below the Oct 2025 high, but no sudden move this week.",
       "confirmed": true,
       "sources": [
         {
@@ -212,9 +232,9 @@
       "id": "faa-status-2026-12-27",
       "category": "aviation",
       "title": "FAA feed shows routine delay programs, no system failure",
-      "started_at": "2026-12-27T19:35:36Z",
+      "started_at": "2026-12-27T23:40:53Z",
       "status": "ongoing",
-      "impact": "The feed lists one ground stop at Aspen for airspace volume. It lists delay programs at SFO (low clouds) and busy resort and Florida airports. Nothing points to a national system problem.",
+      "impact": "Ground delay programs at San Diego (volume) and SFO (low clouds). Volume delays at Florida airports and Aspen. No national system problem or ground stop listed.",
       "stated_cause": "Weather and heavy holiday traffic.",
       "confirmed": true,
       "sources": [
@@ -227,10 +247,10 @@
     {
       "id": "cloud-status-check-2026-12-27",
       "category": "cloud",
-      "title": "Big cloud status pages show no new outages",
-      "started_at": "2026-12-27T19:36:00Z",
+      "title": "Big cloud status pages show no new outages; Cloudflare shows a small degraded flag",
+      "started_at": "2026-12-27T23:38:46Z",
       "status": "ongoing",
-      "impact": "Azure lists no incidents. Cloudflare still shows its sites-and-services group as degraded, last changed Dec 26 at 22:28 UTC, with no details seen. AWS shows only old Middle East items. Google Cloud shows only an October incident.",
+      "impact": "Azure lists no incidents. Google Cloud and AWS show only old items. Cloudflare's sites-and-services group shows degraded performance, updated at 23:38 UTC, with no details seen.",
       "stated_cause": "No cause given for the Cloudflare status. Nothing on these pages links them to the security incidents above.",
       "confirmed": true,
       "sources": [
@@ -247,42 +267,26 @@
           "url": "https://azure.status.microsoft/en-us/status/"
         }
       ]
-    },
-    {
-      "id": "cisa-kev-additions-2026-12-23",
-      "category": "cisa",
-      "title": "CISA adds four actively exploited flaws to its catalog",
-      "started_at": "2026-12-23T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Two Six Apart Movable Type flaws and two Quantum CatDV Server flaws were added. This is routine. No emergency directive in the feed and nothing newer since Dec 23.",
-      "stated_cause": "CISA says it has evidence of active exploitation. Attackers are not named.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CISA alert",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-        }
-      ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Ivanti and Orlando Health both name ARTEX, an AI hacking tool that anyone can download, so a shared tool does not show one attacker. Blackboard and PointClickCare say only 'security incident' and name no cause. Coinbase blames a deposit bug. No official source links these incidents.",
-    "would_change_my_mind": "An official statement blaming the same attacker or the same company for Blackboard, PointClickCare and the others, or several more big systems failing at the same moment, would make me think they are connected."
+    "reasoning": "Ivanti and Orlando Health both name the AI hacking tool ARTEX. Blackboard, PointClickCare and Springer Nature only say 'security incident' and have not said how it started. No official source links any of them, and Coinbase blames a software bug.",
+    "would_change_my_mind": "An official statement that Blackboard, Springer Nature or PointClickCare were hit by the same attacker or tool, or big systems like banks or airlines failing at the same time."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Level is unchanged from the last run. Some systems are coming back and no official source links the incidents."
+    "reason": "Level is unchanged and the new Springer Nature outage does not show a link to the others."
   },
-  "prep_note": "If you use Blackboard, PointClickCare or Ivanti, watch the company's own status page and keep paper or offline backups handy. Change passwords shared with Ivanti. Be wary of emails about these incidents, since scammers use them. Rogers and Vodafone customers should watch for odd calls or texts.",
+  "prep_note": "If you use Blackboard, Springer Nature or PointClickCare, plan for more downtime. Save key course files, papers and records offline now. Use your own organization's updates, and be wary of emails asking you to log in or pay. If you use Ivanti ITSM cloud, change any shared passwords. Keep paper backups for care and medicine records.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 146457,
-    "output": 8144,
+    "input": 146641,
+    "output": 6328,
     "searches": 6,
-    "cost_usd": 0.4344
+    "cost_usd": 0.4166
   },
   "source_health": [
     {
@@ -294,10 +298,6 @@
       "ok": true
     },
     {
-      "name": "Cloudflare status",
-      "ok": true
-    },
-    {
       "name": "CISA advisories (RSS)",
       "ok": true
     },
@@ -306,12 +306,16 @@
       "ok": true
     },
     {
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
       "name": "AWS Health (RSS)",
       "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-27T19:36:19.050Z",
+    "at": "2026-12-27T23:41:02.806Z",
     "reason": "new confirmed event at orange"
   }
 }
