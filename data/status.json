@@ -1,30 +1,54 @@
 {
-  "generated_at": "2026-12-27T07:00:50.014Z",
+  "generated_at": "2026-12-27T14:25:05.746Z",
   "level": "orange",
-  "level_changed_from_last_run": true,
-  "summary": "Blackboard, a school learning platform, has been offline worldwide since Dec 26, and schools say it will stay down until at least Sunday. Ivanti and Orlando Health both say they were hit by the same AI hacking tool, ARTEX. Bitcoin is steady near 49,300, and no flight ground stops are listed.",
+  "level_changed_from_last_run": false,
+  "summary": "Blackboard (school software) and PointClickCare (nursing home records) are both still offline after their companies reported security incidents. Neither has said what happened. Ivanti and Orlando Health both name the same hacking tool, ARTEX. Bitcoin is steady near 49,300, and flights look normal.",
   "events": [
     {
-      "id": "blackboard-lms-global-outage-2026-12-26",
-      "category": "cloud",
-      "title": "Blackboard learning platform offline worldwide after a security incident",
-      "started_at": "2026-12-26T09:47:00Z",
+      "id": "pointclickcare-ehr-outage-2026-12-25",
+      "category": "other",
+      "title": "PointClickCare nursing home records system offline since Christmas Day",
+      "started_at": "2026-12-25T10:00:00Z",
       "status": "ongoing",
-      "impact": "Blackboard turned off its LMS worldwide. Schools in the US, Belgium and Hong Kong lost course access. Over 980 schools in 70 countries use it. It says an isolated subset of customers was hit. Restore expected no sooner than Sunday.",
-      "stated_cause": "Blackboard calls it a security incident and has not said what happened. It has not used the words cyberattack or breach. Its status page lists a major global outage. No restore time given.",
+      "impact": "US and Canadian nursing homes lost digital health records, medicine tracking and pharmacy links. 31 of 34 services were down. The main platform was still down late Dec 26. No restore time given.",
+      "stated_cause": "The company says it found suspicious activity and took the system offline. It has not called it a cyberattack, named a cause, or said if resident data was reached.",
       "confirmed": true,
       "sources": [
         {
-          "name": "BreachNews",
-          "url": "https://breachnews.com/cyber-attacks/blackboard-lms-offline-worldwide-security-incident/"
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
         },
+        {
+          "name": "TMCnet Insight",
+          "url": "https://insight.tmcnet.com/insight/nursing-home-ehr-outage-at-pointclickcare-exceeds-26-hours-3c863d"
+        },
+        {
+          "name": "Arageek",
+          "url": "https://www.arageek.com/en/pointclickcare-confirms-security-incident-behind-christmas-outage-at-nursing-homes"
+        }
+      ]
+    },
+    {
+      "id": "blackboard-lms-global-outage-2026-12-26",
+      "category": "cloud",
+      "title": "Blackboard learning platform still offline worldwide after a security incident",
+      "started_at": "2026-12-26T09:47:00Z",
+      "status": "ongoing",
+      "impact": "Blackboard turned off its LMS worldwide. Schools in several countries lost course access. Over 980 schools in 70 countries use it. Blackboard said restore needs at least 24 more hours from Saturday afternoon US time.",
+      "stated_cause": "Blackboard says it took the system offline as a precaution and has made progress fixing the security issue. It has not said what happened or if data was taken.",
+      "confirmed": true,
+      "sources": [
         {
           "name": "WJAR / CCRI notice",
           "url": "https://turnto10.com/news/local/ccri-says-blackboard-learn-down-due-to-security-incident"
         },
         {
-          "name": "ShiftDelete",
-          "url": "https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident"
+          "name": "Drake University",
+          "url": "https://news.drake.edu/2026/12/26/blackboard-lms-outage-12-26-26/"
+        },
+        {
+          "name": "StatusGator (Blackboard status page)",
+          "url": "https://statusgator.com/services/blackboard"
         }
       ]
     },
@@ -34,21 +58,21 @@
       "title": "Ivanti cloud help-desk still offline; no restore date",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All Ivanti ITSM cloud sites have been suspended since Dec 21. Customers must treat shared passwords as stolen. Ivanti says it cannot switch to backup systems. Hundreds of customers reported attempted break-ins.",
-      "stated_cause": "Ivanti says attackers used automated AI tools, including ARTEX, to abuse normal features and reach a login database. Microsoft tracks follow-on activity as Storm-3429. No restore date.",
+      "impact": "All Ivanti ITSM cloud sites have been suspended since Dec 21. Customers are told to treat shared passwords as stolen. Hundreds of customers reported attempted break-ins. No restore date as of the Dec 24 update.",
+      "stated_cause": "Ivanti says attackers used automated AI tools, including ARTEX, to abuse normal features and reach a database of saved logins. Microsoft ties follow-on activity to a group it calls Storm-3429.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "CyberScoop",
-          "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
-        },
         {
           "name": "CSO Online",
           "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
         },
         {
-          "name": "TechTarget",
-          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
+          "name": "Infosecurity Magazine",
+          "url": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/"
+        },
+        {
+          "name": "Rescana",
+          "url": "https://www.rescana.com/post/ivanti-cloud-itsm-storm-3429-artex-entra-id-credential-abuse-rotate-secrets-now"
         }
       ]
     },
@@ -58,8 +82,8 @@
       "title": "Orlando Health says attack contained; systems not fully back",
       "started_at": "2026-12-20T23:00:00Z",
       "status": "ongoing",
-      "impact": "Systems offline since Dec 20. Some MyChart features are back. Patients are told to keep appointments unless contacted. Three class-action suits filed. No full restore date.",
-      "stated_cause": "Orlando Health names Artex, an AI-enabled hacking tool it says affects groups worldwide. It has not said how attackers got in or whether data was taken.",
+      "impact": "Systems offline since Dec 20. Staff use paper records. Some MyChart features are back. Cafeteria payments work again. Restoring may take days to weeks. Three class-action suits filed.",
+      "stated_cause": "Orlando Health names Artex, an AI hacking tool. It has not said how attackers got in. A lawsuit claims an extortion group listed it as a victim in November. That is unconfirmed.",
       "confirmed": true,
       "sources": [
         {
@@ -71,8 +95,8 @@
           "url": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422"
         },
         {
-          "name": "ClickOrlando",
-          "url": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/"
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
         }
       ]
     },
@@ -82,8 +106,8 @@
       "title": "Rogers says a third party got into an internal customer system",
       "started_at": "2026-12-20T00:00:00Z",
       "status": "ongoing",
-      "impact": "Names, addresses, emails, phone numbers and account numbers of some internet and TV customers in Ontario, New Brunswick and Newfoundland may be exposed. Rogers says cards, birth dates and passwords were not. No network outage seen.",
-      "stated_cause": "Rogers found the access on Dec 20 through monitoring and told police. It has not said who did it or how. No tool or group has been named.",
+      "impact": "Names, addresses, emails, phone numbers and account numbers of some internet and TV customers may be exposed. Rogers says cards, birth dates and passwords were not. No network outage seen.",
+      "stated_cause": "Rogers found the access on Dec 20 through monitoring and told police. It has not said who did it or how. No tool or group has been named. No new update found this run.",
       "confirmed": true,
       "sources": [
         {
@@ -106,7 +130,7 @@
       "title": "Rajasthan, India: government sites coming back in phases",
       "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "As of the last check, over 100 state sites were down and over 300 of about 700 services were back. I did not get a newer update this run.",
+      "impact": "At the last check, over 100 state sites were down and over 300 of about 700 services were back. No newer update found this run.",
       "stated_cause": "The state cites a suspected ransomware attempt and says it was foiled with no data lost. No attacker named. Details are from the prior run.",
       "confirmed": true,
       "sources": [
@@ -126,7 +150,7 @@
       "title": "Ukraine: all-day power cuts across most regions on Dec 27",
       "started_at": "2026-12-26T00:00:00Z",
       "status": "ongoing",
-      "impact": "Hourly outage schedules run around the clock for all users in most regions. A Russian strike left Dnipro and nearby areas without power. Over 50,000 homes lost power in Zaporizhzhia.",
+      "impact": "Hourly outage schedules run around the clock in most regions. A Russian strike left Dnipro and nearby areas without power. Over 50,000 homes lost power in Zaporizhzhia. Details are from the prior run.",
       "stated_cause": "Ukrenergo and Ukrainian media link the outages to Russian attacks on energy sites. This is a long-running war pattern.",
       "confirmed": true,
       "sources": [
@@ -146,7 +170,7 @@
       "title": "No crypto crash: Bitcoin about 49,300, steady",
       "started_at": "2026-12-26T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin trades near 48,900 to 50,000 across sites. 24-hour moves run from down 1.4 to up 0.6 percent. It is up about 5 to 6 percent on the week. US stocks are closed for the weekend. I found no exchange halts.",
+      "impact": "Bitcoin trades near 49,200 to 49,700 across sites. 24-hour moves range from down 1.4 to up 1.75 percent. It is up about 6 percent on the week. US stocks are closed for the weekend. I found no exchange halts.",
       "stated_cause": "Normal trading. Down about 61 percent from the Oct 2025 high, but no sudden move this week.",
       "confirmed": true,
       "sources": [
@@ -171,11 +195,11 @@
     {
       "id": "faa-status-2026-12-27",
       "category": "aviation",
-      "title": "FAA feed shows no delays or ground stops",
-      "started_at": "2026-12-27T06:59:00Z",
+      "title": "FAA feed shows routine delay programs, no system failure",
+      "started_at": "2026-12-27T14:23:48Z",
       "status": "ongoing",
-      "impact": "At 06:59 UTC the feed lists only airport closure notices. These are routine, such as limits on private jets at LAX, SAN and LAS and military aircraft at HNL. No ground stops or delay programs.",
-      "stated_cause": "None needed. Nothing points to a system failure.",
+      "impact": "The feed lists ground delay programs at SFO (low clouds) and busy resort airports such as ASE, EGE and HDN. It also lists airspace volume programs. The feed was cut off, so I could not see all of it.",
+      "stated_cause": "Weather and high traffic during the holiday week. Nothing points to a system failure.",
       "confirmed": true,
       "sources": [
         {
@@ -188,10 +212,10 @@
       "id": "cloud-status-check-2026-12-27",
       "category": "cloud",
       "title": "Big cloud status pages show no new outages",
-      "started_at": "2026-12-27T06:00:00Z",
+      "started_at": "2026-12-27T14:00:00Z",
       "status": "ongoing",
-      "impact": "Azure lists no incidents. Cloudflare shows its sites-and-services group as degraded, last changed Dec 26 at 22:28 UTC, with no details seen. AWS shows only old Middle East items. Google Cloud shows only an October incident.",
-      "stated_cause": "No cause given for the Cloudflare status. Nothing on these pages links them to the cyber incidents above.",
+      "impact": "Azure lists no incidents. Cloudflare still shows its sites-and-services group as degraded, last changed Dec 26 at 22:28 UTC, with no details seen. AWS shows only old Middle East items. Google Cloud shows only an October incident.",
+      "stated_cause": "No cause given for the Cloudflare status. Nothing on these pages links them to the security incidents above.",
       "confirmed": true,
       "sources": [
         {
@@ -228,37 +252,29 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Ivanti and Orlando Health both name the same AI hacking tool, ARTEX. Blackboard says only that it had a security incident and gives no cause. Rogers says a third party got into one internal system. No official source links Blackboard or Rogers to ARTEX.",
-    "would_change_my_mind": "An official statement from Blackboard, Rogers or a government agency naming ARTEX or the same attacker would make me think they are connected."
+    "reasoning": "Ivanti and Orlando Health both name ARTEX, a free AI hacking tool that many groups can use. Blackboard and PointClickCare have not said what happened. No official source says one attacker or one company is behind them all.",
+    "would_change_my_mind": "An official statement blaming the same attacker or company for Blackboard, PointClickCare and the others, or several big systems failing at the same moment."
   },
   "alert": {
-    "send": true,
-    "headline": "Blackboard offline worldwide; two other attacks name the same AI tool",
-    "reason": "A major school platform is down globally, and two other confirmed attacks name ARTEX. No official link to Blackboard yet, so this is a watch item."
+    "send": false,
+    "headline": "",
+    "reason": "Level is unchanged. The new item, PointClickCare, has no official link to the others and no sign of wider failure."
   },
-  "prep_note": "If you use Blackboard, check your school's help page and do not click password-reset links in emails or texts. If you use Ivanti ITSM cloud, change any shared passwords now. Watch for scam messages that mention these outages. No action needed for banking, flights or crypto.",
+  "prep_note": "Schools: check your school email for Blackboard news and keep offline copies of key work. Nursing home families: ask the home how it is tracking medicines on paper. Ivanti ITSM customers: change shared passwords. Rogers customers: watch for scam calls and emails. No other action is needed.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 79840,
-    "output": 5705,
+    "input": 142349,
+    "output": 6816,
     "searches": 6,
-    "cost_usd": 0.2767
+    "cost_usd": 0.4129
   },
   "source_health": [
-    {
-      "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "AWS Health (RSS)",
-      "ok": true
-    },
     {
       "name": "FAA NAS status",
       "ok": true
     },
     {
-      "name": "Cloudflare status",
+      "name": "Google Cloud incidents",
       "ok": true
     },
     {
@@ -266,12 +282,20 @@
       "ok": true
     },
     {
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
       "name": "CISA advisories (RSS)",
+      "ok": true
+    },
+    {
+      "name": "AWS Health (RSS)",
       "ok": true
     }
   ],
-  "alert_held": {
-    "at": "2026-12-27T07:00:12.246Z",
+  "alert_sent": {
+    "at": "2026-12-27T14:24:19.269Z",
     "reason": "level ORANGE"
   }
 }

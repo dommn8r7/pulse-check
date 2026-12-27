@@ -150,9 +150,12 @@
     "ukraine-power-cuts-2026-12-26",
     "market-price-check-2026-12-27",
     "faa-status-2026-12-27",
-    "cloud-status-check-2026-12-27"
+    "cloud-status-check-2026-12-27",
+    "pointclickcare-ehr-outage-2026-12-25",
+    "blackboard-lms-global-outage-2026-12-26",
+    "rogers-cyber-incident-2026-12-26"
   ],
-  "last_alert_rank": -1,
+  "last_alert_rank": 2,
   "spend": {
     "2026-12-14": 0.6619,
     "2026-12-15": 0.2836,
@@ -167,7 +170,7 @@
     "2026-12-24": 1.1959,
     "2026-12-25": 1.5143,
     "2026-12-26": 1.1758,
-    "2026-12-27": 0.5592
+    "2026-12-27": 0.9721
   },
   "consecutive_failures": 0,
   "failure_alerted": false
