@@ -155,7 +155,12 @@
     "blackboard-lms-global-outage-2026-12-26",
     "rogers-cyber-incident-2026-12-26",
     "coinbase-christmas-exploit-2026-12-25",
-    "springer-nature-cyber-outage-2026-12-24"
+    "springer-nature-cyber-outage-2026-12-24",
+    "vodafone-uk-breach-2026-12-22",
+    "us-strike-cuba-2026-12-28",
+    "market-price-check-2026-12-28",
+    "faa-status-2026-12-28",
+    "cloud-status-check-2026-12-28"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -172,7 +177,7 @@
     "2026-12-25": 1.5143,
     "2026-12-26": 1.1758,
     "2026-12-27": 1.8231,
-    "2026-12-28": 0.4201
+    "2026-12-28": 0.7156
   },
   "consecutive_failures": 0,
   "failure_alerted": false
