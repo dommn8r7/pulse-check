@@ -1,50 +1,30 @@
 {
-  "generated_at": "2026-12-28T16:17:03.543Z",
+  "generated_at": "2026-12-29T00:57:54.085Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Several groups are still recovering from cyberattacks, and two of them name the same AI hacking tool, ARTEX. No official source says all of the incidents are linked. Blackboard is mostly back online. Bitcoin and US stocks are down a little, with no crash and no halts found.",
+  "summary": "Maybank Singapore's online banking attack is now confirmed, with S$227,000 taken from 138 customers. Singapore officials say recent breaches there used AI hacking tools including ARTEX, the same tool Ivanti and Orlando Health named. No crash in markets, no FAA ground stop, and big cloud services look normal.",
   "events": [
     {
-      "id": "blackboard-lms-global-outage-2026-12-26",
-      "category": "cloud",
-      "title": "Blackboard back for most schools; a small group still locked out",
-      "started_at": "2026-12-26T09:47:00Z",
+      "id": "singapore-banks-maybank-stanchart-2026-12-28",
+      "category": "banking",
+      "title": "Maybank Singapore online banking hit by cyberattack; web banking shut since Dec 25",
+      "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "Blackboard said at 8:35 AM ET today that all sites are restored except a small group of customers directly hit by the break-in. No date was given for that group. Some schools still report faults.",
-      "stated_cause": "Blackboard says someone got in through a single sign-on setting problem. Outside experts are still reviewing. No attacker has been named.",
+      "impact": "About 1,160 customers were affected. 138 lost a total of S$227,000 and Maybank says it will pay them back. Cards and ATMs work. Transfer limits were cut.",
+      "stated_cause": "Maybank calls it a cybersecurity incident and has not said how attackers got in. On Dec 27 Singapore police and the cyber agency said recent Singapore data breaches used AI tools including Artex. No report links that to Maybank yet.",
       "confirmed": true,
       "sources": [
         {
-          "name": "CASRAI",
-          "url": "https://casrai.org/news/blackboard-restored-except-breached-institutions-antwerp-tests-2026"
-        },
-        {
-          "name": "El-Balad",
-          "url": "https://el-balad.com/17080447"
-        },
-        {
-          "name": "Blackboard status page",
-          "url": "https://status.blackboard.com/"
-        }
-      ]
-    },
-    {
-      "id": "springer-nature-cyber-outage-2026-12-24",
-      "category": "other",
-      "title": "Springer Nature sites still offline; staged return expected this week",
-      "started_at": "2026-12-24T11:05:00Z",
-      "status": "ongoing",
-      "impact": "Nature, SpringerLink, BioMed Central and the paper-submission system were still down today. The company expects to bring access back in stages starting this week. Over 1,000 journals use the submission system.",
-      "stated_cause": "Springer Nature found a cybersecurity incident on Dec 24 and shut systems as a precaution. It sees no evidence research records were hit. It has not said how it happened or who did it.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Springer Nature notice",
-          "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+          "name": "The Edge Malaysia",
+          "url": "https://theedgemalaysia.com/node/831087"
         },
         {
           "name": "The Next Web",
-          "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+          "url": "https://thenextweb.com/news/maybank-singapore-cyberattack-customers-refund"
+        },
+        {
+          "name": "Yahoo News Singapore",
+          "url": "https://sg.news.yahoo.com/maybank-singapore-hit-cyberattack-unauthorised-151300010.html"
         }
       ]
     },
@@ -54,8 +34,8 @@
       "title": "Ivanti cloud help-desk service still off; no restore date",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All Ivanti commercial ITSM cloud sites have been suspended since Dec 21. Customers are told to treat shared passwords as stolen. Ivanti says no site will switch back on without a few days notice. Still no restore date.",
-      "stated_cause": "Ivanti says attackers used automated AI tools, including ARTEX, to misuse normal features and reach a database of saved logins. It does not report a new software flaw. Microsoft tracks follow-on activity as Storm-3429.",
+      "impact": "All Ivanti ITSM cloud sites have been suspended since Dec 21. Customers are told to change any passwords or keys they shared with the service. No restore date given.",
+      "stated_cause": "Ivanti says automated attacks using AI tools, including ARTEX, misused normal features and reached a database of saved logins. It does not report a new software flaw. Microsoft tracks follow-on activity as Storm-3429.",
       "confirmed": true,
       "sources": [
         {
@@ -63,12 +43,36 @@
           "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
         },
         {
-          "name": "TechTarget",
-          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
+          "name": "CSO Online",
+          "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
         },
         {
-          "name": "Riv-ERP",
-          "url": "https://riv-erp.com/en/ivanti-itsm-security-incident-december-2026/"
+          "name": "TechTarget",
+          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
+        }
+      ]
+    },
+    {
+      "id": "springer-nature-cyber-outage-2026-12-24",
+      "category": "other",
+      "title": "Springer Nature sites still offline; staged return expected this week",
+      "started_at": "2026-12-24T11:05:00Z",
+      "status": "ongoing",
+      "impact": "Nature, SpringerLink, BioMed Central and the paper-submission system still showed errors on Dec 28. The preprint site Research Square loads. Access should return in stages, with no date given.",
+      "stated_cause": "Springer Nature found a cybersecurity incident on Dec 24 and shut systems as a precaution. It sees no evidence research records were hit. It has not said how it happened or who did it.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Nature-still-offline-after-Springer-Nature-cyber-incident.1490159.0.html"
         }
       ]
     },
@@ -78,30 +82,66 @@
       "title": "Orlando Health still recovering from cyberattack",
       "started_at": "2026-12-20T23:00:00Z",
       "status": "ongoing",
-      "impact": "Systems have been down about a week and staff use paper records. On Dec 27 the system said it was working to bring back its Epic records system. Progress is steady.",
+      "impact": "Systems have been down about a week and staff use paper records. On Dec 27 the system said it was working to bring back its Epic records system. I found no newer update today.",
       "stated_cause": "Orlando Health says the disruption is from an ARTEX AI-powered attack. It has not said how attackers got in. The tool's exact role is not confirmed.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Constellation Research",
-          "url": "https://www.constellationr.com/insights/news/hospitals-hit-cyberattacks-outages-orlando-health-headliner"
-        },
-        {
           "name": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        },
+        {
+          "name": "Constellation Research",
+          "url": "https://www.constellationr.com/insights/news/hospitals-hit-cyberattacks-outages-orlando-health-headliner"
+        }
+      ]
+    },
+    {
+      "id": "frost-bank-online-outage-2026-12-27",
+      "category": "banking",
+      "title": "Frost Bank online and app banking down since Sunday evening",
+      "started_at": "2026-12-28T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Customers of the Texas bank cannot use the app, online banking or the website. They see a service unavailable message. Still down as of Monday afternoon UTC.",
+      "stated_cause": "Unknown. Frost says teams are working to restore access and has not given a cause. Some customers are asking about a cyberattack, but nobody has said that. Only one report seen.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/articles/frost-bank-outage-blocks-online-165322498.html"
+        }
+      ]
+    },
+    {
+      "id": "canadian-blood-services-cyber-2026-12-21",
+      "category": "other",
+      "title": "Canadian Blood Services online booking still offline after cyber incident",
+      "started_at": "2026-12-21T00:00:00Z",
+      "status": "ongoing",
+      "impact": "The online appointment system is off. Donor centres are open and the group asked donors on Monday to walk in this week.",
+      "stated_cause": "The group says it had a cybersecurity incident on Dec 21 and took several systems offline. How it happened and who did it were not given in what I saw.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Global News",
+          "url": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/"
         }
       ]
     },
     {
       "id": "univ-arizona-cyber-incident-2026-12-24",
       "category": "other",
-      "title": "University of Arizona turns off email, Wi-Fi and learning tools",
+      "title": "University of Arizona email, Wi-Fi and learning tools still down",
       "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "The school disabled all systems that need a NetID login, including Microsoft 365, Zoom, Box, Brightspace and campus Wi-Fi. A new update on winter classes was due today.",
-      "stated_cause": "The school calls it a major cybersecurity incident and shut systems as a precaution. How it happened and who did it are unknown. Only one source found, so unconfirmed.",
+      "impact": "Systems that need a NetID login are still down, including email, Zoom, Box, Brightspace and campus Wi-Fi. Winter session classes will be briefly delayed.",
+      "stated_cause": "The school calls it a cybersecurity incident. How it happened and who did it are unknown. Only low-profile sites report it, so I list it as unconfirmed.",
       "confirmed": false,
       "sources": [
+        {
+          "name": "GoKawiil",
+          "url": "https://gokawiil.com/article/383783"
+        },
         {
           "name": "TechNewsReel",
           "url": "https://technewsreel.com/software-and-development/university-of-arizona-shuts-down-core-systems-after-cyberattack"
@@ -109,89 +149,33 @@
       ]
     },
     {
-      "id": "singapore-banks-maybank-stanchart-2026-12-28",
-      "category": "banking",
-      "title": "Maybank Singapore cyberattack; StanChart app login problems",
-      "started_at": "2026-12-27T00:00:00Z",
-      "status": "ongoing",
-      "impact": "One report says Maybank Singapore lost S$227,000 to unauthorised transfers on Sunday. Some Standard Chartered customers in Singapore had app login trouble today, with over 137 outage-site reports.",
-      "stated_cause": "Maybank reported a cyberattack on its online banking. StanChart has not given a cause for today. It suspended online banking in Asia and Africa earlier in December over attempted attacks.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "Longbridge (The Business Times)",
-          "url": "https://longbridge.com/en/news/309855449"
-        }
-      ]
-    },
-    {
-      "id": "vodafone-uk-breach-2026-12-22",
-      "category": "telecom",
-      "title": "Vodafone UK confirms outsider reached some customer data",
-      "started_at": "2026-12-22T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Vodafone says an outsider got limited customer information and it told affected customers. Some banking details were reportedly exposed. Phone and data services were not affected. I found no new update today.",
-      "stated_cause": "Vodafone found unauthorised access on Dec 22 and took systems offline. How it happened and who did it are unknown.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
-        },
-        {
-          "name": "Communications Today",
-          "url": "https://communicationstoday.co.in/vodafone-says-it-was-hit-by-cyberattack-before-christmas"
-        }
-      ]
-    },
-    {
-      "id": "rogers-cyber-incident-2026-12-26",
-      "category": "telecom",
-      "title": "Rogers says a third party got into an internal customer system",
-      "started_at": "2026-12-20T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Names, addresses, emails, phone numbers and account numbers of some internet and TV customers may be exposed. Rogers says cards, birth dates and passwords were not. No network outage seen.",
-      "stated_cause": "Rogers found the access on Dec 20 and told police. It has not said who did it or how.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Global News",
-          "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
-        }
-      ]
-    },
-    {
       "id": "us-strike-cuba-2026-12-28",
       "category": "geopolitical",
-      "title": "US says it struck a Cuban shipyard; stocks dip",
+      "title": "US strike on Cuba; stocks dip but recover",
       "started_at": "2026-12-28T12:00:00Z",
       "status": "ongoing",
-      "impact": "The President said the US hit a naval shipyard in Havana that makes attack drones. US stocks slipped on the news. No link to any outage or cyber incident has been reported.",
-      "stated_cause": "A US military strike, per the US President as reported by market news. Details of damage are not verified here.",
+      "impact": "Markets slipped on news of the US strike on Cuba's drone and missile program, plus chip export worries. No link to any outage or cyber incident has been reported.",
+      "stated_cause": "A US military strike, per the US President as reported by market news. Damage details are not verified here.",
       "confirmed": true,
       "sources": [
         {
           "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
         },
         {
-          "name": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/28/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-13/"
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-28-2026-cuba-strike-and-chip-bill-send-dow-and-nasdaq-lower/"
         }
       ]
     },
     {
       "id": "market-price-check-2026-12-28",
       "category": "markets",
-      "title": "No crash: Bitcoin about 48,200 to 48,600; US stocks down under 1 percent",
+      "title": "No crash: Bitcoin about 48,400 to 48,600; US stocks closed down under 0.4 percent",
       "started_at": "2026-12-28T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin is near 48,600 on Coinbase and Coinglass, down 1 to 3.5 percent in 24 hours, but up about 6 to 9 percent on the week. US stocks are down 0.3 to 0.7 percent. No exchange halts found.",
-      "stated_cause": "Normal trading. Reports tie the stock dip to the Cuba strike and chip-export news. Crypto sentiment gauge shows extreme fear, but there is no sudden move.",
+      "impact": "Bitcoin is down 1 to 3.5 percent in 24 hours but up about 6 to 9 percent on the week. S&P 500 closed down 0.16 percent, Dow down 0.11 percent, Nasdaq down 0.38 percent. I saw no exchange halts.",
+      "stated_cause": "Normal trading. Reports tie the dip to the Cuba strike and chip export rules. Crypto fear gauge reads extreme fear, but the daily move is small.",
       "confirmed": true,
       "sources": [
         {
@@ -204,18 +188,18 @@
         },
         {
           "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
         }
       ]
     },
     {
-      "id": "faa-status-2026-12-28",
+      "id": "faa-status-2026-12-29",
       "category": "aviation",
       "title": "FAA feed shows only weather and crowding delays",
-      "started_at": "2026-12-28T16:15:46Z",
+      "started_at": "2026-12-29T00:56:14Z",
       "status": "ongoing",
-      "impact": "At 16:15 UTC, ground delays were listed at San Francisco (wind) and a few resort airports (volume). No national ground stop or system failure was listed.",
-      "stated_cause": "Wind and busy airspace. No system problem reported.",
+      "impact": "At 00:56 UTC, ground delays were listed at San Francisco and Newark (wind), San Diego (volume) and Montreal (snow). No national ground stop or system failure was listed.",
+      "stated_cause": "Wind, snow and busy airspace. No system problem reported.",
       "confirmed": true,
       "sources": [
         {
@@ -225,12 +209,12 @@
       ]
     },
     {
-      "id": "cloud-status-check-2026-12-28",
+      "id": "cloud-status-check-2026-12-29",
       "category": "cloud",
-      "title": "Big cloud pages quiet; small AWS issue fixed; Cloudflare shows degraded flag",
-      "started_at": "2026-12-28T05:05:00Z",
+      "title": "Big cloud pages quiet; Cloudflare shows a degraded flag",
+      "started_at": "2026-12-28T00:30:00Z",
       "status": "ongoing",
-      "impact": "AWS had a small Amazon Connect metrics issue in Frankfurt, now fixed. Azure lists no incidents. Cloudflare's sites-and-services group shows degraded performance, updated 15:35 UTC, with no details seen.",
+      "impact": "AWS had a small Amazon Connect metrics issue in Frankfurt, now fixed. Azure lists no incidents. Cloudflare's sites-and-services group shows degraded performance since 18:25 UTC Dec 28, with no details seen.",
       "stated_cause": "AWS says a problem in an event-processing part caused it. No cause given for Cloudflare. Nothing on these pages links them to the cyber incidents.",
       "confirmed": true,
       "sources": [
@@ -247,36 +231,44 @@
           "url": "https://azure.status.microsoft/en-us/status/"
         }
       ]
+    },
+    {
+      "id": "cisa-kev-additions-2026-12-28",
+      "category": "cisa",
+      "title": "CISA adds three exploited flaws to its watch list",
+      "started_at": "2026-12-28T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Flaws in Movable Type, SonicWall SMA1000 and Rocket Terminal Emulator are being used by attackers. Agencies and others should install fixes. This is a routine update, not an emergency order.",
+      "stated_cause": "CISA reports active exploitation of these software flaws. It names no attacker and links them to no outage.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        }
+      ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Ivanti says attackers used the AI tool ARTEX, and Orlando Health says the same tool is behind its attack. Blackboard, Springer Nature, Vodafone and Rogers have not said how they were hit, and no official source links them. Ivanti and Orlando Health are only linked by the tool name.",
-    "would_change_my_mind": "An official statement blaming the same attacker or company for Blackboard, Springer Nature or the telecom breaches, or several large systems failing at the same moment, would make me think they are connected."
+    "reasoning": "Ivanti and Orlando Health both name the AI hacking tool ARTEX, and Singapore officials say recent Singapore breaches used it too. But ARTEX has been public since July, so many different attackers could use it. Springer Nature, Arizona and Frost Bank have no stated cause, and no official source links them.",
+    "would_change_my_mind": "An official statement tying Springer Nature, Maybank or the others to the same attacker or the same company, or several big systems failing at the same moment, would make me think they are connected."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No new confirmed widespread failure. Most items are ongoing recoveries, and markets, flights and big cloud services look normal."
+    "reason": "Level is unchanged and no new official link between incidents was found. No critical national system is down."
   },
-  "prep_note": "If you use Ivanti cloud help desk, change any passwords or keys you shared with it. Watch for fake emails that claim to be from Blackboard, Springer Nature, Vodafone or Rogers. Keep paper or offline copies of key records. Check bank accounts for odd transfers.",
+  "prep_note": "If your group uses Ivanti ITSM cloud, change any passwords or keys shared with it. Maybank Singapore customers should check statements and ignore calls or texts asking for codes. Researchers can expect delays at Nature and Springer sites. Keep a backup way to pay if your bank app is down.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 84978,
-    "output": 6556,
+    "input": 83368,
+    "output": 7199,
     "searches": 6,
-    "cost_usd": 0.2955
+    "cost_usd": 0.2987
   },
   "source_health": [
-    {
-      "name": "Azure status (RSS)",
-      "ok": true
-    },
-    {
-      "name": "AWS Health (RSS)",
-      "ok": true
-    },
     {
       "name": "Google Cloud incidents",
       "ok": true
@@ -292,10 +284,18 @@
     {
       "name": "CISA advisories (RSS)",
       "ok": true
+    },
+    {
+      "name": "Azure status (RSS)",
+      "ok": true
+    },
+    {
+      "name": "AWS Health (RSS)",
+      "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-28T16:16:18.215Z",
+    "at": "2026-12-29T00:57:07.884Z",
     "reason": "new confirmed event at orange"
   }
 }

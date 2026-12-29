@@ -160,11 +160,15 @@
     "us-strike-cuba-2026-12-28",
     "market-price-check-2026-12-28",
     "faa-status-2026-12-28",
-    "cloud-status-check-2026-12-28"
+    "cloud-status-check-2026-12-28",
+    "singapore-banks-maybank-stanchart-2026-12-28",
+    "canadian-blood-services-cyber-2026-12-21",
+    "faa-status-2026-12-29",
+    "cloud-status-check-2026-12-29",
+    "cisa-kev-additions-2026-12-28"
   ],
   "last_alert_rank": 2,
   "spend": {
-    "2026-12-15": 0.2836,
     "2026-12-16": 0.8042,
     "2026-12-17": 1.4771,
     "2026-12-18": 1.2597,
@@ -177,7 +181,8 @@
     "2026-12-25": 1.5143,
     "2026-12-26": 1.1758,
     "2026-12-27": 1.8231,
-    "2026-12-28": 0.7156
+    "2026-12-28": 0.7156,
+    "2026-12-29": 0.2987
   },
   "consecutive_failures": 0,
   "failure_alerted": false
