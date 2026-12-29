@@ -1,78 +1,54 @@
 {
-  "generated_at": "2026-12-29T08:06:15.218Z",
+  "generated_at": "2026-12-29T16:29:16.587Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Several cyberattacks in different fields are still active, and some officials and companies name the same AI hacking tool, ARTEX. Maybank Singapore web banking is still restricted. Markets look normal, and the FAA lists only weather and crowding delays.",
+  "summary": "Several organizations are still recovering from cyberattacks, and two name the same free AI hacking tool, ARTEX. Ivanti's cloud help-desk service is still off with no restore date. Maybank Singapore web banking is still restricted. Markets are steady and the FAA shows no ground stop.",
   "events": [
-    {
-      "id": "singapore-banks-maybank-stanchart-2026-12-28",
-      "category": "banking",
-      "title": "Maybank Singapore web banking still restricted after cyberattack",
-      "started_at": "2026-12-24T00:00:00Z",
-      "status": "ongoing",
-      "impact": "About 1,160 customers were affected. 138 lost S$227,000 in total, and the bank says it will repay them. Web banking has been restricted since Dec 25, and transfer limits are lowered. Mobile, cards and ATMs work.",
-      "stated_cause": "Maybank calls it a cybersecurity incident and has not said how it happened. Police and the cyber agency said Dec 27 that recent Singapore breaches used AI tools including Artex. No source links that to Maybank yet.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia",
-          "url": "https://theedgemalaysia.com/node/831087"
-        },
-        {
-          "name": "Yahoo News Singapore",
-          "url": "https://sg.news.yahoo.com/maybank-singapore-hit-cyberattack-unauthorised-151300010.html"
-        },
-        {
-          "name": "New Straits Times",
-          "url": "https://www.nst.com.my/world/region/2026/12/1607523/maybank-singapore-hit-cyber-breach-rm727k-transferred"
-        }
-      ]
-    },
     {
       "id": "ivanti-itsm-cloud-shutdown-2026-12-21",
       "category": "cloud",
       "title": "Ivanti cloud help-desk service still suspended; no restore date",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All Ivanti ITSM cloud sites have been off since Dec 21. Customers are told to treat saved logins as stolen and change them. Hundreds of customers reported break-in attempts using them.",
-      "stated_cause": "Ivanti says automated AI tools, including at least ARTEX, misused normal features and reached a database of saved logins. It does not believe a new software flaw was used.",
+      "impact": "All Ivanti ITSM cloud sites have been off since Dec 21. Customers are told to treat saved logins as stolen and change them. Hundreds saw attempts to use them. Ivanti's latest advisory update (Dec 26) gave no restore date.",
+      "stated_cause": "Ivanti says automated AI tools, including ARTEX, misused normal features and reached a database of saved logins. It does not believe a new software flaw was used.",
       "confirmed": true,
       "sources": [
         {
-          "name": "CSO Online",
-          "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
+          "name": "TechTarget",
+          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
         },
         {
-          "name": "Infosecurity Magazine",
-          "url": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/"
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
         },
         {
-          "name": "The Next Web",
-          "url": "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms"
+          "name": "Riv-ERP",
+          "url": "https://riv-erp.com/en/ivanti-itsm-security-incident-december-2026/"
         }
       ]
     },
     {
-      "id": "springer-nature-cyber-outage-2026-12-24",
-      "category": "other",
-      "title": "Springer Nature sites still offline; staged return expected this week",
-      "started_at": "2026-12-24T11:05:00Z",
+      "id": "singapore-banks-maybank-stanchart-2026-12-28",
+      "category": "banking",
+      "title": "Maybank Singapore web banking still restricted after cyberattack",
+      "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "Nature, SpringerLink, BMC and the paper-submission system (used by over 1,000 journals) still showed errors. Support and preprint sites load. No restore date given.",
-      "stated_cause": "Springer Nature found a cybersecurity incident on Dec 24 and shut systems as a precaution. It has not said how it happened or who did it. It sees no evidence research records were hit.",
+      "impact": "About 1,160 customers were affected. 138 lost S$227,000 in total, and the bank will repay them. Web banking is restricted since Dec 25 and transfer limits are cut to S$800. Mobile, cards and ATMs work.",
+      "stated_cause": "Maybank calls it a cybersecurity incident and has not said how it happened. Singapore police and the cyber agency said Dec 27 that recent breaches there used AI tools including Artex. No report links that to Maybank.",
       "confirmed": true,
       "sources": [
         {
+          "name": "Maybank notice",
+          "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+        },
+        {
           "name": "The Next Web",
-          "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+          "url": "https://thenextweb.com/news/maybank-singapore-cyberattack-customers-refund"
         },
         {
-          "name": "Forbes",
-          "url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/"
-        },
-        {
-          "name": "Computing.net",
-          "url": "https://computing.net/springer-nature-cyber-incident-websites-set-for-phased-return-this-week/"
+          "name": "The Edge Malaysia",
+          "url": "https://theedgemalaysia.com/node/831087"
         }
       ]
     },
@@ -82,33 +58,81 @@
       "title": "Orlando Health still recovering from cyberattack",
       "started_at": "2026-12-20T23:00:00Z",
       "status": "ongoing",
-      "impact": "Systems have been down about a week and staff use paper records. As of Dec 27 it was working to bring back its Epic records system. I found no newer update today.",
-      "stated_cause": "Orlando Health says it was an ARTEX AI-powered attack. It has not said how attackers got in. The tool's exact role is not confirmed.",
+      "impact": "Systems have been down about nine days and staff use paper records. Emergency rooms stay open. It is working to bring back its Epic records system. The hospital says full recovery could take days or weeks.",
+      "stated_cause": "Orlando Health says it was an ARTEX AI-powered attack. It has not said how attackers got in. It says shutting systems was its own precaution, not proof that records were stolen.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "Cybersecurity News",
+          "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/"
+        },
         {
           "name": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
         },
         {
-          "name": "Constellation Research",
-          "url": "https://www.constellationr.com/insights/news/hospitals-hit-cyberattacks-outages-orlando-health-headliner"
+          "name": "Breitbart",
+          "url": "https://www.breitbart.com/tech/2026/12/28/florida-healthcare-system-battles-cyberattack-powered-by-chinas-artex-ai-hacking-tool/"
         }
       ]
     },
     {
-      "id": "blackboard-security-incident-2026-12-27",
-      "category": "tech",
-      "title": "Blackboard school software coming back after security incident",
-      "started_at": "2026-12-26T00:00:00Z",
+      "id": "artex-wide-use-2026-12-27",
+      "category": "cisa",
+      "title": "Security firms warn ARTEX AI tool is in wide use by many attackers",
+      "started_at": "2026-12-27T00:00:00Z",
       "status": "ongoing",
-      "impact": "Blackboard took its service offline and began bringing it back Dec 27. It expected full return in 24 to 36 hours, and some schools may wait longer. It says a limited number of schools' data may have been accessed.",
-      "stated_cause": "Blackboard says someone got in through a single sign-on setting problem. An outside security firm is still investigating. Only one report seen, so unconfirmed.",
+      "impact": "Fortinet's Dec 27 alert says state-backed and money-driven groups both use ARTEX. Researchers counted over 23,000 hosts running it and similar tools on Dec 21. Reports describe probes of 51 US government groups.",
+      "stated_cause": "ARTEX is a free tool that chains existing hacking steps with AI. Fortinet says it is not a single attacker's tool. Research reports link some use to China-linked actors; that is not an official finding for the incidents here.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "FortiGuard",
+          "url": "https://fortiguard.fortinet.com/outbreak-alert/artex"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+        }
+      ]
+    },
+    {
+      "id": "springer-nature-cyber-outage-2026-12-24",
+      "category": "other",
+      "title": "Springer Nature sites offline; staged return expected this week",
+      "started_at": "2026-12-24T11:05:00Z",
+      "status": "ongoing",
+      "impact": "Nature, SpringerLink, BMC and the paper-submission system for over 1,000 journals were still showing errors at the last check. No newer update found today.",
+      "stated_cause": "Springer Nature found a cybersecurity incident on Dec 24 and shut systems as a precaution. It has not said how it happened or who did it.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+        },
+        {
+          "name": "Computing.net",
+          "url": "https://computing.net/springer-nature-cyber-incident-websites-set-for-phased-return-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "univ-arizona-cyber-incident-2026-12-24",
+      "category": "other",
+      "title": "University of Arizona systems down after cyber incident",
+      "started_at": "2026-12-24T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Systems that need a NetID login, including Wi-Fi, were down at last report, with no restore date. Winter session classes are delayed. No newer update found today.",
+      "stated_cause": "The school calls it a cybersecurity incident and says the investigation is early. How it happened and who did it are unknown.",
       "confirmed": false,
       "sources": [
         {
-          "name": "A Digital Boom",
-          "url": "https://adigitalboom.com/news/blackboard-outage/"
+          "name": "News Minimalist (citing campus paper)",
+          "url": "https://www.newsminimalist.com/articles/university-of-arizona-systems-remain-down-after-cyberattack-68b8069e"
         }
       ]
     },
@@ -118,8 +142,8 @@
       "title": "iCIMS hiring software offline since Dec 17; earliest return Dec 29",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "The recruiting platform is offline, which has disrupted job applications, hiring and orientation. iCIMS says Dec 29 is the earliest access could return.",
-      "stated_cause": "iCIMS saw unusual activity in part of its network and told the FBI. It has not said whether anyone got customer data. The issue involves a third-party sign-in service. No ARTEX link reported.",
+      "impact": "The recruiting platform was offline, disrupting applications, hiring and orientation. iCIMS said Dec 29 was the earliest access could return. I found no confirmation of restoration.",
+      "stated_cause": "iCIMS saw unusual activity in part of its network and told the FBI. It has not said if customer data was taken. A third-party sign-in service is involved. No ARTEX link reported.",
       "confirmed": true,
       "sources": [
         {
@@ -133,93 +157,81 @@
       ]
     },
     {
-      "id": "univ-arizona-cyber-incident-2026-12-24",
-      "category": "other",
-      "title": "University of Arizona systems still down after cyber incident",
-      "started_at": "2026-12-24T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Systems that need a NetID login, including Wi-Fi, are still down with no restore date. Winter session classes are delayed. Payroll is planned to go ahead.",
-      "stated_cause": "The school calls it a cybersecurity incident and says the investigation is early. How it happened and who did it are unknown.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "News Minimalist (citing campus paper)",
-          "url": "https://www.newsminimalist.com/articles/university-of-arizona-systems-remain-down-after-cyberattack-68b8069e"
-        }
-      ]
-    },
-    {
-      "id": "frost-bank-online-outage-2026-12-27",
-      "category": "banking",
-      "title": "Frost Bank app and online banking mostly restored after outage",
-      "started_at": "2026-12-27T23:00:00Z",
-      "status": "ongoing",
-      "impact": "The Texas bank's app and online banking went down Sunday evening. Frost said Monday it restored them, but Frost Connect was still offline. Branches stayed open.",
-      "stated_cause": "Unknown. Frost gave no cause and did not answer whether it was a cyberattack. No official source reports an attack.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "KSAT",
-          "url": "https://www.ksat.com/news/local/2026/12/28/frost-customers-experiencing-service-disruption-in-online-features-bank-says/"
-        },
-        {
-          "name": "Startup Fortune",
-          "url": "https://startupfortune.com/frost-bank-starts-restoring-app-and-online-banking-after-texas-outage/"
-        },
-        {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/articles/frost-bank-outage-blocks-online-165322498.html"
-        }
-      ]
-    },
-    {
-      "id": "sbi-digital-banking-glitch-2026-12-28",
-      "category": "banking",
-      "title": "State Bank of India digital banking glitch fixed overnight",
-      "started_at": "2026-12-28T16:00:00Z",
+      "id": "cisa-kev-additions-2026-12-28",
+      "category": "cisa",
+      "title": "CISA adds three actively exploited flaws to its catalog",
+      "started_at": "2026-12-28T00:00:00Z",
       "status": "resolved",
-      "impact": "SBI online banking and the YONO app had disruptions overnight Dec 28 to 29. Services resumed at 3:01 am Tuesday local time. Bandhan Bank separately reported a cyberattack, from one report only.",
-      "stated_cause": "SBI calls it a technical glitch. No cyberattack is reported for SBI.",
-      "confirmed": false,
+      "impact": "CISA listed flaws in Six Apart Movable Type, SonicWall SMA1000 and Rocket Software Terminal Emulator as exploited. This is a routine catalog update, not an emergency directive. I saw no emergency directive today.",
+      "stated_cause": "Active exploitation of software flaws, per CISA. It names no attacker and does not mention ARTEX.",
+      "confirmed": true,
       "sources": [
         {
-          "name": "NewsMobile",
-          "url": "https://www.newsmobile.in/business/sbi-restores-digital-banking-after-glitch-bandhan-bank-reports-cyberattack/"
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
         }
       ]
     },
     {
       "id": "market-price-check-2026-12-29",
       "category": "markets",
-      "title": "No crash: Bitcoin about 48,600 to 49,200 after Cuba-strike dip",
+      "title": "No crash: Bitcoin about 48,200 to 49,000; stocks little changed",
       "started_at": "2026-12-28T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin fell to about 47,700 Monday after the US strike on Cuba, then rebounded above 49,000. It is up about 7 to 8 percent on the week. US stocks closed down under 0.4 percent Monday. I saw no halts.",
-      "stated_cause": "Reports tie the dip to the US strike on Cuba and chip export worries. Normal trading. No link to any outage or cyber incident has been reported.",
+      "impact": "Bitcoin's 24-hour range is about 47,600 to 49,300 and it is up roughly 2 to 8 percent on the week, depending on the source. US stocks were little changed Tuesday morning after a small drop Monday. I saw no halts.",
+      "stated_cause": "Reports tie the Monday dip to the US strike on Cuba and chip export worries. Normal trading. No link to any outage or cyber incident has been reported.",
       "confirmed": true,
       "sources": [
         {
           "name": "Coinglass",
-          "url": "https://www.coinglass.com/currencies/BTC?date=today"
+          "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
-          "name": "Crypto Times",
-          "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+          "name": "Fortune",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026"
         },
         {
           "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-cuba-143750443.html"
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
+        }
+      ]
+    },
+    {
+      "id": "us-cuba-strike-2026-12-28",
+      "category": "geopolitical",
+      "title": "US strike on Havana; markets muted, more action not ruled out",
+      "started_at": "2026-12-28T06:00:00Z",
+      "status": "ongoing",
+      "impact": "The US hit a shipyard and a military site in Havana. Trump called it phase one and left more strikes open. Cuba had not hit back as of Tuesday. Market effects so far are small. Airspace flow limits appear near Cuba on the FAA feed.",
+      "stated_cause": "The US says the target was Cuba's drone and missile program. No link to any outage or cyber incident has been reported.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/articles/cuba-tensions-higher-oil-prices-092819114.html"
         }
       ]
     },
     {
       "id": "faa-status-2026-12-29",
       "category": "aviation",
-      "title": "FAA feed shows no ground stop or system failure",
-      "started_at": "2026-12-29T08:04:00Z",
+      "title": "FAA feed shows only weather and crowding delays; no ground stop",
+      "started_at": "2026-12-29T16:27:00Z",
       "status": "ongoing",
-      "impact": "At 08:04 UTC the FAA feed listed only airport closure notices, such as Santa Ana for a set period. No national ground stop or air-traffic system failure was listed.",
-      "stated_cause": "Routine notices. No system problem reported.",
+      "impact": "At 16:27 UTC the FAA feed listed a wind-related delay program at San Francisco, volume programs at a few airports, and short departure delays at Atlanta, Newark, Fort Lauderdale and Teterboro. No national ground stop or system failure.",
+      "stated_cause": "Wind and airport or airspace volume. No system problem reported.",
       "confirmed": true,
       "sources": [
         {
@@ -234,8 +246,8 @@
       "title": "Big cloud pages quiet; Cloudflare still shows a degraded flag",
       "started_at": "2026-12-28T00:30:00Z",
       "status": "ongoing",
-      "impact": "AWS fixed a small Amazon Connect metrics issue in Frankfurt on Dec 28. Azure lists no incidents. Cloudflare's sites-and-services group has shown degraded performance since 18:25 UTC Dec 28, with no details.",
-      "stated_cause": "AWS says a problem in an event-processing part caused it. No cause given for Cloudflare. Nothing on these pages links them to the cyber incidents.",
+      "impact": "AWS fixed a small Amazon Connect issue in Frankfurt on Dec 28. Azure's feed lists no incidents. Cloudflare's sites-and-services group has shown degraded performance since 18:25 UTC Dec 28, with no details given. Google Cloud's feed showed only an old October incident.",
+      "stated_cause": "AWS says a problem in an event-processing part caused its issue. No cause given for Cloudflare. Nothing on these pages links them to the cyber incidents.",
       "confirmed": true,
       "sources": [
         {
@@ -256,39 +268,23 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Ivanti and Orlando Health both name the AI tool ARTEX. Singapore officials say recent Singapore breaches used AI tools including Artex, but no one says Maybank was hit that way. Causes for Springer Nature, Arizona and Frost are unknown. SBI says glitch.",
-    "would_change_my_mind": "An official statement tying Maybank, Springer Nature or another big victim to ARTEX or the same attacker, or several big systems failing at the same moment, would make me think they are connected."
+    "reasoning": "Ivanti and Orlando Health both say ARTEX was used, and Singapore officials say recent breaches there used AI tools including Artex. But ARTEX is a free tool many groups use, so one tool does not mean one attacker. Maybank, Springer Nature, Arizona and iCIMS have named no cause. Nobody official links these incidents to each other.",
+    "would_change_my_mind": "An official statement that one attacker or one shared company was behind several of these, or big systems like power, airlines or cloud failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No new escalation since the last run; markets, flights and big cloud services look normal."
+    "reason": "No new escalation since the last run. Ongoing cyber incidents continue and markets and aviation look normal."
   },
-  "prep_note": "If you use Ivanti ITSM, change any logins you shared with it. Maybank Singapore customers should check accounts and use the app kill switch if unsure. Watch for scam texts about outages. Keep some cash and a branch or phone number handy for banking.",
+  "prep_note": "If you use Ivanti cloud help-desk tools, change the logins and keys shared with them now. Keep a little cash on hand and use mobile banking if Maybank Singapore web banking is your main way in. Be wary of texts or emails offering to restore bank access, and never share codes.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 82355,
-    "output": 6481,
+    "input": 84256,
+    "output": 7689,
     "searches": 6,
-    "cost_usd": 0.2895
+    "cost_usd": 0.3054
   },
   "source_health": [
-    {
-      "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "Cloudflare status",
-      "ok": true
-    },
-    {
-      "name": "Azure status (RSS)",
-      "ok": true
-    },
-    {
-      "name": "CISA advisories (RSS)",
-      "ok": true
-    },
     {
       "name": "AWS Health (RSS)",
       "ok": true
@@ -296,10 +292,26 @@
     {
       "name": "FAA NAS status",
       "ok": true
+    },
+    {
+      "name": "CISA advisories (RSS)",
+      "ok": true
+    },
+    {
+      "name": "Google Cloud incidents",
+      "ok": true
+    },
+    {
+      "name": "Azure status (RSS)",
+      "ok": true
+    },
+    {
+      "name": "Cloudflare status",
+      "ok": true
     }
   ],
-  "alert_held": {
-    "at": "2026-12-29T08:05:35.618Z",
+  "alert_sent": {
+    "at": "2026-12-29T16:28:27.541Z",
     "reason": "new confirmed event at orange"
   }
 }
