@@ -1,74 +1,98 @@
 {
-  "generated_at": "2026-12-30T11:45:36.783Z",
+  "generated_at": "2026-12-30T19:24:36.789Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Four US states have now declared cyber emergencies this month, and Wyoming is the latest. Wyoming officials say a wider campaign is hitting state websites. iCIMS and Ivanti are still down with no firm return date. Stocks and Bitcoin moved only a little, and the FAA shows no ground stop.",
+  "summary": "Rhode Island's courts are the newest US government system hit, with hearings now being cancelled. Wyoming's emergency continues, and officials call the state attacks one wider campaign. iCIMS and Ivanti are still offline. Markets and flights look normal, and a UK bank outage was fixed.",
   "events": [
-    {
-      "id": "wyoming-cyber-emergency-2026-12-28",
-      "category": "other",
-      "title": "Wyoming cyber emergency: four attacks on state systems and vendors",
-      "started_at": "2026-12-08T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Four attacks hit between Dec 8 and Dec 25. Some state sites, including the Secretary of State, were down. Personal data was taken, amount unknown. Five National Guard members help. State ETS reported progress on Dec 29.",
-      "stated_cause": "The state says the Dec 25 attack was very sophisticated and AI-assisted. ETS says the activity looks like part of a nationwide campaign on state web apps. No ransomware seen. One report notes the order itself does not mention AI. Attacker unknown.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
-        },
-        {
-          "name": "HSToday",
-          "url": "https://www.hstoday.us/subject-matter-areas/cybersecurity/wyoming-declares-state-of-emergency-following-wave-of-ai-assisted-cyberattacks/"
-        },
-        {
-          "name": "Cowboy State Daily",
-          "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
-        }
-      ]
-    },
     {
       "id": "state-cyber-emergencies-2026-12",
       "category": "other",
       "title": "Four states have declared cyber emergencies in December",
       "started_at": "2026-12-11T00:00:00Z",
       "status": "ongoing",
-      "impact": "Maryland, Missouri, Kansas and Wyoming have declared emergencies. Maryland and Kansas had unemployment systems hit. A think tank counted attacks on unemployment and payroll systems in 17 states by mid-December.",
-      "stated_cause": "Officials believe AI is playing a key role. Wyoming says its attacks look like part of a sustained nationwide campaign on state web apps. No single attacker has been named in what I saw.",
+      "impact": "Maryland, Missouri, Kansas and Wyoming have declared emergencies. Unemployment and payroll systems were hit in more than a dozen states. Wyoming's order says the attacks threaten state services and data.",
+      "stated_cause": "Officials say AI tools helped the attackers and call it a sustained nationwide campaign on state web apps. No attacker has been named in what I saw.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Washington Examiner",
-          "url": "https://www.washingtonexaminer.com/policy/technology/4846147/wyoming-declares-state-of-emergency-cyberattacks-governor-website-unavailable-mobilize-resources-request/"
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/4-states-now-declared-public-215555581.html"
+        },
+        {
+          "name": "Cybernews",
+          "url": "https://cybernews.com/security/cyberattack-state-emergency/"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
+        }
+      ]
+    },
+    {
+      "id": "wyoming-cyber-emergency-2026-12-28",
+      "category": "other",
+      "title": "Wyoming cyber emergency: attacks on state systems and vendor",
+      "started_at": "2026-12-08T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Four attacks between Dec 8 and Dec 25. State sites, including the governor's and Secretary of State's, were taken down. Personal data was taken, amount unknown. National Guard members help. Top goal is getting services back online.",
+      "stated_cause": "The state says the Dec 25 attack used web server and app weaknesses and was AI-assisted. Dec 8 began when vendor CGI took systems offline over suspicious activity. Attacker unknown.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884"
+        },
+        {
+          "name": "Wyoming Public Media",
+          "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
         },
         {
           "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/us/articles/wyoming-declares-state-emergency-string-190112572.html"
+          "url": "https://www.yahoo.com/news/us/articles/gordon-declares-state-emergency-response-024800589.html"
+        }
+      ]
+    },
+    {
+      "id": "rhode-island-courts-cyberattack-2026-12-27",
+      "category": "other",
+      "title": "Rhode Island courts offline after cyberattack; hearings to be cancelled",
+      "started_at": "2026-12-27T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Court website, email, e-filing and public portal are down. Most court calendars are suspended on Jan 4, and also Jan 6 per one report. Courts stay open this week. The FBI is investigating.",
+      "stated_cause": "The Judiciary calls it a cyberattack. Who did it and how are unknown. Officials say it is not tied to earlier court email problems. No link to the state campaign has been reported.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/29/metro/cyberattack-affects-court-operations-rhode-island/"
         },
         {
-          "name": "CSIS",
-          "url": "https://www.csis.org/analysis/whats-going-cyberspace-what-recent-technology-failures-reveal-about-americas-cyber-and"
+          "name": "Rhode Island Current",
+          "url": "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/"
+        },
+        {
+          "name": "Ocean State Media",
+          "url": "https://www.oceanstatemedia.org/politics/2026-12-28/website-for-ri-court-system-taken-down-after-cyberattack"
         }
       ]
     },
     {
       "id": "icims-hiring-outage-2026-12-17",
       "category": "cloud",
-      "title": "iCIMS hiring software still offline; intruder said to be contained",
+      "title": "iCIMS hiring software still offline; no new return date",
       "started_at": "2026-12-17T15:00:00Z",
       "status": "ongoing",
-      "impact": "Day 13. No new return date. iCIMS plans to restore customers in waves over several days. Ellucian says it does not expect service back until the end of this week. Hiring and I-9 paperwork are disrupted.",
-      "stated_cause": "iCIMS confirmed unauthorized access to its network and told the FBI. It says the threat is isolated and believed contained. An outside firm is still checking that and the root cause. How they got in is unknown.",
+      "impact": "Day 14. iCIMS withdrew its Dec 29 estimate and has given no new date. It will give 24 hours' notice before restoring, in waves. One report says that notice comes Jan 1 at the earliest. Career sites and hiring are down.",
+      "stated_cause": "iCIMS confirmed a security incident and told the FBI. It has not said whether customer data was accessed. An outside firm must check the system first. How the intruder got in is unknown.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Immigration Analytics",
-          "url": "https://immigration-analytics.com/2026/12/29/icims-intrusion-i-9-records/"
+          "name": "DEV Community",
+          "url": "https://dev.to/jsvnsk-tech/icims-outage-raises-comparisons-to-the-2021-kronosukg-disruption-2eko"
         },
         {
-          "name": "DEV Community",
-          "url": "https://dev.to/jsvnsk-tech/the-icims-outage-private-equity-workforce-changes-and-enterprise-software-resilience-171n"
+          "name": "Talentronic",
+          "url": "https://talentronic.com/icims"
         },
         {
           "name": "Ellucian customer notice",
@@ -82,61 +106,45 @@
       "title": "Ivanti cloud help-desk service still off; no restore date",
       "started_at": "2026-12-17T00:00:00Z",
       "status": "ongoing",
-      "impact": "All commercial Ivanti ITSM cloud sites have been suspended since Dec 21. Customers must treat shared logins as stolen. I found no restore date and no newer update than Dec 22 to 24.",
-      "stated_cause": "Ivanti says attackers used AI tools, including ARTEX, to misuse normal features and reach a store of saved logins. No new software flaw has been tied to it. Microsoft tracks the activity as Storm-3429.",
+      "impact": "All commercial Ivanti ITSM cloud sites are suspended since Dec 21. Ivanti's Dec 29 note says sites will move to version 2027.1 when restored. Customers should treat shared logins as stolen. No restore date.",
+      "stated_cause": "Ivanti says attackers reached a store of saved customer logins and some were used to sign in to Microsoft 365. Microsoft tracks it as Storm-3429. Ivanti says it does not believe a new flaw was used.",
       "confirmed": true,
       "sources": [
         {
-          "name": "CyberScoop",
-          "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+          "name": "Ivanti advisory",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
         },
         {
-          "name": "TechTarget",
-          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
-        },
-        {
-          "name": "Rescana",
-          "url": "https://www.rescana.com/post/ivanti-cloud-itsm-storm-3429-artex-entra-id-credential-abuse-rotate-secrets-now"
-        }
-      ]
-    },
-    {
-      "id": "rhode-island-courts-cyberattack-2026-12-28",
-      "category": "other",
-      "title": "Rhode Island court computer systems down after cyberattack",
-      "started_at": "2026-12-28T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Not rechecked this run. Last report: court website, email, e-filing and public portal were unreachable. Hearings continued and lawyers used fax machines.",
-      "stated_cause": "Reported as a cyberattack. How it happened and who did it are unknown. No link to ARTEX has been reported. I saw only one solid report.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "WJAR NBC 10",
-          "url": "https://turnto10.com/news/local/cyberattack-disrupts-rhode-island-court-systems-delays-filings-clerks-slowing-court-business-information-network-december-29-2026"
-        }
-      ]
-    },
-    {
-      "id": "artex-wide-use-2026-12-27",
-      "category": "cisa",
-      "title": "ARTEX AI hacking tool named in several attacks",
-      "started_at": "2026-12-27T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Ivanti and Orlando Health name ARTEX. Researchers also reported it in a campaign against about 80 government agencies using a Microsoft web server flaw. CISA's Dec 29 list adds four routine flaws and no emergency order.",
-      "stated_cause": "ARTEX is an AI hacking tool posted on GitHub in July 2026. Many groups can use it. Use in several incidents does not show one attacker is behind them.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "WION",
-          "url": "https://www.wionews.com/world/a-year-of-global-disruption-cyberattacks-and-outages-that-exposed-digital-vulnerabilities-in-2026-1798601121120"
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
         },
         {
           "name": "CyberScoop",
           "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+        }
+      ]
+    },
+    {
+      "id": "tsb-uk-banking-outage-2026-12-30",
+      "category": "banking",
+      "title": "TSB web and app banking down for hours, then restored",
+      "started_at": "2026-12-29T23:00:00Z",
+      "status": "resolved",
+      "impact": "TSB has over 5 million UK customers. About 700 people reported problems at the peak. Phone and branch banking worked. TSB says services returned around midday UTC.",
+      "stated_cause": "TSB says an operational issue. Some customers asked if it was a cyberattack. TSB has not reported one and no official source does. The real cause is unknown.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Irish News (PA)",
+          "url": "https://irishnews.com/news/uk/tsb-web-and-mobile-banking-services-restored-after-outage-RQFG7Z3MZFKWVJIHBDO5UJUZMM"
+        },
+        {
+          "name": "Newshub",
+          "url": "https://www.newshub.co.uk/economy/2026/12/30/tsb-online-and-app-banking-restored-after-outage/"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697090-tsb-outage-why-app-is-down-and-when-services-will-return"
         }
       ]
     },
@@ -146,25 +154,73 @@
       "title": "No crash: stocks slightly lower, Bitcoin near 48,000",
       "started_at": "2026-12-28T00:00:00Z",
       "status": "ongoing",
-      "impact": "Dec 29 close: S&P 500 down 0.34 percent, Nasdaq down 0.61 percent, Dow down 0.05 percent. Futures are flat to slightly up today. Bitcoin is about 48,000 to 48,600, down 1 to 2 percent in 24 hours and up about 6 percent on the week. No halts seen.",
-      "stated_cause": "Reports cite higher Treasury yields, a firmer dollar, bets on Fed rate hikes and thin holiday trading. Bitcoin dipped after the US strike on Cuba. No report links the moves to any outage or cyber incident.",
+      "impact": "Dec 29 close: S&P 500 down 0.34 percent, Nasdaq down 0.61 percent, Dow down 0.05 percent. Bitcoin is about 48,000 to 48,900 today, down about 19 percent in a month. No exchange halts seen. A court paused stock-linked crypto futures.",
+      "stated_cause": "Reports cite higher Treasury yields, Fed rate worries and Cuba fears. I did not see today's stock close. No report links these moves to any outage or cyber incident.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Nordfx Market Pulse",
-          "url": "https://nordfx.com/market-news/market-pulse-december-30-2026"
+          "name": "Fortune",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-30-2026/"
         },
         {
-          "name": "Goodreturns",
-          "url": "https://www.goodreturns.in/news/us-stock-market-today-december-30-fed-minutes-futures-will-dow-jones-nasdaq-s-p-500-fall-for-3rd-day-1557115.html"
+          "name": "KuCoin daily report",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
         },
         {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/price/bitcoin"
+          "name": "CoinReporter",
+          "url": "https://www.coinreporter.io/2026/12/bitcoin-price-slips-below-48000-cuba-fears-treasury-yields/"
         },
         {
-          "name": "CoinGecko",
-          "url": "https://www.coingecko.com/en/coins/bitcoin"
+          "name": "CryptoTicker",
+          "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/"
+        }
+      ]
+    },
+    {
+      "id": "status-checks-2026-12-30",
+      "category": "cloud",
+      "title": "FAA normal; Cloudflare shows a degraded flag; cloud pages quiet",
+      "started_at": "2026-12-28T18:25:00Z",
+      "status": "ongoing",
+      "impact": "FAA lists weather and volume delay programs at SFO, LAS and APF, and no ground stop. Cloudflare Sites and Services shows degraded, last changed 16:21 UTC, no details. Azure shows nothing active. No new AWS or Google Cloud events seen.",
+      "stated_cause": "FAA cites wind and traffic volume. Cloudflare gives no cause. Nothing on these pages links them to the cyber incidents.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "FAA airport status feed",
+          "url": "http://www.fly.faa.gov/AirportStatus.dtd"
+        },
+        {
+          "name": "Cloudflare Status",
+          "url": "https://www.cloudflarestatus.com"
+        },
+        {
+          "name": "Azure Status",
+          "url": "https://azure.status.microsoft/en-us/status/"
+        },
+        {
+          "name": "AWS Health",
+          "url": "https://status.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "artex-wide-use-2026-12-27",
+      "category": "cisa",
+      "title": "ARTEX AI hacking tool named in several attacks",
+      "started_at": "2026-12-27T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Ivanti and Orlando Health name ARTEX. CISA's Dec 29 list adds four routine known-exploited flaws and no emergency order.",
+      "stated_cause": "ARTEX is an AI hacking tool that many groups can use. Use in several incidents does not show one attacker is behind them.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
         }
       ]
     },
@@ -174,7 +230,7 @@
       "title": "US strike on Cuba; more action said to be possible",
       "started_at": "2026-12-28T06:00:00Z",
       "status": "ongoing",
-      "impact": "Not rechecked in full this run. Last report: UN Security Council took no action, Cuba cut ties, and the US raised its travel alert. Market effects have been small.",
+      "impact": "Not rechecked in full. Market reports say worry over a longer conflict has pushed Treasury yields up. Last report: UN Security Council took no action.",
       "stated_cause": "The US says it targeted Cuba's drone and missile program. Cuba denies having offensive weapons. No link to any outage or cyber incident has been reported.",
       "confirmed": true,
       "sources": [
@@ -183,36 +239,8 @@
           "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
         },
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
-        }
-      ]
-    },
-    {
-      "id": "status-checks-2026-12-30",
-      "category": "cloud",
-      "title": "Cloud and FAA pages quiet; Cloudflare still shows a degraded flag",
-      "started_at": "2026-12-28T18:25:00Z",
-      "status": "ongoing",
-      "impact": "Cloudflare Sites and Services shows degraded, last updated 02:56 UTC, no details. Azure and Google Cloud show nothing current. FAA at 11:44 UTC lists only short overnight airport closures at SNA and SUN, with no ground stop or delay program.",
-      "stated_cause": "No cause is given for the Cloudflare flag. Nothing on these pages links them to the cyber incidents.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Cloudflare Status",
-          "url": "https://www.cloudflarestatus.com"
-        },
-        {
-          "name": "FAA airport status feed",
-          "url": "http://www.fly.faa.gov/AirportStatus.dtd"
-        },
-        {
-          "name": "Azure Status",
-          "url": "https://azure.status.microsoft/en-us/status/"
-        },
-        {
-          "name": "AWS Health",
-          "url": "https://status.aws.amazon.com/"
+          "name": "CoinReporter",
+          "url": "https://www.coinreporter.io/2026/12/bitcoin-price-slips-below-48000-cuba-fears-treasury-yields/"
         }
       ]
     },
@@ -247,42 +275,26 @@
           "url": "https://wildcat.arizona.edu/167791/news/ua-cyber-attack-causes-ongoing-outage-of-university-systems/"
         }
       ]
-    },
-    {
-      "id": "singapore-banks-maybank-stanchart-2026-12-28",
-      "category": "banking",
-      "title": "Maybank Singapore web banking restricted after cyberattack",
-      "started_at": "2026-12-24T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Not rechecked this run. Last report: about 1,160 customers affected, 138 lost S$227,000 in total. The bank says it will repay them. Mobile, cards and ATMs work.",
-      "stated_cause": "Maybank calls it a cybersecurity incident and has not said how accounts were accessed. No report ties it to ARTEX.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Maybank notice",
-          "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
-        }
-      ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "Ivanti and Orlando Health say attackers used the ARTEX AI tool. Wyoming says AI helped and its state tech office says the attacks look like one nationwide campaign on state websites. iCIMS, Rhode Island courts, Arizona and Maybank have no stated cause. No official source reports one attacker or one company behind all of them.",
-    "would_change_my_mind": "An official statement naming one attacker or one company behind several of these incidents, or big systems like banks, airlines or markets failing at the same moment, would make me think they are connected."
+    "reasoning": "Officials say the state attacks are one wider campaign using AI tools, and vendor CGI had a problem. Ivanti says saved logins were stolen. iCIMS says an intruder got in, how is unknown. No official source links Ivanti, iCIMS or Rhode Island to the state attacks. TSB blames an operational issue.",
+    "would_change_my_mind": "An official statement naming the same company or attacker behind Ivanti, iCIMS and the state attacks, or several big systems failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No new official link between incidents, no market halts, no FAA ground stop, and no CISA emergency directive. Wyoming is a spread of the existing pattern, not a new type of event."
+    "reason": "Nothing sharply new or worse than the last run. Rhode Island adds one more state-level cyberattack, but no official link to the others."
   },
-  "prep_note": "If you use iCIMS or Ivanti cloud help desk, keep paper or backup records and change shared passwords. Check state or court sites before deadlines, since some are slow or offline. Be wary of emails or texts about benefits, jobs or logins, and use official websites. Keep some cash on hand.",
+  "prep_note": "If you use iCIMS or Ivanti cloud help desk, change saved passwords and keys on connected systems now, and keep a paper or offline backup for hiring and IT requests. Keep some cash and a second payment method on hand. Expect slow state websites and court filings, and use phone or in-person options.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 84844,
-    "output": 7473,
+    "input": 142938,
+    "output": 7666,
     "searches": 6,
-    "cost_usd": 0.3044
+    "cost_usd": 0.4225
   },
   "source_health": [
     {
@@ -290,15 +302,15 @@
       "ok": true
     },
     {
+      "name": "Cloudflare status",
+      "ok": true
+    },
+    {
       "name": "CISA advisories (RSS)",
       "ok": true
     },
     {
-      "name": "FAA NAS status",
-      "ok": true
-    },
-    {
-      "name": "Cloudflare status",
+      "name": "AWS Health (RSS)",
       "ok": true
     },
     {
@@ -306,12 +318,12 @@
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "FAA NAS status",
       "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2026-12-30T11:44:47.575Z",
+    "at": "2026-12-30T19:23:46.069Z",
     "reason": "new confirmed event at orange"
   }
 }
