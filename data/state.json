@@ -173,7 +173,9 @@
     "univ-arizona-cyber-incident-2026-12-24",
     "cisa-kev-additions-2026-12-29",
     "market-price-check-2026-12-30",
-    "status-checks-2026-12-30"
+    "status-checks-2026-12-30",
+    "wyoming-cyber-emergency-2026-12-28",
+    "state-cyber-emergencies-2026-12"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -190,7 +192,7 @@
     "2026-12-27": 1.8231,
     "2026-12-28": 0.7156,
     "2026-12-29": 1.183,
-    "2026-12-30": 0.2908
+    "2026-12-30": 0.5952
   },
   "consecutive_failures": 0,
   "failure_alerted": false
