@@ -177,11 +177,12 @@
     "wyoming-cyber-emergency-2026-12-28",
     "state-cyber-emergencies-2026-12",
     "rhode-island-courts-cyberattack-2026-12-27",
-    "tsb-uk-banking-outage-2026-12-30"
+    "tsb-uk-banking-outage-2026-12-30",
+    "cisa-kev-2026-12-30",
+    "status-checks-2026-12-31"
   ],
   "last_alert_rank": 2,
   "spend": {
-    "2026-12-17": 1.4771,
     "2026-12-18": 1.2597,
     "2026-12-19": 1.4004,
     "2026-12-20": 1.4083,
@@ -194,7 +195,8 @@
     "2026-12-27": 1.8231,
     "2026-12-28": 0.7156,
     "2026-12-29": 1.183,
-    "2026-12-30": 1.0177
+    "2026-12-30": 1.0177,
+    "2026-12-31": 0.2914
   },
   "consecutive_failures": 0,
   "failure_alerted": false
