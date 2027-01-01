@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T12:33:43.857Z",
+  "generated_at": "2027-01-01T20:47:49.276Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Virginia's cyber emergency on Dec 31 made it the fifth state this month to declare one. Officials call it a wave of attacks on government systems, and no attacker is named. Bitcoin is near 49,500 with no crash. Flight and cloud status pages show no major outage.",
+  "summary": "Virginia's Dec 31 cyber emergency is the fifth state declaration this month. Officials describe a wave of attacks on government systems, but no attacker is named and no link between the attacks is shown. Bitcoin is near 49,500 with no crash. Flight and cloud status pages show no major outage.",
   "events": [
     {
       "id": "state-cyber-emergencies-2026-12",
@@ -10,21 +10,21 @@
       "title": "Virginia is the fifth state this month to declare a cyber emergency",
       "started_at": "2026-12-11T00:00:00Z",
       "status": "ongoing",
-      "impact": "Maryland, Missouri, Kansas, Wyoming and Virginia have declared emergencies. Virginia's 45-day order allows up to 12 million dollars and uses the National Guard. Its social services and wildlife agencies were hit Dec 24 and 25.",
-      "stated_cause": "Officials say attacks helped by AI hit state systems, including unemployment systems. No attacker is named. Nobody has publicly shown the five states were hit by the same group.",
+      "impact": "Maryland, Missouri, Kansas, Wyoming and Virginia have declared emergencies. Virginia's 45-day order allows up to 12 million dollars and uses the National Guard. Its social services and wildlife agencies were hit Dec 25.",
+      "stated_cause": "Officials say a wave of attacks, helped by AI, is hitting state systems. No attacker is named. Nobody has publicly shown the same group hit all five states.",
       "confirmed": true,
       "sources": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
         },
         {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261"
         },
         {
-          "name": "Washington Post",
-          "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/virginia-declares-state-emergency-deploys-national-guard-over-cyberattacks/"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
         }
       ]
     },
@@ -34,7 +34,7 @@
       "title": "Wyoming cyber emergency: personal data taken, recovery under way",
       "started_at": "2026-12-08T00:00:00Z",
       "status": "ongoing",
-      "impact": "State says personal data was compromised. A Dec 20 attack hit payroll. National Guard is helping. Full extent of data theft is still being checked. Not rechecked this run.",
+      "impact": "State says personal data was compromised. A Dec 20 attack hit payroll. National Guard is helping. Full extent of data theft still being checked. Not rechecked this run.",
       "stated_cause": "The state cites several attacks on web servers and apps, plus a Dec 8 vendor shutdown. Attacker unknown.",
       "confirmed": true,
       "sources": [
@@ -51,11 +51,11 @@
     {
       "id": "icims-hiring-outage-2026-12-17",
       "category": "cloud",
-      "title": "iCIMS hiring software still offline; first customers due back about Jan 6",
+      "title": "iCIMS hiring software still offline; first customers due back mid-week of Jan 4",
       "started_at": "2026-12-17T15:00:00Z",
       "status": "ongoing",
-      "impact": "All iCIMS products are down for more than 4,400 employers. Customers come back in waves, each taking 7 to 14 days. Not rechecked this run.",
-      "stated_cause": "iCIMS says someone got into its network without permission and the threat is contained. Data impact still being checked. No attacker named.",
+      "impact": "All iCIMS products are down for more than 4,400 employers. Customers return in waves. iCIMS expects to restore data as of Dec 16 and has told the FBI.",
+      "stated_cause": "iCIMS says someone got into its network without permission and the threat is contained. An outside firm must confirm systems are safe. No attacker named.",
       "confirmed": true,
       "sources": [
         {
@@ -63,8 +63,12 @@
           "url": "https://immigration-analytics.com/2026/12/30/icims-restoration-waves-january-i-9/"
         },
         {
-          "name": "TLDR Daily News",
-          "url": "https://tldrdailynews.com/news/business/technology/icims-outage-disrupts-hiring-for-4400-companies-restoration-set-for-january-lam09kpfrc"
+          "name": "MigrateX",
+          "url": "https://migratex.com/blog/icims-outage"
+        },
+        {
+          "name": "TMCnet",
+          "url": "https://insight.tmcnet.com/insight/recruiting-outage-at-icims-extends-into-january-after-intrusion-c34f7b"
         }
       ]
     },
@@ -111,13 +115,17 @@
     {
       "id": "market-price-check-2027-01-01",
       "category": "markets",
-      "title": "No crash: Bitcoin near 49,500, within a normal daily range",
+      "title": "No crash: Bitcoin near 49,500, down about 3 percent on the day",
       "started_at": "2026-12-30T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin is about 49,500 with a 24-hour range of roughly 48,700 to 51,200. Price pages disagree on whether the last day was up or down, likely because of timing. No exchange halts found.",
+      "impact": "Bitcoin is about 49,500, with a 24-hour range of roughly 48,700 to 51,200. Most pages show a 2.7 to 3 percent dip. One page showed 51,100 and a 5 percent gain, likely old data. No exchange halts found.",
       "stated_cause": "Nasdaq says a rally above 51,000 came from progress on a quantum-security plan, then faded. No exchange outage or attack reported.",
       "confirmed": true,
       "sources": [
+        {
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
+        },
         {
           "name": "CoinGlass",
           "url": "https://www.coinglass.com/currencies/BTC"
@@ -125,30 +133,54 @@
         {
           "name": "Nasdaq",
           "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto"
-        },
-        {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/price/bitcoin"
         }
       ]
     },
     {
       "id": "iran-hormuz-oil-spike-2026-12-31",
       "category": "geopolitical",
-      "title": "Oil jumped on Iran tanker fires and talk of new US strikes",
-      "started_at": "2026-12-30T00:00:00Z",
+      "title": "Oil near 90 dollars as Iran tensions stay high; no new strike decision",
+      "started_at": "2026-12-29T00:00:00Z",
       "status": "ongoing",
-      "impact": "Brent rose about 5 percent to nearly 90 dollars on Dec 31, per The Hill. Earlier reports had it near 87.70. Iran says seven tankers hit mines. No US strike decision reported.",
-      "stated_cause": "Iran blames naval mines. Reports say the US is weighing new strikes. Iran's claims are not independently verified.",
+      "impact": "Brent rose as much as 7 percent on Dec 31 and settled near 90.26, per a tracking site. Ship traffic through Hormuz is far below normal. Trump says no decision on new strikes.",
+      "stated_cause": "Iran's Guard claims tankers hit sea mines. Reports say the US is weighing new strikes. Iran's claims are not independently verified.",
       "confirmed": true,
       "sources": [
         {
-          "name": "The Hill",
-          "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices"
+          "name": "Forbes",
+          "url": "https://forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran"
         },
         {
-          "name": "InvestingLive",
-          "url": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-trouble-returns-221700913.html"
+        },
+        {
+          "name": "Straits.live",
+          "url": "https://straits.live/"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-grid-strike-2026-12-30",
+      "category": "power",
+      "title": "Ukraine power cuts continue after Russian strikes on energy sites",
+      "started_at": "2026-12-30T00:00:00Z",
+      "status": "ongoing",
+      "impact": "Ukrenergo set hourly outage schedules again for Jan 1 and Jan 2. Zaporizhzhia nuclear plant lost outside power twice in one day this week, per the IAEA. Backup diesel generators worked.",
+      "stated_cause": "Ukrenergo and the Energy Ministry blame Russian attacks on energy sites, per Kyiv Independent. An earlier report blamed winter weather on a damaged grid.",
+      "confirmed": true,
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukrainians-endure-mass-power-outages-on-new-years-eve-after-russia-pounds-energy-infrastructure-ahead-of-ceasefire"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2027/01/01/57192_power_cuts_scheduled_parts.html"
+        },
+        {
+          "name": "Boston Report (IAEA)",
+          "url": "https://thebostonreport.com/2027/01/01/iaea-zaporizhzhia-loses-off-site-power-twice-one-day-update-382"
         }
       ]
     },
@@ -158,8 +190,8 @@
       "title": "Status pages: no major outage; Cloudflare shows a degraded flag",
       "started_at": "2026-12-30T16:21:00Z",
       "status": "ongoing",
-      "impact": "FAA feed at 12:31 UTC shows one airspace flow program for airspace volume and notice-based airport closures, no ground stop. Cloudflare Sites and Services shows degraded since Dec 30. Azure lists nothing.",
-      "stated_cause": "FAA cites airspace volume. Cloudflare gives no cause. AWS and Google show only old items. Nothing links these to the cyber incidents.",
+      "impact": "FAA feed at 20:47 UTC shows a San Diego ground stop for thunderstorms, a Las Vegas delay for wind, and one airspace flow program. Cloudflare Sites and Services shows degraded. Azure lists nothing.",
+      "stated_cause": "FAA cites weather and airspace volume. Cloudflare gives no cause. AWS feed shows only old Middle East region items from earlier this year. Nothing links these to the cyber incidents.",
       "confirmed": true,
       "sources": [
         {
@@ -181,12 +213,28 @@
       ]
     },
     {
+      "id": "duplicate-texts-2027-01-01",
+      "category": "telecom",
+      "title": "Users report duplicate text messages on Google Messages and maybe iMessage",
+      "started_at": "2027-01-01T05:00:00Z",
+      "status": "ongoing",
+      "impact": "Some users say the same texts arrive dozens or hundreds of times, often on T-Mobile but also AT&T and Verizon. Downdetector shows a rise but no widespread issue was formally flagged.",
+      "stated_cause": "Unknown. No company has given a cause. Only one outlet and user posts seen.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "Neowin",
+          "url": "https://www.neowin.net/news/google-messages-keeps-receiving-same-text-apple-imessage-maybe-affected-too/"
+        }
+      ]
+    },
+    {
       "id": "rajasthan-cyberattack-2026-12-24",
       "category": "other",
       "title": "India's Rajasthan: over 160 government websites offline after suspected ransomware",
       "started_at": "2026-12-24T00:00:00Z",
       "status": "ongoing",
-      "impact": "58 departments affected. Land registrations halted, with 10,000 to 12,000 documents pending. Phased restoration is under way. Only one outlet seen.",
+      "impact": "58 departments affected. Land registrations halted, with 10,000 to 12,000 documents pending. Phased restoration is under way. Not rechecked this run.",
       "stated_cause": "Described as a suspected ransomware attack on Microsoft-based platforms. A minister says no data was stolen. Attacker unknown.",
       "confirmed": false,
       "sources": [
@@ -202,7 +250,7 @@
       "title": "ICICI Bank (India) app and net banking outage (not rechecked)",
       "started_at": "2026-12-31T05:50:00Z",
       "status": "ongoing",
-      "impact": "As of the last check, customers could not check balances or pay bills. Over 800 complaints were logged. Current status unknown.",
+      "impact": "At the last check, customers could not check balances or pay bills. Over 800 complaints were logged. Current status unknown.",
       "stated_cause": "ICICI says an internal technical issue and not a cyber breach. Some users saw an error mentioning a DDoS attack. No official link to other events.",
       "confirmed": true,
       "sources": [
@@ -215,46 +263,26 @@
           "url": "https://inshorts.com/en/news/icici-bank-s-online-service-outage-not-linked-to-cyberattack-1798726408752"
         }
       ]
-    },
-    {
-      "id": "ukraine-grid-strike-2026-12-30",
-      "category": "power",
-      "title": "Ukraine power cuts of 6 to 16 hours a day on Jan 1",
-      "started_at": "2026-12-30T00:00:00Z",
-      "status": "ongoing",
-      "impact": "Ukrenergo set outage schedules across regions on Jan 1. More than 230 settlements in Sumy and Kyiv regions had no power that morning.",
-      "stated_cause": "Sources differ. Liga.net blames a large Russian strike on energy sites. Particle News points to severe winter weather on a war-damaged grid.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Liga.net",
-          "url": "https://news.liga.net/en/war/news/up-to-16-hours-without-electricity-per-day-ukrenergo-spoke-about-outages-on-the-first-day-of-2027"
-        },
-        {
-          "name": "Particle News",
-          "url": "https://particle.news/story/ukraine-enforces-rotational-power-cuts-on-new-years-day"
-        }
-      ]
     }
   ],
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "The state attacks may be linked. Officials call them a wave and say AI helped, but no one has named an attacker or shown the same tools were used. The iCIMS, Rhode Island courts, Rajasthan and bank outages each have their own stated cause or none. Nothing official ties them to the states or to each other.",
-    "would_change_my_mind": "An official statement naming one attacker or one company behind several of these, or big systems like banks, airlines and clouds failing at the same moment."
+    "reasoning": "State officials call the attacks on government systems one wave helped by AI, but no attacker is named and no proof ties the five states together. iCIMS says someone broke into its network, and Rhode Island courts say cyberattack; nobody has linked them to each other or to the states. Oil, Ukraine power, flights and Bitcoin have separate stated causes.",
+    "would_change_my_mind": "An official statement blaming one attacker or one company for the state, iCIMS and court incidents, or several big systems failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No big change since the last run. Virginia's emergency was already reported, and markets and flight systems look normal."
+    "reason": "No new escalation since the last run. Virginia's declaration was already reported, and no official source links the incidents."
   },
-  "prep_note": "Keep some cash and a card that is not tied to one payment company. Pay key bills early and keep receipts. Use strong passwords and two-step login on work and benefits accounts. Be careful with unexpected emails about unemployment, payroll or hiring accounts.",
+  "prep_note": "Nothing needs action from most people. If you use a state agency site for benefits or unemployment, expect delays and keep copies of key documents. Employers using iCIMS should track hires offline. Use strong passwords and be careful with unexpected emails claiming to be from government offices.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 140668,
-    "output": 6633,
+    "input": 83435,
+    "output": 6932,
     "searches": 6,
-    "cost_usd": 0.4077
+    "cost_usd": 0.2962
   },
   "source_health": [
     {
@@ -266,6 +294,10 @@
       "ok": true
     },
     {
+      "name": "Azure status (RSS)",
+      "ok": true
+    },
+    {
       "name": "FAA NAS status",
       "ok": true
     },
@@ -274,16 +306,8 @@
       "ok": true
     },
     {
-      "name": "Azure status (RSS)",
-      "ok": true
-    },
-    {
       "name": "AWS Health (RSS)",
       "ok": true
     }
-  ],
-  "alert_sent": {
-    "at": "2027-01-01T12:32:56.781Z",
-    "reason": "new confirmed event at orange"
-  }
+  ]
 }
