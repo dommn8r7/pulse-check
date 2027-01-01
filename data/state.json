@@ -187,7 +187,8 @@
     "csg-forte-payments-cyberattack-2026-12",
     "cisa-kev-2026-12-31",
     "market-price-check-2027-01-01",
-    "status-checks-2027-01-01"
+    "status-checks-2027-01-01",
+    "ukraine-grid-strike-2026-12-30"
   ],
   "last_alert_rank": 2,
   "spend": {
@@ -204,7 +205,7 @@
     "2026-12-29": 1.183,
     "2026-12-30": 1.0177,
     "2026-12-31": 1.405,
-    "2027-01-01": 0.2918
+    "2027-01-01": 0.6995
   },
   "consecutive_failures": 0,
   "failure_alerted": false

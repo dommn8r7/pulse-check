@@ -1,30 +1,30 @@
 {
-  "generated_at": "2027-01-01T03:43:37.581Z",
+  "generated_at": "2027-01-01T12:33:43.857Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Virginia became the fifth state to declare a cyber emergency on Dec 31. Officials describe a wave of attacks on state systems, and no attacker is named. Bitcoin is near 49,000 and the flight and cloud status pages show no major outage. No market crash.",
+  "summary": "Virginia's cyber emergency on Dec 31 made it the fifth state this month to declare one. Officials call it a wave of attacks on government systems, and no attacker is named. Bitcoin is near 49,500 with no crash. Flight and cloud status pages show no major outage.",
   "events": [
     {
       "id": "state-cyber-emergencies-2026-12",
       "category": "other",
-      "title": "Virginia is the fifth state to declare a cyber emergency this month",
+      "title": "Virginia is the fifth state this month to declare a cyber emergency",
       "started_at": "2026-12-11T00:00:00Z",
       "status": "ongoing",
-      "impact": "Maryland, Missouri, Kansas, Wyoming and now Virginia have declared emergencies. Virginia's 45-day order frees up to 12 million dollars and calls up the National Guard. Its social services portal and a wildlife licensing vendor were hit.",
-      "stated_cause": "Virginia cites attacks on unemployment systems and a .NET-related attack on eight systems at four agencies and a vendor. Reports say AI tools helped. No attacker has been named.",
+      "impact": "Maryland, Missouri, Kansas, Wyoming and Virginia have declared emergencies. Virginia's 45-day order allows up to 12 million dollars and uses the National Guard. Its social services and wildlife agencies were hit Dec 24 and 25.",
+      "stated_cause": "Officials say attacks helped by AI hit state systems, including unemployment systems. No attacker is named. Nobody has publicly shown the five states were hit by the same group.",
       "confirmed": true,
       "sources": [
         {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
         },
         {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261"
         },
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/virginia-declares-state-emergency-deploys-national-guard-over-cyberattacks/"
         }
       ]
     },
@@ -34,14 +34,10 @@
       "title": "Wyoming cyber emergency: personal data taken, recovery under way",
       "started_at": "2026-12-08T00:00:00Z",
       "status": "ongoing",
-      "impact": "Personal data of state workers and residents was taken. A Dec 20 attack hit payroll. Some state sites were down as of Monday. National Guard is helping. Extent of the data theft is still being checked.",
-      "stated_cause": "The state cites four attacks that used web server and app flaws, plus a Dec 8 vendor (CGI) shutdown. Attacker unknown. Not rechecked this run.",
+      "impact": "State says personal data was compromised. A Dec 20 attack hit payroll. National Guard is helping. Full extent of data theft is still being checked. Not rechecked this run.",
+      "stated_cause": "The state cites several attacks on web servers and apps, plus a Dec 8 vendor shutdown. Attacker unknown.",
       "confirmed": true,
       "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
-        },
         {
           "name": "AP via WECT",
           "url": "https://www.wect.com/2026/12/31/state-says-personal-data-compromised-cyberattacks-government-servers/"
@@ -53,33 +49,13 @@
       ]
     },
     {
-      "id": "csg-forte-payments-cyberattack-2026-12",
-      "category": "payments",
-      "title": "CSG Forte payment processor hit by cyberattack; utilities and towns lose online payments",
-      "started_at": "2026-12-29T00:00:00Z",
-      "status": "ongoing",
-      "impact": "At least one Iowa water utility cannot take online or card payments. Cash and checks only. Other utilities, towns and cable firms may be affected. No restore date. Not rechecked this run.",
-      "stated_cause": "CSG reportedly calls it an AI-assisted cyberattack. Attacker unknown. No official link to the state attacks.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "WeAreIowa",
-          "url": "https://www.weareiowa.com/article/news/local/osceola-water-works-experiences-online-payment-outages-related-to-cyberattack/524-f3fc683a-5744-43e4-87dd-a3d232115e24"
-        },
-        {
-          "name": "Cybersecurity Ventures",
-          "url": "https://cybersecurityventures.com/intrusion-daily-cyber-threat-alert/"
-        }
-      ]
-    },
-    {
       "id": "icims-hiring-outage-2026-12-17",
       "category": "cloud",
       "title": "iCIMS hiring software still offline; first customers due back about Jan 6",
       "started_at": "2026-12-17T15:00:00Z",
       "status": "ongoing",
-      "impact": "All iCIMS products are down for more than 4,400 employers. Customers return in waves starting mid-week of Jan 4, and each wave takes 7 to 14 days. Data will be restored as of Dec 16.",
-      "stated_cause": "iCIMS says someone got into its network without permission and the threat is contained. It is still checking whether customer data was changed or reached. No attacker named.",
+      "impact": "All iCIMS products are down for more than 4,400 employers. Customers come back in waves, each taking 7 to 14 days. Not rechecked this run.",
+      "stated_cause": "iCIMS says someone got into its network without permission and the threat is contained. Data impact still being checked. No attacker named.",
       "confirmed": true,
       "sources": [
         {
@@ -89,10 +65,6 @@
         {
           "name": "TLDR Daily News",
           "url": "https://tldrdailynews.com/news/business/technology/icims-outage-disrupts-hiring-for-4400-companies-restoration-set-for-january-lam09kpfrc"
-        },
-        {
-          "name": "Ally Security (cites iCIMS status page)",
-          "url": "https://www.ally.security/incidents/icims-recruiting-platform-outage-2026"
         }
       ]
     },
@@ -102,8 +74,8 @@
       "title": "Rhode Island courts still offline after cyberattack",
       "started_at": "2026-12-27T00:00:00Z",
       "status": "ongoing",
-      "impact": "Court website, email, e-filing, public portal and juror contact system are down. Emergency matters continue. Most calendars are suspended Jan 4 to Jan 6. Jury duty is cancelled Jan 4 and 5.",
-      "stated_cause": "The Judiciary calls it a cyberattack. The FBI leads the probe. No group has claimed it. Whether data was taken is unknown. Officials say it is not tied to earlier court email problems.",
+      "impact": "Court website, email, e-filing and juror systems are down. Emergency matters continue. Most calendars are suspended Jan 4 to 6. Not rechecked this run.",
+      "stated_cause": "The Judiciary calls it a cyberattack and the FBI leads the probe. No group has claimed it. Whether data was taken is unknown.",
       "confirmed": true,
       "sources": [
         {
@@ -113,10 +85,6 @@
         {
           "name": "Rhode Island Current",
           "url": "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/"
-        },
-        {
-          "name": "News USA Today",
-          "url": "https://news-usa.today/chief-justice-suspends-court-dates-until-january-6-2027/"
         }
       ]
     },
@@ -126,7 +94,7 @@
       "title": "CISA adds HaloPSA flaw to exploited list; no emergency order",
       "started_at": "2026-12-31T12:00:00Z",
       "status": "ongoing",
-      "impact": "CISA added one HaloPSA login-bypass flaw on Dec 31, after eight others on Dec 30. Organizations should patch. CISA's feed shows no emergency directive and no newer entry.",
+      "impact": "CISA added one HaloPSA login-bypass flaw on Dec 31, after eight others on Dec 30. Organizations should patch. No emergency directive and no newer entry in the feed.",
       "stated_cause": "CISA says it has evidence of active exploitation. It does not name attackers or link these flaws to the state attacks.",
       "confirmed": true,
       "sources": [
@@ -143,55 +111,55 @@
     {
       "id": "market-price-check-2027-01-01",
       "category": "markets",
-      "title": "No crash: Bitcoin near 49,200, down about 3 percent in a day",
+      "title": "No crash: Bitcoin near 49,500, within a normal daily range",
       "started_at": "2026-12-30T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin traded about 49,140 to 49,200 early Jan 1 after a brief jump to about 51,000 on Dec 31. The 24-hour drop is about 3 percent, which is normal for crypto. No exchange halts found.",
-      "stated_cause": "Price moves follow the earlier short-covering rally fading. No outage or attack is reported at exchanges. Sources differ by under 1 percent on exact prices.",
+      "impact": "Bitcoin is about 49,500 with a 24-hour range of roughly 48,700 to 51,200. Price pages disagree on whether the last day was up or down, likely because of timing. No exchange halts found.",
+      "stated_cause": "Nasdaq says a rally above 51,000 came from progress on a quantum-security plan, then faded. No exchange outage or attack reported.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Bitcoin.com price page",
-          "url": "https://www.bitcoin.com/price/bitcoin/"
-        },
-        {
           "name": "CoinGlass",
-          "url": "https://www.coinglass.com/currencies/BTC/historical-data/2027"
+          "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
-          "name": "Investing.com",
-          "url": "https://www.investing.com/crypto/bitcoin/historical-data"
+          "name": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto"
+        },
+        {
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/price/bitcoin"
         }
       ]
     },
     {
       "id": "iran-hormuz-oil-spike-2026-12-31",
       "category": "geopolitical",
-      "title": "Oil jumped on Iran tanker fires and report US weighs new strikes",
+      "title": "Oil jumped on Iran tanker fires and talk of new US strikes",
       "started_at": "2026-12-30T00:00:00Z",
       "status": "ongoing",
-      "impact": "Brent rose about 4 percent to near 87.70 dollars on Dec 31 after three down days. Iran says seven tankers caught fire after hitting mines. No US strike decision reported.",
-      "stated_cause": "Iranian state media blames naval mines. US media say Trump is weighing new strikes. Iran's claims are not independently verified.",
+      "impact": "Brent rose about 5 percent to nearly 90 dollars on Dec 31, per The Hill. Earlier reports had it near 87.70. Iran says seven tankers hit mines. No US strike decision reported.",
+      "stated_cause": "Iran blames naval mines. Reports say the US is weighing new strikes. Iran's claims are not independently verified.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Anadolu Agency",
-          "url": "https://www.aa.com.tr/en/energy/oil/oil-prices-extend-gains-to-over-5-as-iran-reports-7-tanker-fires-in-strait-of-hormuz/61993"
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices"
         },
         {
-          "name": "Bernama-Anadolu",
-          "url": "https://www.bernama.com/en/world/news.php?id=2653679"
+          "name": "InvestingLive",
+          "url": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/"
         }
       ]
     },
     {
       "id": "status-checks-2027-01-01",
       "category": "cloud",
-      "title": "Status pages: FAA weather delay only; Cloudflare degraded flag; Azure quiet",
+      "title": "Status pages: no major outage; Cloudflare shows a degraded flag",
       "started_at": "2026-12-30T16:21:00Z",
       "status": "ongoing",
-      "impact": "FAA feed at 03:42 UTC shows only a San Francisco delay for low clouds and some small airport closures. Cloudflare Sites and Services still shows degraded since Dec 30. Azure lists nothing. Google Cloud feed has only an old October item.",
-      "stated_cause": "FAA cites weather. Cloudflare gives no cause. AWS shows only old Middle East region items. Nothing links these to the cyber incidents.",
+      "impact": "FAA feed at 12:31 UTC shows one airspace flow program for airspace volume and notice-based airport closures, no ground stop. Cloudflare Sites and Services shows degraded since Dec 30. Azure lists nothing.",
+      "stated_cause": "FAA cites airspace volume. Cloudflare gives no cause. AWS and Google show only old items. Nothing links these to the cyber incidents.",
       "confirmed": true,
       "sources": [
         {
@@ -213,13 +181,29 @@
       ]
     },
     {
+      "id": "rajasthan-cyberattack-2026-12-24",
+      "category": "other",
+      "title": "India's Rajasthan: over 160 government websites offline after suspected ransomware",
+      "started_at": "2026-12-24T00:00:00Z",
+      "status": "ongoing",
+      "impact": "58 departments affected. Land registrations halted, with 10,000 to 12,000 documents pending. Phased restoration is under way. Only one outlet seen.",
+      "stated_cause": "Described as a suspected ransomware attack on Microsoft-based platforms. A minister says no data was stolen. Attacker unknown.",
+      "confirmed": false,
+      "sources": [
+        {
+          "name": "VARINDIA",
+          "url": "https://www.varindia.com/news/rajasthan-cyberattack-stalls-government-services-"
+        }
+      ]
+    },
+    {
       "id": "icici-bank-outage-2026-12-31",
       "category": "banking",
       "title": "ICICI Bank (India) app and net banking outage (not rechecked)",
       "started_at": "2026-12-31T05:50:00Z",
       "status": "ongoing",
-      "impact": "As of the last check, customers could not check balances or pay bills. Over 800 complaints were logged. Some saw an error mentioning a DDoS attack. Current status unknown.",
-      "stated_cause": "ICICI says an internal technical issue and not a cyber breach. SBI had a short outage Dec 28 to 29, blamed on a technical issue. No official link.",
+      "impact": "As of the last check, customers could not check balances or pay bills. Over 800 complaints were logged. Current status unknown.",
+      "stated_cause": "ICICI says an internal technical issue and not a cyber breach. Some users saw an error mentioning a DDoS attack. No official link to other events.",
       "confirmed": true,
       "sources": [
         {
@@ -235,16 +219,20 @@
     {
       "id": "ukraine-grid-strike-2026-12-30",
       "category": "power",
-      "title": "Ukraine power cuts of up to 16 hours a day after Russian strike",
+      "title": "Ukraine power cuts of 6 to 16 hours a day on Jan 1",
       "started_at": "2026-12-30T00:00:00Z",
       "status": "ongoing",
-      "impact": "Ukraine's grid operator says outage schedules of about 6 to 16 hours a day apply on Jan 1. Nuclear plants cut output for the third time since November.",
-      "stated_cause": "A Russian missile and drone strike on energy sites on Dec 30. Only one outlet seen this run.",
-      "confirmed": false,
+      "impact": "Ukrenergo set outage schedules across regions on Jan 1. More than 230 settlements in Sumy and Kyiv regions had no power that morning.",
+      "stated_cause": "Sources differ. Liga.net blames a large Russian strike on energy sites. Particle News points to severe winter weather on a war-damaged grid.",
+      "confirmed": true,
       "sources": [
         {
           "name": "Liga.net",
           "url": "https://news.liga.net/en/war/news/up-to-16-hours-without-electricity-per-day-ukrenergo-spoke-about-outages-on-the-first-day-of-2027"
+        },
+        {
+          "name": "Particle News",
+          "url": "https://particle.news/story/ukraine-enforces-rotational-power-cuts-on-new-years-day"
         }
       ]
     }
@@ -252,21 +240,21 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "The state attacks are officially described as one wave against state web apps, and officials cite app flaws and a vendor. iCIMS says it had an unauthorized network intrusion. CSG calls its attack AI-assisted, and Rhode Island courts have no stated cause. No official source links iCIMS, CSG or the courts to the state wave. Markets, oil, ICICI and the status pages look unrelated.",
-    "would_change_my_mind": "An official statement blaming the same attacker or the same software flaw for the state, iCIMS, CSG or court attacks would make me think they are connected."
+    "reasoning": "The state attacks may be linked. Officials call them a wave and say AI helped, but no one has named an attacker or shown the same tools were used. The iCIMS, Rhode Island courts, Rajasthan and bank outages each have their own stated cause or none. Nothing official ties them to the states or to each other.",
+    "would_change_my_mind": "An official statement naming one attacker or one company behind several of these, or big systems like banks, airlines and clouds failing at the same moment."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "Nothing new since the last run beyond details on Virginia's declaration. Level unchanged and no system-wide failure seen."
+    "reason": "No big change since the last run. Virginia's emergency was already reported, and markets and flight systems look normal."
   },
-  "prep_note": "Have some cash or a check on hand for utility and town bills, since some online payments may fail. If you use state benefit or court sites, expect delays and call ahead. Use strong, different passwords and turn on two-step login. Install software updates when offered.",
+  "prep_note": "Keep some cash and a card that is not tied to one payment company. Pay key bills early and keep receipts. Use strong passwords and two-step login on work and benefits accounts. Be careful with unexpected emails about unemployment, payroll or hiring accounts.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 82698,
-    "output": 6644,
+    "input": 140668,
+    "output": 6633,
     "searches": 6,
-    "cost_usd": 0.2918
+    "cost_usd": 0.4077
   },
   "source_health": [
     {
@@ -274,11 +262,11 @@
       "ok": true
     },
     {
-      "name": "FAA NAS status",
+      "name": "CISA advisories (RSS)",
       "ok": true
     },
     {
-      "name": "AWS Health (RSS)",
+      "name": "FAA NAS status",
       "ok": true
     },
     {
@@ -286,16 +274,16 @@
       "ok": true
     },
     {
-      "name": "CISA advisories (RSS)",
+      "name": "Azure status (RSS)",
       "ok": true
     },
     {
-      "name": "Azure status (RSS)",
+      "name": "AWS Health (RSS)",
       "ok": true
     }
   ],
   "alert_sent": {
-    "at": "2027-01-01T03:42:54.241Z",
+    "at": "2027-01-01T12:32:56.781Z",
     "reason": "new confirmed event at orange"
   }
 }
