@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T20:47:49.276Z",
+  "generated_at": "2027-01-02T01:55:34.253Z",
   "level": "orange",
   "level_changed_from_last_run": false,
-  "summary": "Virginia's Dec 31 cyber emergency is the fifth state declaration this month. Officials describe a wave of attacks on government systems, but no attacker is named and no link between the attacks is shown. Bitcoin is near 49,500 with no crash. Flight and cloud status pages show no major outage.",
+  "summary": "Virginia's cyber emergency, the fifth state this month, is still the main item. Officials blame a wave of attacks but name no attacker and show no link between states. Bitcoin is near 49,000 with no exchange problems. Oil jumped about 7 percent on Iran tensions.",
   "events": [
     {
       "id": "state-cyber-emergencies-2026-12",
@@ -10,31 +10,31 @@
       "title": "Virginia is the fifth state this month to declare a cyber emergency",
       "started_at": "2026-12-11T00:00:00Z",
       "status": "ongoing",
-      "impact": "Maryland, Missouri, Kansas, Wyoming and Virginia have declared emergencies. Virginia's 45-day order allows up to 12 million dollars and uses the National Guard. Its social services and wildlife agencies were hit Dec 25.",
-      "stated_cause": "Officials say a wave of attacks, helped by AI, is hitting state systems. No attacker is named. Nobody has publicly shown the same group hit all five states.",
+      "impact": "Maryland, Missouri, Kansas, Wyoming and Virginia have declared emergencies. Virginia's order lasts at least 45 days and uses the National Guard. A vendor that hosts its wildlife licence site, Brandt Information Services, was also hit.",
+      "stated_cause": "Officials say a wave of attacks, helped by AI, is hitting state systems. No attacker is named. Outlets disagree on state counts, from 5 to 30 or more affected. Nobody has shown one group hit them all.",
       "confirmed": true,
       "sources": [
         {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+          "name": "Gizmodo",
+          "url": "https://gizmodo.com/virginia-becomes-the-latest-state-to-declare-a-state-of-emergency-over-cyberattacks-2000859372"
+        },
+        {
+          "name": "WCYB",
+          "url": "https://wcyb.com/news/local/virginias-cyber-emergency-puts-ai-regulation-debate-in-spotlight-as-2027-begins"
         },
         {
           "name": "NBC News",
-          "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+          "url": "https://www.nbcnews.com/nightly-news/video/virginia-s-governor-declares-state-of-emergency-over-cyber-threats-276160069762"
         }
       ]
     },
     {
       "id": "wyoming-cyber-emergency-2026-12-28",
       "category": "other",
-      "title": "Wyoming cyber emergency: personal data taken, recovery under way",
+      "title": "Wyoming cyber emergency: personal data taken, state rebuilding apps",
       "started_at": "2026-12-08T00:00:00Z",
       "status": "ongoing",
-      "impact": "State says personal data was compromised. A Dec 20 attack hit payroll. National Guard is helping. Full extent of data theft still being checked. Not rechecked this run.",
+      "impact": "State says personal data was compromised. A Dec 20 attack hit payroll. National Guard is helping. Full extent of the data theft is still being checked.",
       "stated_cause": "The state cites several attacks on web servers and apps, plus a Dec 8 vendor shutdown. Attacker unknown.",
       "confirmed": true,
       "sources": [
@@ -51,11 +51,11 @@
     {
       "id": "icims-hiring-outage-2026-12-17",
       "category": "cloud",
-      "title": "iCIMS hiring software still offline; first customers due back mid-week of Jan 4",
+      "title": "iCIMS hiring software still offline; first customers due back week of Jan 4",
       "started_at": "2026-12-17T15:00:00Z",
       "status": "ongoing",
-      "impact": "All iCIMS products are down for more than 4,400 employers. Customers return in waves. iCIMS expects to restore data as of Dec 16 and has told the FBI.",
-      "stated_cause": "iCIMS says someone got into its network without permission and the threat is contained. An outside firm must confirm systems are safe. No attacker named.",
+      "impact": "All iCIMS products are down for more than 4,400 employers. Customers return in waves, with data restored as of Dec 16. An outside firm's safety sign-off was expected around Jan 1. Wave assignments are due Jan 5.",
+      "stated_cause": "iCIMS confirmed someone got into its network without permission and says the threat is contained. It has not found a personal data breach yet. No attacker named. It has told the FBI.",
       "confirmed": true,
       "sources": [
         {
@@ -63,8 +63,8 @@
           "url": "https://immigration-analytics.com/2026/12/30/icims-restoration-waves-january-i-9/"
         },
         {
-          "name": "MigrateX",
-          "url": "https://migratex.com/blog/icims-outage"
+          "name": "News USA Today",
+          "url": "https://news-usa.today/icims-products-offline-security-incident-restoration-expected-week-january/"
         },
         {
           "name": "TMCnet",
@@ -73,22 +73,18 @@
       ]
     },
     {
-      "id": "rhode-island-courts-cyberattack-2026-12-27",
-      "category": "other",
-      "title": "Rhode Island courts still offline after cyberattack",
-      "started_at": "2026-12-27T00:00:00Z",
+      "id": "foxit-entra-signins-2027-01-01",
+      "category": "cloud",
+      "title": "Report: attacker used stolen Foxit-held Microsoft login secrets on 100 customers",
+      "started_at": "2027-01-01T00:00:00Z",
       "status": "ongoing",
-      "impact": "Court website, email, e-filing and juror systems are down. Emergency matters continue. Most calendars are suspended Jan 4 to 6. Not rechecked this run.",
-      "stated_cause": "The Judiciary calls it a cyberattack and the FBI leads the probe. No group has claimed it. Whether data was taken is unknown.",
-      "confirmed": true,
+      "impact": "One security newsletter says an attacker signed in to 100 customer accounts within 16 minutes, about seven hours after Foxit released a fix. The fix did not cancel secrets already stolen. Scale and current status unknown.",
+      "stated_cause": "Not confirmed. Only one secondary source seen. No official statement or attacker named.",
+      "confirmed": false,
       "sources": [
         {
-          "name": "Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/29/metro/cyberattack-affects-court-operations-rhode-island/"
-        },
-        {
-          "name": "Rhode Island Current",
-          "url": "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/"
+          "name": "Cloud Security Alliance Frontier Ready Daily",
+          "url": "https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20270101/"
         }
       ]
     },
@@ -115,11 +111,11 @@
     {
       "id": "market-price-check-2027-01-01",
       "category": "markets",
-      "title": "No crash: Bitcoin near 49,500, down about 3 percent on the day",
+      "title": "No crash: Bitcoin near 49,000, down roughly 1 to 4 percent on the day",
       "started_at": "2026-12-30T00:00:00Z",
       "status": "ongoing",
-      "impact": "Bitcoin is about 49,500, with a 24-hour range of roughly 48,700 to 51,200. Most pages show a 2.7 to 3 percent dip. One page showed 51,100 and a 5 percent gain, likely old data. No exchange halts found.",
-      "stated_cause": "Nasdaq says a rally above 51,000 came from progress on a quantum-security plan, then faded. No exchange outage or attack reported.",
+      "impact": "Coinbase and CoinGlass show about 49,500 (down 2.7 percent). A Jan 1 evening report shows 48,316. Some page tickers show about 46,700 (down 5.6 percent). One page showing 51,100 is likely old. About 90 million dollars of long bets were closed out. No exchange halts found.",
+      "stated_cause": "Coverage ties the dip to Iran tensions lifting oil and bond yields, plus a faded rally. No exchange outage or attack reported. Pages disagree on the exact price.",
       "confirmed": true,
       "sources": [
         {
@@ -131,67 +127,71 @@
           "url": "https://www.coinglass.com/currencies/BTC"
         },
         {
-          "name": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto"
+          "name": "crypto.news",
+          "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/"
         }
       ]
     },
     {
       "id": "iran-hormuz-oil-spike-2026-12-31",
       "category": "geopolitical",
-      "title": "Oil near 90 dollars as Iran tensions stay high; no new strike decision",
+      "title": "Oil settles near 90 dollars after 7 percent jump on Iran and Houthi tensions",
       "started_at": "2026-12-29T00:00:00Z",
       "status": "ongoing",
-      "impact": "Brent rose as much as 7 percent on Dec 31 and settled near 90.26, per a tracking site. Ship traffic through Hormuz is far below normal. Trump says no decision on new strikes.",
-      "stated_cause": "Iran's Guard claims tankers hit sea mines. Reports say the US is weighing new strikes. Iran's claims are not independently verified.",
+      "impact": "Brent settled at 90.33 on Thursday, up 7.1 percent, and is up about 48 percent this year. Saudi Arabia says it removed 26 sea mines it blames on the Houthis. Reports say Trump is weighing new Iran strikes.",
+      "stated_cause": "Iran says tankers hit mines and seven caught fire. Reuters reported tanker attacks near Hormuz on Dec 29. Iran's claims are not independently verified. Maritime experts doubt the Red Sea is widely mined.",
       "confirmed": true,
       "sources": [
         {
-          "name": "Forbes",
-          "url": "https://forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran"
+          "name": "IBTimes",
+          "url": "https://ibtimes.com/saudi-arabia-houthi-naval-mines-red-sea-oil-exports-3811488"
         },
         {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-trouble-returns-221700913.html"
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/energy/oil/oil-prices-extend-gains-to-over-5-as-iran-reports-7-tanker-fires-in-strait-of-hormuz/61993"
         },
         {
-          "name": "Straits.live",
-          "url": "https://straits.live/"
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns"
         }
       ]
     },
     {
       "id": "ukraine-grid-strike-2026-12-30",
       "category": "power",
-      "title": "Ukraine power cuts continue after Russian strikes on energy sites",
+      "title": "Ukraine hourly power cuts in 17 regions on Jan 2 after Russian strikes",
       "started_at": "2026-12-30T00:00:00Z",
       "status": "ongoing",
-      "impact": "Ukrenergo set hourly outage schedules again for Jan 1 and Jan 2. Zaporizhzhia nuclear plant lost outside power twice in one day this week, per the IAEA. Backup diesel generators worked.",
-      "stated_cause": "Ukrenergo and the Energy Ministry blame Russian attacks on energy sites, per Kyiv Independent. An earlier report blamed winter weather on a damaged grid.",
+      "impact": "Ukrenergo set hourly outage schedules for Jan 2 for homes, with limits on industry. Kyiv's planned cuts run 7 to 10.5 hours a day. Some places lost water, heat and electric transport.",
+      "stated_cause": "Reports blame Russian strikes on energy sites just before New Year. An earlier report blamed winter weather on a damaged grid.",
       "confirmed": true,
       "sources": [
         {
+          "name": "My.ua",
+          "url": "https://my.ua/en/news/cluster/2027-01-01-17-oblastei-ukrainy-poluchili-grafiki-otkliuchenii-sveta-na-2-ianvaria"
+        },
+        {
+          "name": "UNN",
+          "url": "https://unn.ua/en/news/on-january-2-outage-schedules-will-be-in-effect-in-ukraine-how-long-youll-have-to-go-without-electricity"
+        },
+        {
           "name": "Kyiv Independent",
           "url": "https://kyivindependent.com/ukrainians-endure-mass-power-outages-on-new-years-eve-after-russia-pounds-energy-infrastructure-ahead-of-ceasefire"
-        },
-        {
-          "name": "LB.ua",
-          "url": "https://en.lb.ua/news/2027/01/01/57192_power_cuts_scheduled_parts.html"
-        },
-        {
-          "name": "Boston Report (IAEA)",
-          "url": "https://thebostonreport.com/2027/01/01/iaea-zaporizhzhia-loses-off-site-power-twice-one-day-update-382"
         }
       ]
     },
     {
-      "id": "status-checks-2027-01-01",
+      "id": "status-checks-2027-01-02",
       "category": "cloud",
       "title": "Status pages: no major outage; Cloudflare shows a degraded flag",
       "started_at": "2026-12-30T16:21:00Z",
       "status": "ongoing",
-      "impact": "FAA feed at 20:47 UTC shows a San Diego ground stop for thunderstorms, a Las Vegas delay for wind, and one airspace flow program. Cloudflare Sites and Services shows degraded. Azure lists nothing.",
-      "stated_cause": "FAA cites weather and airspace volume. Cloudflare gives no cause. AWS feed shows only old Middle East region items from earlier this year. Nothing links these to the cyber incidents.",
+      "impact": "FAA feed at 01:53 UTC shows ground stops at San Diego (wind) and Fort Lauderdale (reason 'other', to 10:30 pm ET), plus weather delays at Las Vegas. Cloudflare Sites and Services shows degraded. Azure lists nothing. AWS shows only old Middle East items.",
+      "stated_cause": "FAA cites wind, weather and volume for most items. Fort Lauderdale reason is listed only as 'other'. Cloudflare gives no cause. Nothing links these to the cyber incidents.",
       "confirmed": true,
       "sources": [
         {
@@ -218,49 +218,17 @@
       "title": "Users report duplicate text messages on Google Messages and maybe iMessage",
       "started_at": "2027-01-01T05:00:00Z",
       "status": "ongoing",
-      "impact": "Some users say the same texts arrive dozens or hundreds of times, often on T-Mobile but also AT&T and Verizon. Downdetector shows a rise but no widespread issue was formally flagged.",
-      "stated_cause": "Unknown. No company has given a cause. Only one outlet and user posts seen.",
+      "impact": "Some users say the same texts, images and reactions arrive dozens or hundreds of times. Most reports are on T-Mobile, with some on AT&T and Verizon. Downdetector shows a rise but no widespread outage was flagged.",
+      "stated_cause": "Unknown. Neither Google nor Apple has commented. Speculation points to carrier-side problems, but that is unproven. Only one outlet and a repost seen.",
       "confirmed": false,
       "sources": [
         {
           "name": "Neowin",
           "url": "https://www.neowin.net/news/google-messages-keeps-receiving-same-text-apple-imessage-maybe-affected-too/"
-        }
-      ]
-    },
-    {
-      "id": "rajasthan-cyberattack-2026-12-24",
-      "category": "other",
-      "title": "India's Rajasthan: over 160 government websites offline after suspected ransomware",
-      "started_at": "2026-12-24T00:00:00Z",
-      "status": "ongoing",
-      "impact": "58 departments affected. Land registrations halted, with 10,000 to 12,000 documents pending. Phased restoration is under way. Not rechecked this run.",
-      "stated_cause": "Described as a suspected ransomware attack on Microsoft-based platforms. A minister says no data was stolen. Attacker unknown.",
-      "confirmed": false,
-      "sources": [
-        {
-          "name": "VARINDIA",
-          "url": "https://www.varindia.com/news/rajasthan-cyberattack-stalls-government-services-"
-        }
-      ]
-    },
-    {
-      "id": "icici-bank-outage-2026-12-31",
-      "category": "banking",
-      "title": "ICICI Bank (India) app and net banking outage (not rechecked)",
-      "started_at": "2026-12-31T05:50:00Z",
-      "status": "ongoing",
-      "impact": "At the last check, customers could not check balances or pay bills. Over 800 complaints were logged. Current status unknown.",
-      "stated_cause": "ICICI says an internal technical issue and not a cyber breach. Some users saw an error mentioning a DDoS attack. No official link to other events.",
-      "confirmed": true,
-      "sources": [
-        {
-          "name": "Siasat",
-          "url": "https://siasat.com/icici-bank-outage-draws-800-complaints-bank-denies-cyberattack-3611330"
         },
         {
-          "name": "Inshorts",
-          "url": "https://inshorts.com/en/news/icici-bank-s-online-service-outage-not-linked-to-cyberattack-1798726408752"
+          "name": "TLDR Daily News",
+          "url": "https://tldrdailynews.com/news/technology/technology/duplicate-message-flood-affects-google-messages-and-imessage-oajmkhmdmi"
         }
       ]
     }
@@ -268,37 +236,25 @@
   "connection_assessment": {
     "verdict": "possibly_related",
     "confidence": "low",
-    "reasoning": "State officials call the attacks on government systems one wave helped by AI, but no attacker is named and no proof ties the five states together. iCIMS says someone broke into its network, and Rhode Island courts say cyberattack; nobody has linked them to each other or to the states. Oil, Ukraine power, flights and Bitcoin have separate stated causes.",
-    "would_change_my_mind": "An official statement blaming one attacker or one company for the state, iCIMS and court incidents, or several big systems failing at the same moment."
+    "reasoning": "State officials call the cyber emergencies a wave of attacks, but no attacker is named and no proof ties the states together. iCIMS says someone broke into its network, and its cause is otherwise unknown. Oil, Ukraine power cuts and the text glitch have separate stated causes or none. No official source links them to the cyber incidents.",
+    "would_change_my_mind": "An official statement that one attacker or one company is behind the state attacks and iCIMS, or big banks, airlines or carriers failing at the same time."
   },
   "alert": {
     "send": false,
     "headline": "",
-    "reason": "No new escalation since the last run. Virginia's declaration was already reported, and no official source links the incidents."
+    "reason": "No new official attribution or multi-sector failure in this window. Orange stays because of the ongoing state emergencies and the iCIMS outage."
   },
-  "prep_note": "Nothing needs action from most people. If you use a state agency site for benefits or unemployment, expect delays and keep copies of key documents. Employers using iCIMS should track hires offline. Use strong passwords and be careful with unexpected emails claiming to be from government offices.",
+  "prep_note": "Nothing needs action for most people. If you use a state benefits or licence site, expect delays and check official pages. Employers using iCIMS should keep paper or offline hiring records until restored. Keep software patched and use different passwords.",
   "run": {
     "model": "claude-sonnet-5-5",
-    "input": 83435,
-    "output": 6932,
+    "input": 80993,
+    "output": 6964,
     "searches": 6,
-    "cost_usd": 0.2962
+    "cost_usd": 0.2916
   },
   "source_health": [
     {
       "name": "Google Cloud incidents",
-      "ok": true
-    },
-    {
-      "name": "CISA advisories (RSS)",
-      "ok": true
-    },
-    {
-      "name": "Azure status (RSS)",
-      "ok": true
-    },
-    {
-      "name": "FAA NAS status",
       "ok": true
     },
     {
@@ -308,6 +264,22 @@
     {
       "name": "AWS Health (RSS)",
       "ok": true
+    },
+    {
+      "name": "FAA NAS status",
+      "ok": true
+    },
+    {
+      "name": "CISA advisories (RSS)",
+      "ok": true
+    },
+    {
+      "name": "Azure status (RSS)",
+      "ok": true
     }
-  ]
+  ],
+  "alert_sent": {
+    "at": "2027-01-02T01:54:47.305Z",
+    "reason": "new confirmed event at orange"
+  }
 }
